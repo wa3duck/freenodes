@@ -12,28 +12,18 @@
       "security": "auto"
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇹🇭 泰国 02",
-      "server": "47.81.36.173",
-      "server_port": 18565,
-      "uuid": "853a251f-de85-40cc-84a6-ab8748c7258c",
-      "security": "auto"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 03",
-      "server": "8.213.211.160",
-      "server_port": 18565,
-      "uuid": "853a251f-de85-40cc-84a6-ab8748c7258c",
-      "security": "auto"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 04",
-      "server": "47.87.64.133",
-      "server_port": 18565,
-      "uuid": "853a251f-de85-40cc-84a6-ab8748c7258c",
-      "security": "auto"
+      "server": "108.138.26.63",
+      "server_port": 80,
+      "uuid": "05f53797-bd04-4006-8a78-41c071e67837",
+      "transport": {
+        "type": "ws",
+        "path": "/tikvpn2/",
+        "headers": {
+          "Host": "d27g7kjkk3cw22.cloudfront.net"
+        }
+      }
     },
     {
       "type": "selector",
@@ -41,9 +31,7 @@
       "outbounds": [
         "auto",
         "🇹🇭 泰国 01",
-        "🇹🇭 泰国 02",
-        "🇹🇭 泰国 03",
-        "🇹🇭 泰国 04"
+        "🇹🇭 泰国 02"
       ]
     },
     {
@@ -51,9 +39,7 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇭 泰国 01",
-        "🇹🇭 泰国 02",
-        "🇹🇭 泰国 03",
-        "🇹🇭 泰国 04"
+        "🇹🇭 泰国 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
