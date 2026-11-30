@@ -5,20 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇮🇩 印尼 01",
-      "server": "110.232.84.214",
+      "tag": "🇨🇾 塞浦路斯 01",
+      "server": "2.56.120.58",
       "server_port": 443,
-      "uuid": "c3d91e48-6d7c-406d-aea3-b99c575dcd80",
+      "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "id1vpn.jagoanip.my.id",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "id1vpn.jagoanip.my.id"
+        "server_name": "addons.mozilla.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6eTNHX_npN0Aque_9DzrUuEAG9l3BPwYYWHCYj4v-2U",
+          "short_id": "fa25a553"
         }
       }
     },
@@ -27,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇩 印尼 01"
+        "🇨🇾 塞浦路斯 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 印尼 01"
+        "🇨🇾 塞浦路斯 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -12,24 +12,13 @@ proxies:
   cipher: aes-256-gcm
   password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
 - name: 🇷🇺 俄罗斯 02
-  server: 130.49.189.158
-  port: 43558
+  server: 185.22.152.168
+  port: 18443
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+  cipher: aes-256-gcm
+  password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p
 - name: 🇷🇺 俄罗斯 03
-  server: 194.26.229.207
-  port: 4100
-  udp: true
-  type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: live.ok.ru
-- name: 🇷🇺 俄罗斯 04
   server: 194.26.229.207
   port: 2200
   udp: true
@@ -40,21 +29,19 @@ proxies:
     path: /v1
     headers:
       Host: rzd.ru
-- name: 🇷🇺 俄罗斯 05
-  server: 168.113.141.142
-  port: 443
+- name: 🇷🇺 俄罗斯 04
+  server: 194.26.229.207
+  port: 4100
   udp: true
   type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-  servername: frames.larchstatic.com
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 06
-  server: 200.169.179.233
+  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
+  network: ws
+  ws-opts:
+    path: /v1
+    headers:
+      Host: live.ok.ru
+- name: 🇷🇺 俄罗斯 05
+  server: 201.51.12.98
   port: 443
   udp: true
   type: vless
@@ -62,11 +49,97 @@ proxies:
   tls: true
   servername: vps3.nemnogogo.com
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
+- name: 🇷🇺 俄罗斯 06
+  server: 147.45.175.81
+  port: 443
+  udp: true
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xssite.webredirect.org
+  skip-cert-verify: false
+  client-fingerprint: random
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-ru
 - name: 🇷🇺 俄罗斯 07
+  server: 201.34.129.176
+  port: 8443
+  udp: true
+  type: vless
+  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
+  tls: true
+  servername: v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v18-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 08
+  server: 136.148.83.69
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
+  sni: szqbx-ru-77dc.my-fade.cloud
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 09
+  server: 201.34.129.176
+  port: 443
+  udp: true
+  type: vless
+  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
+  tls: true
+  servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 10
+  server: 83.141.70.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+    short-id: 8b8dd8a1c0c468d3
+  servername: ch.primarymaster.online
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 11
+  server: 194.156.117.6
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+  tls: true
+  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 12
+  server: 194.156.117.6
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+  tls: true
+  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇷🇺 俄罗斯 13
   server: 79.182.39.135
   port: 443
   udp: true
@@ -81,42 +154,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-- name: 🇷🇺 俄罗斯 08
-  server: 194.156.117.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 09
-  server: 147.45.175.81
-  port: 443
-  udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xssite.webredirect.org
-  skip-cert-verify: false
-  client-fingerprint: random
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-ru
-- name: 🇷🇺 俄罗斯 10
-  server: 136.148.83.70
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-  skip-cert-verify: false
-  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
@@ -132,6 +169,9 @@ proxy-groups:
   - 🇷🇺 俄罗斯 08
   - 🇷🇺 俄罗斯 09
   - 🇷🇺 俄罗斯 10
+  - 🇷🇺 俄罗斯 11
+  - 🇷🇺 俄罗斯 12
+  - 🇷🇺 俄罗斯 13
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -147,5 +187,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 08
   - 🇷🇺 俄罗斯 09
   - 🇷🇺 俄罗斯 10
+  - 🇷🇺 俄罗斯 11
+  - 🇷🇺 俄罗斯 12
+  - 🇷🇺 俄罗斯 13
 rules:
 - MATCH,PROXIES

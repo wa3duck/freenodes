@@ -4,40 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 01
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 02
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇩🇪 德国 03
-  server: 47.254.170.95
-  port: 443
+- name: 🇰🇷 韩国 01
+  server: 49.254.204.133
+  port: 1774
   udp: true
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇹🇷 土耳其 04
-  server: 188.132.174.62
-  port: 42238
+  cipher: aes-256-cfb
+  password: 1234!@#$
+- name: 🇨🇾 塞浦路斯 02
+  server: 94.183.234.245
+  port: 443
   udp: true
   type: vless
-  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
-  network: ws
-  ws-opts:
-    path: /websocket
-- name: 🇩🇪 德国 05
-  server: 47.254.128.109
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
+    short-id: 7f1e29593aa94ad1
+  servername: www.bing.com
+  client-fingerprint: qq
+- name: 🇩🇪 德国 03
+  server: 8.209.80.17
   port: 443
   udp: true
   type: ss
@@ -48,20 +36,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 01
-  - 🇭🇰 中国香港 02
+  - 🇰🇷 韩国 01
+  - 🇨🇾 塞浦路斯 02
   - 🇩🇪 德国 03
-  - 🇹🇷 土耳其 04
-  - 🇩🇪 德国 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 01
-  - 🇭🇰 中国香港 02
+  - 🇰🇷 韩国 01
+  - 🇨🇾 塞浦路斯 02
   - 🇩🇪 德国 03
-  - 🇹🇷 土耳其 04
-  - 🇩🇪 德国 05
 rules:
 - MATCH,PROXIES

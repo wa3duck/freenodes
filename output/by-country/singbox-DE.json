@@ -6,18 +6,18 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 01",
-      "server": "185.176.204.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "8.220.81.25",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 02",
-      "server": "185.226.172.8",
-      "server_port": 8008,
-      "method": "aes-256-gcm",
-      "password": "XKFKl2rULjIp74"
+      "server": "47.254.175.2",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
       "type": "shadowsocks",
@@ -30,38 +30,46 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 04",
-      "server": "213.202.208.199",
-      "server_port": 7001,
-      "method": "aes-256-gcm",
-      "password": "RexnBgU7EV5ADxG"
+      "server": "47.245.174.67",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 05",
-      "server": "47.254.175.2",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 06",
-      "server": "8.220.81.25",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 07",
       "server": "47.245.173.25",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 06",
+      "server": "178.105.180.142",
+      "server_port": 4443,
+      "uuid": "b99e21ea-def6-4645-ae5b-a304f906f32b",
+      "security": "auto"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 07",
+      "server": "185.176.204.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 08",
+      "server": "185.226.172.8",
+      "server_port": 8008,
+      "method": "aes-256-gcm",
+      "password": "XKFKl2rULjIp74"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 09",
       "server": "18.171.166.6",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -69,59 +77,107 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 09",
-      "server": "213.202.208.199",
-      "server_port": 5000,
-      "method": "aes-256-gcm",
-      "password": "Y6R9pAtvxxzmGC"
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇩🇪 德国 10",
-      "server": "146.70.20.147",
+      "server": "169.150.210.233",
       "server_port": 8080,
       "method": "rc4-md5",
       "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
-      "type": "vmess",
-      "tag": "🇩🇪 德国 11",
-      "server": "94.130.237.57",
-      "server_port": 27154,
-      "uuid": "d9d02f3e-c877-4a1f-990e-f2418777f745",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/Telegram=@AmyraxVPN",
-        "headers": {
-          "Host": "94.130.237.57"
-        }
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇩🇪 德国 12",
-      "server": "191.44.118.152",
+      "tag": "🇩🇪 德国 11",
+      "server": "78.17.215.141",
       "server_port": 443,
-      "uuid": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
+      "uuid": "a346c521-7a7f-452b-9356-a4893feb5982",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "node-de.webstealing.cc",
+        "server_name": "de15-r.bankai.party",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc",
-          "short_id": "b07db271aacb7c23"
+          "public_key": "FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0",
+          "short_id": "457fab2ac885dbe0"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 12",
+      "server": "146.70.20.147",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 13",
+      "server": "9.247.23.209",
+      "server_port": 443,
+      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mother-earth.fyi",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 14",
+      "server": "9.247.23.209",
+      "server_port": 443,
+      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mother-earth.fyi",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 15",
+      "server": "9.247.23.209",
+      "server_port": 443,
+      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mother-earth.fyi",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
         }
       }
     },
     {
       "type": "vmess",
-      "tag": "🇩🇪 德国 13",
+      "tag": "🇩🇪 德国 16",
       "server": "193.108.119.87",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -134,7 +190,50 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 14",
+      "tag": "🇩🇪 德国 17",
+      "server": "57.129.41.216",
+      "server_port": 80,
+      "uuid": "7d74eae4-8a06-4306-a923-ad686f30bf26",
+      "transport": {
+        "type": "ws",
+        "path": "/vless/",
+        "headers": {
+          "Host": "OV-Germany1.09vpn.com"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 18",
+      "server": "91.107.169.224",
+      "server_port": 80,
+      "uuid": "014f8bf6-9221-4f99-838f-4c16ca90334f",
+      "security": "auto",
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/",
+        "host": "google.whatsapp.snapp.torob.basalam.dns-look.space."
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 19",
+      "server": "216.106.187.170",
+      "server_port": 443,
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "tls": {
+        "enabled": true,
+        "server_name": "kuruish.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 20",
       "server": "163.245.42.56",
       "server_port": 443,
       "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
@@ -155,7 +254,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇩🇪 德国 15",
+      "tag": "🇩🇪 德国 21",
       "server": "185.177.229.95",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -168,7 +267,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 16",
+      "tag": "🇩🇪 德国 22",
       "server": "91.107.185.86",
       "server_port": 16893,
       "uuid": "80256d6f-7cd3-4a3a-8df6-2981e52551dc",
@@ -187,8 +286,29 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇩🇪 德国 23",
+      "server": "191.44.118.152",
+      "server_port": 443,
+      "uuid": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "node-de.webstealing.cc",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc",
+          "short_id": "b07db271aacb7c23"
+        }
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇩🇪 德国 17",
+      "tag": "🇩🇪 德国 24",
       "server": "193.108.117.61",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -201,113 +321,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 18",
-      "server": "9.247.23.209",
+      "tag": "🇩🇪 德国 25",
+      "server": "144.31.125.60",
       "server_port": 443,
-      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+      "uuid": "9015f0bc-2053-4ca1-9b9b-a018b97b32d2",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "mother-earth.fyi",
+        "server_name": "www.intel.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "short_id": ""
+          "public_key": "SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8",
+          "short_id": "85c86a9863"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 19",
-      "server": "9.247.23.209",
-      "server_port": 443,
-      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "mother-earth.fyi",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 20",
-      "server": "9.247.23.209",
-      "server_port": 443,
-      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "mother-earth.fyi",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇩🇪 德国 21",
-      "server": "91.107.169.224",
-      "server_port": 80,
-      "uuid": "014f8bf6-9221-4f99-838f-4c16ca90334f",
-      "security": "auto",
-      "transport": {
-        "type": "httpupgrade",
-        "path": "/",
-        "host": "google.whatsapp.snapp.torob.basalam.dns-look.space."
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 22",
-      "server": "57.129.41.216",
-      "server_port": 80,
-      "uuid": "7d74eae4-8a06-4306-a923-ad686f30bf26",
-      "transport": {
-        "type": "ws",
-        "path": "/vless/",
-        "headers": {
-          "Host": "OV-Germany1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 23",
-      "server": "kuruish.org",
-      "server_port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
-      "tls": {
-        "enabled": true,
-        "server_name": "kuruish.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 24",
+      "tag": "🇩🇪 德国 26",
       "server": "177.3.221.248",
       "server_port": 443,
       "uuid": "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd",
@@ -317,7 +352,7 @@
         "server_name": "tradingview.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -328,7 +363,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 25",
+      "tag": "🇩🇪 德国 27",
       "server": "82.118.19.153",
       "server_port": 443,
       "uuid": "adcaa148-7c66-4282-a81a-99ec8afa029d",
@@ -349,7 +384,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 26",
+      "tag": "🇩🇪 德国 28",
       "server": "172.64.229.129",
       "server_port": 2052,
       "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
@@ -363,86 +398,29 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 27",
-      "server": "191.217.215.228",
-      "server_port": 2096,
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
-      "tls": {
-        "enabled": true,
-        "server_name": "st3b6e5.rumedia-cdn.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdn/v3/live",
-        "headers": {
-          "Host": "st3b6e5.rumedia-cdn.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 28",
-      "server": "169.150.210.233",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
-      "type": "vless",
       "tag": "🇩🇪 德国 29",
-      "server": "82.39.171.12",
-      "server_port": 443,
-      "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
-      "flow": "xtls-rprx-vision",
+      "server": "46.62.152.237",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
       "tls": {
         "enabled": true,
-        "server_name": "yahoo.com",
+        "server_name": "hy.cksurge.ir",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-          "short_id": "c39cc7310a"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇩🇪 德国 30",
-      "server": "57.129.41.216",
-      "server_port": 80,
-      "uuid": "3cfa0d9b-6279-4b73-8533-09ad84e49c80",
-      "transport": {
-        "type": "ws",
-        "path": "/vless/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 31",
-      "server": "57.129.41.216",
-      "server_port": 80,
-      "uuid": "18535741-e8b3-4b43-9348-785b55936751",
-      "transport": {
-        "type": "ws",
-        "path": "/vless/",
-        "headers": {
-          "Host": "ov-germany1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 32",
-      "server": "141.101.120.172",
-      "server_port": 2053,
-      "uuid": "cc05513b-39fb-2d7c-4adb-9235906eedb8",
+      "server": "89.167.2.185",
+      "server_port": 993,
+      "uuid": "17ead557-8407-42ae-b9a1-f11a869f99c6",
       "tls": {
         "enabled": true,
-        "server_name": "demsnp.welnax.ir",
+        "server_name": "ifi1.modemjibi.com",
         "insecure": false,
         "alpn": [
           "http/1.1"
@@ -454,15 +432,20 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/d0420e4972",
-        "headers": {
-          "Host": "demsnp.welnax.ir"
-        }
+        "path": "/"
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 31",
+      "server": "178.162.254.38",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
       "type": "vless",
-      "tag": "🇩🇪 德国 33",
+      "tag": "🇩🇪 德国 32",
       "server": "brookhaven.moltex.click",
       "server_port": 443,
       "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
@@ -485,21 +468,116 @@
     },
     {
       "type": "vless",
+      "tag": "🇩🇪 德国 33",
+      "server": "82.39.171.12",
+      "server_port": 443,
+      "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "yahoo.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+          "short_id": "c39cc7310a"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇩🇪 德国 34",
-      "server": "5.129.253.99",
+      "server": "copperleaf.gerqix.online",
       "server_port": 443,
       "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
       "tls": {
         "enabled": true,
-        "server_name": "marigold.gerqix.online",
+        "server_name": "copperleaf.gerqix.online",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "glush.de4.v1"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 35",
+      "server": "81.94.148.242",
+      "server_port": 5443,
+      "uuid": "f2c9ded5-bbca-42e7-97dd-815390436b20",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "media.worldpres.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs",
+          "short_id": "9d38f712c433fcfb"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 36",
+      "server": "78.159.245.192",
+      "server_port": 5443,
+      "uuid": "f2c9ded5-bbca-42e7-97dd-815390436b20",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "news.worldpres.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs",
+          "short_id": "9d38f712c433fcfb"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 37",
+      "server": "72.56.1.44",
+      "server_port": 443,
+      "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
+      "tls": {
+        "enabled": true,
+        "server_name": "larchbank.elvano.website",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/de2/stream",
+        "headers": {
+          "Host": "woodgrain.filnex.baby"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 38",
+      "server": "cobblestone.merlano.monster",
+      "server_port": 443,
+      "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
+      "tls": {
+        "enabled": true,
+        "server_name": "cobblestone.merlano.monster",
+        "insecure": false
       },
       "transport": {
         "type": "grpc",
@@ -508,36 +586,52 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 35",
-      "server": "104.27.97.42",
-      "server_port": 8443,
-      "uuid": "3692de53-42e6-4aed-a522-40ec355dcd2f",
+      "tag": "🇩🇪 德国 39",
+      "server": "81.94.148.6",
+      "server_port": 5443,
+      "uuid": "f2c9ded5-bbca-42e7-97dd-815390436b20",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "free.sahanwickramasinghe.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "media.worldpres.xyz",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "free.sahanwickramasinghe.com"
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs",
+          "short_id": "9d38f712c433fcfb"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 36",
-      "server": "71b840t.de7.h1clayd.click",
+      "tag": "🇩🇪 德国 40",
+      "server": "81.94.148.181",
+      "server_port": 5443,
+      "uuid": "f2c9ded5-bbca-42e7-97dd-815390436b20",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "media.worldpres.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs",
+          "short_id": "9d38f712c433fcfb"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 41",
+      "server": "153.56.229.218",
       "server_port": 443,
-      "uuid": "26843758-24de-4f76-b5d0-624038e353c4",
+      "uuid": "ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b",
       "tls": {
         "enabled": true,
         "server_name": "71b840t.de7.h1clayd.click",
@@ -553,32 +647,37 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇩🇪 德国 37",
-      "server": "ifi1.modemjibi.com",
-      "server_port": 993,
-      "uuid": "17ead557-8407-42ae-b9a1-f11a869f99c6",
+      "type": "hysteria2",
+      "tag": "🇩🇪 德国 42",
+      "server": "135.126.21.107",
+      "server_port": 443,
+      "password": "6ac6d17d-040c-4fab-940e-8f5d72c3fed6",
       "tls": {
         "enabled": true,
-        "server_name": "ifi1.modemjibi.com.",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
+        "server_name": "de2-balance.rezproffx.ru",
+        "insecure": false
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 43",
+      "server": "213.202.208.199",
+      "server_port": 5000,
+      "method": "aes-256-gcm",
+      "password": "Y6R9pAtvxxzmGC"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 44",
+      "server": "47.254.170.95",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
       "type": "vless",
-      "tag": "🇩🇪 德国 38",
-      "server": "153.56.229.207",
+      "tag": "🇩🇪 德国 45",
+      "server": "132.243.163.125",
       "server_port": 443,
       "uuid": "4201786b-d99b-4147-a5f0-20d47acddb81",
       "flow": "xtls-rprx-vision",
@@ -598,125 +697,122 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 39",
-      "server": "72.56.238.135",
+      "tag": "🇩🇪 德国 46",
+      "server": "45.129.242.56",
       "server_port": 443,
-      "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
-      "tls": {
-        "enabled": true,
-        "server_name": "mintleaf.moltex.click",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/de4/stream"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 40",
-      "server": "72.56.1.44",
-      "server_port": 443,
-      "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
-      "tls": {
-        "enabled": true,
-        "server_name": "larchbank.elvano.website",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/de2/stream",
-        "headers": {
-          "Host": "woodgrain.filnex.baby"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 41",
-      "server": "static.237.152.62.46.clients.your-server.de",
-      "server_port": 8009,
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
-      "tls": {
-        "enabled": true,
-        "server_name": "hy.cksurge.ir",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 42",
-      "server": "leviko-de5717.shopingggg.ir",
-      "server_port": 443,
-      "uuid": "a346c521-7a7f-452b-9356-a4893feb5982",
+      "uuid": "ebdfaf99-41d8-4e48-8196-d54510ffb556",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ee1-r.bankai.party",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0",
-          "short_id": "457fab2ac885dbe0"
+          "public_key": "YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY",
+          "short_id": "abcdef"
         }
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇩🇪 德国 43",
-      "server": "135.126.21.107",
-      "server_port": 443,
-      "password": "6ac6d17d-040c-4fab-940e-8f5d72c3fed6",
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 47",
+      "server": "213.202.208.199",
+      "server_port": 7001,
+      "method": "aes-256-gcm",
+      "password": "RexnBgU7EV5ADxG"
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 48",
+      "server": "119.161.102.60",
+      "server_port": 12967,
+      "uuid": "e47553d4-384b-426c-8294-0e658ad388eb",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "de2-balance.rezproffx.ru",
-        "insecure": true
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw",
+          "short_id": "f1d06fbb"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 49",
+      "server": "94.156.122.124",
+      "server_port": 8443,
+      "uuid": "a23ac1b5-6644-4140-901f-bb5b2d509578",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "m8NlVgma3zCfxdXIzMreVvi_O4c2-lZqPh_9UHOsM1I",
+          "short_id": "e9f4f534fd"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 50",
+      "server": "191.217.215.228",
+      "server_port": 2096,
+      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
+      "tls": {
+        "enabled": true,
+        "server_name": "st3b6e5.rumedia-cdn.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/cdn/v3/live",
+        "headers": {
+          "Host": "st3b6e5.rumedia-cdn.com"
+        }
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 44",
-      "server": "178.162.254.38",
+      "tag": "🇩🇪 德国 51",
+      "server": "57.129.113.16",
       "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
+      "method": "chacha20-ietf-poly1305",
+      "password": "NcAXc0UZI6yQJE1p8QmOv8"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 45",
-      "server": "47.254.167.157",
+      "type": "vless",
+      "tag": "🇩🇪 德国 52",
+      "server": "93.123.101.198",
       "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 46",
-      "server": "8.209.80.17",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+      "uuid": "a346c521-7a7f-452b-9356-a4893feb5982",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "de14-r.bankai.party",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0",
+          "short_id": ""
+        }
+      }
     },
     {
       "type": "selector",
@@ -768,7 +864,13 @@
         "🇩🇪 德国 43",
         "🇩🇪 德国 44",
         "🇩🇪 德国 45",
-        "🇩🇪 德国 46"
+        "🇩🇪 德国 46",
+        "🇩🇪 德国 47",
+        "🇩🇪 德国 48",
+        "🇩🇪 德国 49",
+        "🇩🇪 德国 50",
+        "🇩🇪 德国 51",
+        "🇩🇪 德国 52"
       ]
     },
     {
@@ -820,7 +922,13 @@
         "🇩🇪 德国 43",
         "🇩🇪 德国 44",
         "🇩🇪 德国 45",
-        "🇩🇪 德国 46"
+        "🇩🇪 德国 46",
+        "🇩🇪 德国 47",
+        "🇩🇪 德国 48",
+        "🇩🇪 德国 49",
+        "🇩🇪 德国 50",
+        "🇩🇪 德国 51",
+        "🇩🇪 德国 52"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

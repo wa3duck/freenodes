@@ -5,14 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 01
-  server: 188.132.174.62
-  port: 42238
+  server: 107.181.155.27
+  port: 2089
   udp: true
-  type: vless
-  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
-  network: ws
-  ws-opts:
-    path: /websocket
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
 proxy-groups:
 - name: PROXIES
   type: select

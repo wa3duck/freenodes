@@ -5,17 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 01
-  server: 82.202.182.32
-  port: 5269
+  server: 31.58.212.76
+  port: 8443
   udp: true
   type: vless
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
-    short-id: 4b198dc3bfffb7af
-  servername: max.ru
-  client-fingerprint: qq
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+  servername: frames.larchstatic.com
+  client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 02
   server: 82.202.182.12
   port: 5269
@@ -28,6 +29,19 @@ proxies:
     short-id: 9473acb8aaf08627
   servername: max.ru
   client-fingerprint: chrome
+- name: 🇪🇪 爱沙尼亚 03
+  server: 168.113.141.142
+  port: 443
+  udp: true
+  type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+  servername: frames.larchstatic.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +49,7 @@ proxy-groups:
   - AUTO
   - 🇪🇪 爱沙尼亚 01
   - 🇪🇪 爱沙尼亚 02
+  - 🇪🇪 爱沙尼亚 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +57,6 @@ proxy-groups:
   proxies:
   - 🇪🇪 爱沙尼亚 01
   - 🇪🇪 爱沙尼亚 02
+  - 🇪🇪 爱沙尼亚 03
 rules:
 - MATCH,PROXIES
