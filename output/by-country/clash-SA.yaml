@@ -5,7 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇦 沙特 01
-  server: platform128.golnamakcert.top
+  server: 81.208.170.142
+  port: 1500
+  udp: true
+  type: vless
+  uuid: e332f028-d343-5b44-8016-b3130f39e133
+  tls: true
+  reality-opts:
+    public-key: VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE
+    short-id: 775eb6408888248e
+  servername: www.ebay.com
+  client-fingerprint: random
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇸🇦 沙特 02
+  server: 149.104.94.148
   port: 80
   udp: true
   type: vless
@@ -21,11 +36,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇸🇦 沙特 01
+  - 🇸🇦 沙特 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇦 沙特 01
+  - 🇸🇦 沙特 02
 rules:
 - MATCH,PROXIES

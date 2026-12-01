@@ -5,23 +5,53 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 01
-  server: 107.181.155.27
+  server: tr1.pedramhost.ir
+  port: 57367
+  udp: true
+  type: vless
+  uuid: f3a4b1fe-3090-4c79-af4c-e6712ab1f83f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DN5-6pEo8XE3S7MzxzNFVCPPRk87KirDt8yUybpdmWE
+    short-id: 9fddc2f52909d4d3
+  servername: play.google.com
+  client-fingerprint: firefox
+- name: 🇹🇷 土耳其 02
+  server: 37.221.76.117
+  port: 2092
+  udp: true
+  type: vless
+  uuid: ca21222b-caf1-4418-b404-345ea713daa4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
+    short-id: 716b7eba38125f3a
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 03
+  server: tr.subscriptionservice.ir
   port: 2089
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 01
+  - 🇹🇷 土耳其 02
+  - 🇹🇷 土耳其 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 01
+  - 🇹🇷 土耳其 02
+  - 🇹🇷 土耳其 03
 rules:
 - MATCH,PROXIES

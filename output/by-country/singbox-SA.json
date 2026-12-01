@@ -6,7 +6,30 @@
     {
       "type": "vless",
       "tag": "🇸🇦 沙特 01",
-      "server": "platform128.golnamakcert.top",
+      "server": "81.208.170.142",
+      "server_port": 1500,
+      "uuid": "e332f028-d343-5b44-8016-b3130f39e133",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ebay.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE",
+          "short_id": "775eb6408888248e"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇦 沙特 02",
+      "server": "149.104.94.148",
       "server_port": 80,
       "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
       "transport": {
@@ -22,14 +45,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇦 沙特 01"
+        "🇸🇦 沙特 01",
+        "🇸🇦 沙特 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇦 沙特 01"
+        "🇸🇦 沙特 01",
+        "🇸🇦 沙特 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

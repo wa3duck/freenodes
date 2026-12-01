@@ -12,29 +12,31 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 02
-  server: 62.93.166.184
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 03
-  server: 138.124.86.230
-  port: 48115
+  server: 144.31.179.240
+  port: 2053
   udp: true
   type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  uuid: 87438aed-8cb5-4542-95e3-42b0d7fbb8ef
+  flow: xtls-rprx-vision
   tls: true
-  servername: 138-124-86-230.sslip.io
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
+  reality-opts:
+    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+    short-id: cc981b746a300649
+  servername: www.samsung.com
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 03
+  server: 138.199.55.246
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇸🇪 瑞典 04
   server: 138.199.55.230
   port: 1270
@@ -47,19 +49,133 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 05
-  server: ws.dhafhdtjdti.site
-  port: 2053
+  server: 2.26.124.209
+  port: 443
   udp: true
   type: vless
-  uuid: 9f749472-c636-4c5a-af51-7f8feefaac81
+  uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
+  flow: xtls-rprx-vision
   tls: true
-  servername: ws.dhafhdtjdti.site
+  reality-opts:
+    public-key: aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk
+    short-id: '54325343'
+  servername: gateway.icloud.com
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 06
+  server: 62.93.166.155
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇪 瑞典 07
+  server: 88.216.130.144
+  port: 8450
+  udp: true
+  type: vless
+  uuid: 97eec42d-e215-408b-aebd-761c9d7871d0
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Q7sxkYZI8_spO92K6SQ1uRRhol1jsKLGGEH8I3n1dGk
+    short-id: dfcaa73fff344242
+  servername: se-edge.airlinesvpn.com
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 08
+  server: 62.93.166.168
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇪 瑞典 09
+  server: 201.58.187.107
+  port: 8228
+  udp: true
+  type: trojan
+  password: pHLdtRnEC5stYZvt9GqMyMYx215AskPW
+  sni: sw100.marshonet.store
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: trgrpc
+- name: 🇸🇪 瑞典 10
+  server: 62.93.166.184
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 11
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: 🇸🇪 瑞典 12
+  server: my-site-7bmmxp6n.gcorecdn.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: b7feb952-09d2-4b69-a658-9936b05c126c
+  tls: true
+  servername: my-site-7bmmxp6n.gcorecdn.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /mohmd7
+    headers:
+      Host: my-site-7bmmxp6n.gcorecdn.com
+- name: 🇸🇪 瑞典 13
+  server: 13.49.210.251
+  port: 2083
+  udp: true
+  type: vless
+  uuid: cdd6fdc9-6400-4545-aae1-e6d4d16bbab3
+  tls: true
+  servername: 13.49.210.251
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /
-- name: 🇸🇪 瑞典 06
+    path: /x46rfu
+- name: 🇸🇪 瑞典 14
+  server: fi2.stich.my
+  port: 443
+  udp: true
+  type: vless
+  uuid: bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
+    short-id: 305321c34191f1f3
+  servername: fi2.stich.my
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 15
   server: 5.178.109.174
   port: 14430
   udp: true
@@ -68,8 +184,19 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 5.178.109.174
+- name: 🇸🇪 瑞典 16
+  server: no.cloudbai.bond
+  port: 12961
+  udp: true
+  type: vless
+  uuid: 5084f2b7-ebe1-4a8d-857a-559a9343fbb9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
+    short-id: f1d06fbb
+  servername: www.microsoft.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,6 +208,16 @@ proxy-groups:
   - 🇸🇪 瑞典 04
   - 🇸🇪 瑞典 05
   - 🇸🇪 瑞典 06
+  - 🇸🇪 瑞典 07
+  - 🇸🇪 瑞典 08
+  - 🇸🇪 瑞典 09
+  - 🇸🇪 瑞典 10
+  - 🇸🇪 瑞典 11
+  - 🇸🇪 瑞典 12
+  - 🇸🇪 瑞典 13
+  - 🇸🇪 瑞典 14
+  - 🇸🇪 瑞典 15
+  - 🇸🇪 瑞典 16
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -92,5 +229,15 @@ proxy-groups:
   - 🇸🇪 瑞典 04
   - 🇸🇪 瑞典 05
   - 🇸🇪 瑞典 06
+  - 🇸🇪 瑞典 07
+  - 🇸🇪 瑞典 08
+  - 🇸🇪 瑞典 09
+  - 🇸🇪 瑞典 10
+  - 🇸🇪 瑞典 11
+  - 🇸🇪 瑞典 12
+  - 🇸🇪 瑞典 13
+  - 🇸🇪 瑞典 14
+  - 🇸🇪 瑞典 15
+  - 🇸🇪 瑞典 16
 rules:
 - MATCH,PROXIES

@@ -14,6 +14,130 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 02",
+      "server": "201.4.100.9",
+      "server_port": 443,
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "betmenvpn.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
+          "short_id": "29ec2393169cc890"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 03",
+      "server": "45.145.56.191",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.145.56.78",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 04",
+      "server": "leviko-de5219.shopingggg.ir",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "de.omgcloud.ru",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 05",
+      "server": "193.41.86.1",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "193.41.86.1",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 06",
+      "server": "185.126.67.30",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "de4.omgcloud.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 07",
+      "server": "45.15.161.5",
+      "server_port": 443,
+      "uuid": "018cc321-b683-400c-84df-9f94fc14e44f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "c3f5cb9e.fi23.h1clayd.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4",
+          "short_id": "aaf5efcafe9a1b1e"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 08",
       "server": "46.29.255.123",
       "server_port": 59539,
       "uuid": "30572b57-f5ab-4eb8-82d4-a24d399b99f6",
@@ -38,7 +162,13 @@
       "outbounds": [
         "auto",
         "🇸🇨 塞舌尔 01",
-        "🇸🇨 塞舌尔 02"
+        "🇸🇨 塞舌尔 02",
+        "🇸🇨 塞舌尔 03",
+        "🇸🇨 塞舌尔 04",
+        "🇸🇨 塞舌尔 05",
+        "🇸🇨 塞舌尔 06",
+        "🇸🇨 塞舌尔 07",
+        "🇸🇨 塞舌尔 08"
       ]
     },
     {
@@ -46,7 +176,13 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇨 塞舌尔 01",
-        "🇸🇨 塞舌尔 02"
+        "🇸🇨 塞舌尔 02",
+        "🇸🇨 塞舌尔 03",
+        "🇸🇨 塞舌尔 04",
+        "🇸🇨 塞舌尔 05",
+        "🇸🇨 塞舌尔 06",
+        "🇸🇨 塞舌尔 07",
+        "🇸🇨 塞舌尔 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,22 +5,21 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇾 塞浦路斯 01",
-      "server": "2.56.120.58",
+      "tag": "🇮🇩 印尼 01",
+      "server": "130.94.95.126",
       "server_port": 443,
-      "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
-      "flow": "xtls-rprx-vision",
+      "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
       "tls": {
         "enabled": true,
-        "server_name": "addons.mozilla.org",
+        "server_name": "navi.bankrate.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "6eTNHX_npN0Aque_9DzrUuEAG9l3BPwYYWHCYj4v-2U",
-          "short_id": "fa25a553"
+          "public_key": "UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc",
+          "short_id": "2da72ce6"
         }
       }
     },
@@ -29,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇾 塞浦路斯 01"
+        "🇮🇩 印尼 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇾 塞浦路斯 01"
+        "🇮🇩 印尼 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
