@@ -38,12 +38,21 @@
       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 03",
+      "server": "8.209.73.203",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇩🇪 德国 01",
-        "🇩🇪 德国 02"
+        "🇩🇪 德国 02",
+        "🇩🇪 德国 03"
       ]
     },
     {
@@ -51,7 +60,8 @@
       "tag": "auto",
       "outbounds": [
         "🇩🇪 德国 01",
-        "🇩🇪 德国 02"
+        "🇩🇪 德国 02",
+        "🇩🇪 德国 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

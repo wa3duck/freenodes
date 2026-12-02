@@ -11,17 +11,26 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: qpowi_vip_tunnel_2026_secure
+- name: 🇰🇷 韩国 02
+  server: 49.254.204.133
+  port: 1774
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 1234!@#$
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇰🇷 韩国 01
+  - 🇰🇷 韩国 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇰🇷 韩国 01
+  - 🇰🇷 韩国 02
 rules:
 - MATCH,PROXIES

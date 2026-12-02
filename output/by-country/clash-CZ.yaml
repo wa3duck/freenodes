@@ -5,17 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 01
-  server: 153.76.190.31
-  port: 2083
+  server: 91.199.147.41
+  port: 443
   udp: true
   type: vless
-  uuid: 351a6c8f-82cd-4f0e-a91b-d94a03878d3e
+  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
   tls: true
-  servername: speedtestmark.com
+  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vless-ws
+    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome
+    headers:
+      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
 proxy-groups:
 - name: PROXIES
   type: select

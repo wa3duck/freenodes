@@ -4,30 +4,32 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 01",
-      "server": "tr1.pedramhost.ir",
-      "server_port": 57367,
-      "uuid": "f3a4b1fe-3090-4c79-af4c-e6712ab1f83f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "DN5-6pEo8XE3S7MzxzNFVCPPRk87KirDt8yUybpdmWE",
-          "short_id": "9fddc2f52909d4d3"
-        }
-      }
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
+      "method": "chacha20-ietf-poly1305",
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
     },
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 02",
-      "server": "37.221.76.117",
+      "server": "still-bar-5702.vpnetwork3567.workers.dev",
+      "server_port": 443,
+      "uuid": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "tls": {
+        "enabled": true,
+        "server_name": "still-bar-5702.vpnetwork3567.workers.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 03",
+      "server": "37.221.76.116",
       "server_port": 2092,
       "uuid": "ca21222b-caf1-4418-b404-345ea713daa4",
       "flow": "xtls-rprx-vision",
@@ -44,14 +46,6 @@
           "short_id": "716b7eba38125f3a"
         }
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 03",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
     },
     {
       "type": "selector",

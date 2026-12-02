@@ -27,34 +27,18 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇦 沙特 02",
-      "server": "149.104.94.148",
-      "server_port": 80,
-      "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
-      "transport": {
-        "type": "ws",
-        "path": "/platform128",
-        "headers": {
-          "Host": "platform128.halalkhor.info"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇦 沙特 01",
-        "🇸🇦 沙特 02"
+        "🇸🇦 沙特 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇦 沙特 01",
-        "🇸🇦 沙特 02"
+        "🇸🇦 沙特 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

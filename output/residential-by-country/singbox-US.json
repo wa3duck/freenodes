@@ -4,17 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇱🇰 斯里兰卡 01",
-      "server": "104.18.30.133",
-      "server_port": 8080,
-      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "free.nadun.store"
-        }
+      "type": "trojan",
+      "tag": "🇺🇸 美国 01",
+      "server": "12.217.32.106",
+      "server_port": 443,
+      "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
+      "tls": {
+        "enabled": true,
+        "server_name": "a7x2a06a22.boredgamings.xyz",
+        "insecure": false
       }
     },
     {
@@ -22,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇰 斯里兰卡 01"
+        "🇺🇸 美国 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇰 斯里兰卡 01"
+        "🇺🇸 美国 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

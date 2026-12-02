@@ -5,35 +5,44 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 01
-  server: 194.87.69.12
-  port: 18443
+  server: 193.233.127.209
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
+  type: hysteria2
+  password: b1490307-d693-4392-8f32-a3f7cc139202
+  sni: trendslate.nem-osh-rkp.net
+  skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 02
+  server: 145.249.109.248
+  port: 443
+  udp: true
+  type: vless
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
+    short-id: 29455a3a790acbd0
+  servername: mcsp.67resserv67.info
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 03
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 🇷🇺 俄罗斯 03
-  server: 185.22.152.168
-  port: 18443
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p
+  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
 - name: 🇷🇺 俄罗斯 04
   server: 194.26.229.207
   port: 2200
   udp: true
   type: vless
-  uuid: f2d2907c-1d74-43eb-8fd2-fc55dfd92427
+  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
   network: ws
   ws-opts:
     path: /v1
+    headers:
+      Host: rzd.ru
 - name: 🇷🇺 俄罗斯 05
   server: 136.148.83.69
   port: 443
@@ -51,69 +60,36 @@ proxies:
   tls: true
   servername: vps3.nemnogogo.com
   skip-cert-verify: false
+  client-fingerprint: safari
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
 - name: 🇷🇺 俄罗斯 07
-  server: 188.130.233.145
-  port: 8504
-  udp: true
-  type: vless
-  uuid: cfa3db8f-198c-49d4-94ef-ac778c34879c
-  flow: xtls-rprx-vision
-  tls: true
-  servername: fasile.karzino-connected.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 08
-  server: 103.88.243.142
-  port: 11592
-  udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: srv-17e124
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 09
-  server: 201.34.129.176
-  port: 8443
-  udp: true
-  type: vless
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
-  tls: true
-  servername: v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v18-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 10
-  server: 201.34.129.176
+  server: 212.233.90.78
   port: 443
   udp: true
   type: vless
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
+  uuid: 9548ef84-b54d-41dc-b17c-9da21d52ba82
+  flow: xtls-rprx-vision
   tls: true
-  servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 11
-  server: 159.194.197.39
-  port: 8443
+  reality-opts:
+    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
+    short-id: 2c6df23e
+  servername: birch-ledger.justext.space
+  client-fingerprint: edge
+- name: 🇷🇺 俄罗斯 08
+  server: 194.26.229.207
+  port: 4100
   udp: true
   type: vless
-  uuid: f292f543-0e0c-4e36-9b38-970c50dac445
-  tls: true
-  servername: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 12
-  server: xssite.webredirect.org
+  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
+  network: ws
+  ws-opts:
+    path: /v1
+    headers:
+      Host: live.ok.ru
+- name: 🇷🇺 俄罗斯 09
+  server: 147.45.175.81
   port: 443
   udp: true
   type: vless
@@ -121,11 +97,11 @@ proxies:
   tls: true
   servername: xssite.webredirect.org
   skip-cert-verify: false
-  client-fingerprint: random
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-ru
-- name: 🇷🇺 俄罗斯 13
+- name: 🇷🇺 俄罗斯 10
   server: 83.141.70.167
   port: 443
   udp: true
@@ -138,149 +114,7 @@ proxies:
     short-id: 8b8dd8a1c0c468d3
   servername: ch.primarymaster.online
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 14
-  server: 159.194.229.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: de541dcc-653b-42a9-9609-ce3646cb81d1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-    short-id: '00000000'
-  servername: static.rutube.ru
-  client-fingerprint: qq
-- name: 🇷🇺 俄罗斯 15
-  server: 45.80.69.225
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
-  tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 16
-  server: 45.80.69.225
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
-  tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 17
-  server: 45.80.69.225
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
-  tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 18
-  server: 45.80.69.225
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
-  tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 19
-  server: 45.80.69.225
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
-  tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 20
-  server: 212.233.90.78
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9548ef84-b54d-41dc-b17c-9da21d52ba82
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
-    short-id: 2c6df23e
-  servername: birch-ledger.justext.space
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 21
-  server: 194.156.117.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 22
-  server: 194.156.117.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 23
-  server: 194.156.117.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇷🇺 俄罗斯 24
-  server: 194.156.117.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 25
+- name: 🇷🇺 俄罗斯 11
   server: 95.129.236.117
   port: 443
   udp: true
@@ -295,21 +129,33 @@ proxies:
     path: /edge/node8/push
     headers:
       Host: cdn.dash.gearmonster.org
-- name: 🇷🇺 俄罗斯 26
-  server: 196.245.52.183
+- name: 🇷🇺 俄罗斯 12
+  server: 79.182.70.232
   port: 443
   udp: true
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
   reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 13
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  udp: true
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xinnusvpn.duckdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -328,19 +174,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 11
   - 🇷🇺 俄罗斯 12
   - 🇷🇺 俄罗斯 13
-  - 🇷🇺 俄罗斯 14
-  - 🇷🇺 俄罗斯 15
-  - 🇷🇺 俄罗斯 16
-  - 🇷🇺 俄罗斯 17
-  - 🇷🇺 俄罗斯 18
-  - 🇷🇺 俄罗斯 19
-  - 🇷🇺 俄罗斯 20
-  - 🇷🇺 俄罗斯 21
-  - 🇷🇺 俄罗斯 22
-  - 🇷🇺 俄罗斯 23
-  - 🇷🇺 俄罗斯 24
-  - 🇷🇺 俄罗斯 25
-  - 🇷🇺 俄罗斯 26
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -359,18 +192,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 11
   - 🇷🇺 俄罗斯 12
   - 🇷🇺 俄罗斯 13
-  - 🇷🇺 俄罗斯 14
-  - 🇷🇺 俄罗斯 15
-  - 🇷🇺 俄罗斯 16
-  - 🇷🇺 俄罗斯 17
-  - 🇷🇺 俄罗斯 18
-  - 🇷🇺 俄罗斯 19
-  - 🇷🇺 俄罗斯 20
-  - 🇷🇺 俄罗斯 21
-  - 🇷🇺 俄罗斯 22
-  - 🇷🇺 俄罗斯 23
-  - 🇷🇺 俄罗斯 24
-  - 🇷🇺 俄罗斯 25
-  - 🇷🇺 俄罗斯 26
 rules:
 - MATCH,PROXIES

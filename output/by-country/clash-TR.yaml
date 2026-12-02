@@ -5,20 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 01
-  server: tr1.pedramhost.ir
-  port: 57367
+  server: tr.subscriptionservice.ir
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+- name: 🇹🇷 土耳其 02
+  server: still-bar-5702.vpnetwork3567.workers.dev
+  port: 443
   udp: true
   type: vless
-  uuid: f3a4b1fe-3090-4c79-af4c-e6712ab1f83f
-  flow: xtls-rprx-vision
+  uuid: 963A4918-A630-29DA-A873-093CDF8AD784
   tls: true
-  reality-opts:
-    public-key: DN5-6pEo8XE3S7MzxzNFVCPPRk87KirDt8yUybpdmWE
-    short-id: 9fddc2f52909d4d3
-  servername: play.google.com
-  client-fingerprint: firefox
-- name: 🇹🇷 土耳其 02
-  server: 37.221.76.117
+  servername: still-bar-5702.vpnetwork3567.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇹🇷 土耳其 03
+  server: 37.221.76.116
   port: 2092
   udp: true
   type: vless
@@ -30,13 +36,6 @@ proxies:
     short-id: 716b7eba38125f3a
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇹🇷 土耳其 03
-  server: tr.subscriptionservice.ir
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
 proxy-groups:
 - name: PROXIES
   type: select

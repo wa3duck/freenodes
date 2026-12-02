@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 01",
-      "server": "151.241.19.29",
+      "server": "151.241.19.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 02",
-      "server": "151.241.19.36",
+      "server": "151.241.19.29",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,27 +22,6 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 03",
-      "server": "153.52.155.139",
-      "server_port": 8459,
-      "uuid": "1466443a-f581-4df6-869b-8c6b4e07cff0",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "nl-edge.airlinesvpn.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "mTSn98b4yZG3im3ITn-kNLPbT8ljc9ILvAqiT4jyKXk",
-          "short_id": "0f0e381ec0c4690d"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 04",
       "server": "2.27.244.54",
       "server_port": 443,
       "uuid": "0bd8c571-79e9-413a-8d82-e59ee8654834",
@@ -52,7 +31,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         }
       },
       "transport": {
@@ -62,7 +41,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 05",
+      "tag": "🇦🇪 阿联酋 04",
       "server": "95.174.68.188",
       "server_port": 14430,
       "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
@@ -76,16 +55,12 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 06",
-      "server": "84.235.244.108",
+      "tag": "🇦🇪 阿联酋 05",
+      "server": "uae.unixzone.us",
       "server_port": 22573,
       "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
       "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "uae.unixzone.us"
-        }
+        "type": "ws"
       }
     },
     {
@@ -97,8 +72,7 @@
         "🇦🇪 阿联酋 02",
         "🇦🇪 阿联酋 03",
         "🇦🇪 阿联酋 04",
-        "🇦🇪 阿联酋 05",
-        "🇦🇪 阿联酋 06"
+        "🇦🇪 阿联酋 05"
       ]
     },
     {
@@ -109,8 +83,7 @@
         "🇦🇪 阿联酋 02",
         "🇦🇪 阿联酋 03",
         "🇦🇪 阿联酋 04",
-        "🇦🇪 阿联酋 05",
-        "🇦🇪 阿联酋 06"
+        "🇦🇪 阿联酋 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

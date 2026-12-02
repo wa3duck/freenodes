@@ -5,21 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 01
-  server: 45.144.164.241
-  port: 1081
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ilo6o4xrzbcphakg
-- name: 🇹🇭 泰国 02
-  server: 119.46.51.45
-  port: 37515
-  udp: true
-  type: vmess
-  uuid: 9b76bc31-17a5-4454-934a-8d5fb602cd70
-  alterId: 0
-  cipher: auto
-- name: 🇹🇭 泰国 03
   server: 108.138.26.63
   port: 80
   udp: true
@@ -36,15 +21,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇭 泰国 01
-  - 🇹🇭 泰国 02
-  - 🇹🇭 泰国 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇭 泰国 01
-  - 🇹🇭 泰国 02
-  - 🇹🇭 泰国 03
 rules:
 - MATCH,PROXIES

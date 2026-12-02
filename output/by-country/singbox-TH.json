@@ -4,24 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇭 泰国 01",
-      "server": "45.144.164.241",
-      "server_port": 1081,
-      "method": "chacha20-ietf-poly1305",
-      "password": "ilo6o4xrzbcphakg"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 02",
-      "server": "119.46.51.45",
-      "server_port": 37515,
-      "uuid": "9b76bc31-17a5-4454-934a-8d5fb602cd70",
-      "security": "auto"
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇭 泰国 03",
+      "tag": "🇹🇭 泰国 01",
       "server": "108.138.26.63",
       "server_port": 80,
       "uuid": "05f53797-bd04-4006-8a78-41c071e67837",
@@ -38,18 +22,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 01",
-        "🇹🇭 泰国 02",
-        "🇹🇭 泰国 03"
+        "🇹🇭 泰国 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 01",
-        "🇹🇭 泰国 02",
-        "🇹🇭 泰国 03"
+        "🇹🇭 泰国 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

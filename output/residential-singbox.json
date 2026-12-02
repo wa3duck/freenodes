@@ -38,59 +38,64 @@
       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 03",
-      "server": "188.132.174.62",
-      "server_port": 42238,
-      "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
-      "transport": {
-        "type": "ws",
-        "path": "/websocket"
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 03",
+      "server": "8.209.73.203",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸 美国 04",
+      "server": "12.217.32.106",
+      "server_port": 443,
+      "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
+      "tls": {
+        "enabled": true,
+        "server_name": "a7x2a06a22.boredgamings.xyz",
+        "insecure": false
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 04",
+      "tag": "🇰🇷 韩国 05",
       "server": "211.233.33.228",
       "server_port": 8388,
       "method": "aes-256-gcm",
       "password": "qpowi_vip_tunnel_2026_secure"
     },
     {
-      "type": "vless",
-      "tag": "🇮🇩 印尼 05",
-      "server": "130.94.95.126",
-      "server_port": 443,
-      "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
-      "tls": {
-        "enabled": true,
-        "server_name": "navi.bankrate.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc",
-          "short_id": "2da72ce6"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 06",
+      "server": "49.254.204.133",
+      "server_port": 1774,
+      "method": "aes-256-cfb",
+      "password": "1234!@#$"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 07",
+      "server": "195.133.135.238",
+      "server_port": 10086,
+      "uuid": "b831381d-6324-4d53-ad4f-8cda48b30811",
+      "security": "auto"
     },
     {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 06",
-      "server": "quick.634570.xyz",
-      "server_port": 34567,
-      "password": "alvin9999.com",
+      "tag": "🇭🇰 中国香港 08",
+      "server": "116.48.34.227",
+      "server_port": 443,
+      "password": "fcd39788-ca23-11ed-86e2-f23c913c8d2b",
       "tls": {
         "enabled": true,
-        "server_name": "quick.634570.xyz",
+        "server_name": "610dd534-tpneo0-u2e9xs-2b2n.hk3.hyhuawei.com",
         "insecure": false
       }
     },
     {
       "type": "anytls",
-      "tag": "🇭🇰 中国香港 07",
+      "tag": "🇭🇰 中国香港 09",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -101,46 +106,19 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 08",
-      "server": "188.114.97.1",
-      "server_port": 443,
-      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
-      "tls": {
-        "enabled": true,
-        "server_name": "orc.a56.me",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdnws",
-        "headers": {
-          "Host": "orc.a56.me"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 09",
-      "server": "195.133.135.238",
-      "server_port": 10086,
-      "uuid": "b831381d-6324-4d53-ad4f-8cda48b30811",
-      "security": "auto"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇩🇪 德国 01",
         "🇩🇪 德国 02",
-        "🇹🇷 土耳其 03",
-        "🇰🇷 韩国 04",
-        "🇮🇩 印尼 05",
-        "🇭🇰 中国香港 06",
-        "🇭🇰 中国香港 07",
-        "🇹🇭 泰国 08",
-        "🇸🇬 新加坡 09"
+        "🇩🇪 德国 03",
+        "🇺🇸 美国 04",
+        "🇰🇷 韩国 05",
+        "🇰🇷 韩国 06",
+        "🇸🇬 新加坡 07",
+        "🇭🇰 中国香港 08",
+        "🇭🇰 中国香港 09"
       ]
     },
     {
@@ -149,13 +127,13 @@
       "outbounds": [
         "🇩🇪 德国 01",
         "🇩🇪 德国 02",
-        "🇹🇷 土耳其 03",
-        "🇰🇷 韩国 04",
-        "🇮🇩 印尼 05",
-        "🇭🇰 中国香港 06",
-        "🇭🇰 中国香港 07",
-        "🇹🇭 泰国 08",
-        "🇸🇬 新加坡 09"
+        "🇩🇪 德国 03",
+        "🇺🇸 美国 04",
+        "🇰🇷 韩国 05",
+        "🇰🇷 韩国 06",
+        "🇸🇬 新加坡 07",
+        "🇭🇰 中国香港 08",
+        "🇭🇰 中国香港 09"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
