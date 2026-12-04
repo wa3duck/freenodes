@@ -5,21 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 罗马尼亚 01
-  server: 82.152.132.211
-  port: 8044
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
-- name: 🇷🇴 罗马尼亚 02
-  server: 185.156.44.99
-  port: 443
-  udp: true
-  type: hysteria2
-  password: gf1:gfhysteria2024
-  sni: css.rbxcdn.com
-  skip-cert-verify: true
-- name: 🇷🇴 罗马尼亚 03
   server: 46.28.67.55
   port: 443
   udp: true
@@ -31,35 +16,15 @@ proxies:
     public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇷🇴 罗马尼亚 04
-  server: 168.113.253.145
+  client-fingerprint: random
+- name: 🇷🇴 罗马尼亚 02
+  server: 185.156.44.99
   port: 443
   udp: true
-  type: vless
-  uuid: 2765f87d-9245-4109-9b29-b3750c8dce49
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
-    short-id: a9dc98a7dc87a7dc
-  servername: pawuk.belka.tv
-  client-fingerprint: firefox
-- name: 🇷🇴 罗马尼亚 05
-  server: 104.21.26.207
-  port: 443
-  udp: true
-  type: vless
-  uuid: 50414e45-4c5f-5a45-5553-647c99716a54
-  tls: true
-  servername: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/647c99716a54/loc-0
-    headers:
-      Host: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
+  type: hysteria2
+  password: gf1:gfhysteria2024
+  sni: google.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,9 +32,6 @@ proxy-groups:
   - AUTO
   - 🇷🇴 罗马尼亚 01
   - 🇷🇴 罗马尼亚 02
-  - 🇷🇴 罗马尼亚 03
-  - 🇷🇴 罗马尼亚 04
-  - 🇷🇴 罗马尼亚 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -77,8 +39,5 @@ proxy-groups:
   proxies:
   - 🇷🇴 罗马尼亚 01
   - 🇷🇴 罗马尼亚 02
-  - 🇷🇴 罗马尼亚 03
-  - 🇷🇴 罗马尼亚 04
-  - 🇷🇴 罗马尼亚 05
 rules:
 - MATCH,PROXIES

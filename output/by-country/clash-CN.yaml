@@ -5,13 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇳 CN 01
-  server: dog-hk.kunlun01dns.com
-  port: 21022
+  server: 39.108.113.127
+  port: 10086
   udp: true
   type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  uuid: 256eef44-c312-41fd-b9b4-48c329744fee
   alterId: 0
   cipher: auto
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select

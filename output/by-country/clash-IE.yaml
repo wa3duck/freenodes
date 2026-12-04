@@ -4,28 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇭 泰国 01
-  server: 108.138.26.63
-  port: 80
+- name: 🇮🇪 爱尔兰 01
+  server: 34.253.72.154
+  port: 443
   udp: true
-  type: vless
-  uuid: 05f53797-bd04-4006-8a78-41c071e67837
-  network: ws
-  ws-opts:
-    path: /tikvpn2/
-    headers:
-      Host: d27g7kjkk3cw22.cloudfront.net
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇭 泰国 01
+  - 🇮🇪 爱尔兰 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇭 泰国 01
+  - 🇮🇪 爱尔兰 01
 rules:
 - MATCH,PROXIES

@@ -5,14 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 01
-  server: 116.48.34.227
-  port: 443
+  server: ddrr2.tube-cat.com
+  port: 31730
   udp: true
-  type: hysteria2
-  password: fcd39788-ca23-11ed-86e2-f23c913c8d2b
-  sni: 610dd534-tpneo0-u2e9xs-2b2n.hk3.hyhuawei.com
-  skip-cert-verify: false
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: r.hk13.cat.bilibili.com
+  skip-cert-verify: true
 - name: 🇭🇰 中国香港 02
+  server: ddrr2.tube-cat.com
+  port: 30492
+  udp: true
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: r.hk9.cat.bilibili.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 03
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -27,6 +35,7 @@ proxy-groups:
   - AUTO
   - 🇭🇰 中国香港 01
   - 🇭🇰 中国香港 02
+  - 🇭🇰 中国香港 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -34,5 +43,6 @@ proxy-groups:
   proxies:
   - 🇭🇰 中国香港 01
   - 🇭🇰 中国香港 02
+  - 🇭🇰 中国香港 03
 rules:
 - MATCH,PROXIES

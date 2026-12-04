@@ -13,39 +13,39 @@ proxies:
   password: GeregetR8cvQHzYr
 - name: 🇧🇬 保加利亚 02
   server: 213.183.63.60
-  port: 9098
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: aLpQtfEZe445QyHk
-- name: 🇧🇬 保加利亚 03
-  server: 213.183.63.60
   port: 9064
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: cp8pRSUAyLhTfVWH
+- name: 🇧🇬 保加利亚 03
+  server: 213.183.63.60
+  port: 9061
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 4R3hUfZ2FHhDmNcP
 - name: 🇧🇬 保加利亚 04
   server: 213.183.63.60
-  port: 9029
+  port: 9054
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: dU3DSNS8wYPXzEKw
+  password: VcFuyXvND2yQWSFY
 - name: 🇧🇬 保加利亚 05
-  server: 213.183.63.60
-  port: 9066
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 2KUaE2a8NWTvuCZ3
-- name: 🇧🇬 保加利亚 06
   server: 213.183.63.60
   port: 9028
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 9eeJ2fwnZA5Fxgz8
+- name: 🇧🇬 保加利亚 06
+  server: 213.183.63.60
+  port: 9098
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: aLpQtfEZe445QyHk
 - name: 🇧🇬 保加利亚 07
   server: 213.183.63.60
   port: 9049
@@ -55,39 +55,12 @@ proxies:
   password: PRBf4BS2HvJqtWxY
 - name: 🇧🇬 保加利亚 08
   server: 213.183.63.60
-  port: 9085
+  port: 9066
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 9ej82EKe2gq7gLAM
+  password: 2KUaE2a8NWTvuCZ3
 - name: 🇧🇬 保加利亚 09
-  server: 213.183.63.60
-  port: 9054
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
-- name: 🇧🇬 保加利亚 10
-  server: 213.183.63.60
-  port: 9061
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 4R3hUfZ2FHhDmNcP
-- name: 🇧🇬 保加利亚 11
-  server: 195.123.226.21
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6589c320-db68-43cd-a273-b46299bab355
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
-    short-id: 77bb0d07bddbc832
-  servername: gateway.icloud.com
-  client-fingerprint: random
-- name: 🇧🇬 保加利亚 12
   server: 170.168.43.28
   port: 443
   udp: true
@@ -100,7 +73,20 @@ proxies:
     short-id: c8ac2d3510a3907b
   servername: betmenvpn.store
   client-fingerprint: firefox
-- name: 🇧🇬 保加利亚 13
+- name: 🇧🇬 保加利亚 10
+  server: 195.123.226.21
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+    short-id: 77bb0d07bddbc832
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+- name: 🇧🇬 保加利亚 11
   server: 194.147.88.91
   port: 20116
   udp: true
@@ -112,7 +98,7 @@ proxies:
     public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
     short-id: c8ac2d3510a3907b
   servername: betmenvpn.store
-  client-fingerprint: edge
+  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select
@@ -129,8 +115,6 @@ proxy-groups:
   - 🇧🇬 保加利亚 09
   - 🇧🇬 保加利亚 10
   - 🇧🇬 保加利亚 11
-  - 🇧🇬 保加利亚 12
-  - 🇧🇬 保加利亚 13
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -147,7 +131,5 @@ proxy-groups:
   - 🇧🇬 保加利亚 09
   - 🇧🇬 保加利亚 10
   - 🇧🇬 保加利亚 11
-  - 🇧🇬 保加利亚 12
-  - 🇧🇬 保加利亚 13
 rules:
 - MATCH,PROXIES

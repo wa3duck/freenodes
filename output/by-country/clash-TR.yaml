@@ -5,52 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 01
-  server: tr.subscriptionservice.ir
-  port: 2089
+  server: sclass-01.catcat321.com
+  port: 20018
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-- name: 🇹🇷 土耳其 02
-  server: still-bar-5702.vpnetwork3567.workers.dev
-  port: 443
-  udp: true
-  type: vless
-  uuid: 963A4918-A630-29DA-A873-093CDF8AD784
-  tls: true
-  servername: still-bar-5702.vpnetwork3567.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇹🇷 土耳其 03
-  server: 37.221.76.116
-  port: 2092
-  udp: true
-  type: vless
-  uuid: ca21222b-caf1-4418-b404-345ea713daa4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
-    short-id: 716b7eba38125f3a
-  servername: www.apple.com
-  client-fingerprint: chrome
+  type: trojan
+  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
+  sni: sclass-01.catcat321.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 01
-  - 🇹🇷 土耳其 02
-  - 🇹🇷 土耳其 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 01
-  - 🇹🇷 土耳其 02
-  - 🇹🇷 土耳其 03
 rules:
 - MATCH,PROXIES

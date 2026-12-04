@@ -22,35 +22,34 @@ proxies:
     public-key: EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI
     short-id: 349f9f0a3b3c50ea
   servername: push.shiftsforge.com
-  client-fingerprint: ios
+  client-fingerprint: safari
   network: grpc
   grpc-opts:
     grpc-service-name: stats.v1.MetricsService
 - name: 🇸🇪 瑞典 03
-  server: 2.26.124.209
-  port: 443
+  server: 62.93.166.168
+  port: 52014
   udp: true
   type: vless
-  uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk
-    short-id: '54325343'
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇸🇪 瑞典 04
-  server: 138.124.86.230
-  port: 48115
+  server: 138.199.55.230
+  port: 1270
   udp: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: 138-124-86-230.sslip.io
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
 - name: 🇸🇪 瑞典 05
   server: 138.199.55.246
   port: 52014
@@ -63,30 +62,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇸🇪 瑞典 06
-  server: 5.178.109.174
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
-- name: 🇸🇪 瑞典 07
-  server: 62.93.166.184
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 08
   server: 62.93.166.155
   port: 52014
   udp: true
@@ -99,17 +76,19 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇸🇪 瑞典 09
-  server: 138.199.55.230
-  port: 1270
+- name: 🇸🇪 瑞典 07
+  server: 138.124.86.230
+  port: 48115
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   tls: true
-  servername: xmfhlpy.com
+  servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
 proxy-groups:
 - name: PROXIES
   type: select
@@ -122,8 +101,6 @@ proxy-groups:
   - 🇸🇪 瑞典 05
   - 🇸🇪 瑞典 06
   - 🇸🇪 瑞典 07
-  - 🇸🇪 瑞典 08
-  - 🇸🇪 瑞典 09
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -136,7 +113,5 @@ proxy-groups:
   - 🇸🇪 瑞典 05
   - 🇸🇪 瑞典 06
   - 🇸🇪 瑞典 07
-  - 🇸🇪 瑞典 08
-  - 🇸🇪 瑞典 09
 rules:
 - MATCH,PROXIES

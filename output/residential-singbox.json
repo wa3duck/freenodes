@@ -4,98 +4,44 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇩🇪 德国 01",
-      "server": "172.64.88.98",
-      "server_port": 443,
-      "uuid": "afa524de-2b93-4be9-b846-6bc88d8a2ce1",
-      "tls": {
-        "enabled": true,
-        "server_name": "1v5Vp5jsQ611A5dsm.PAges.dEV",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vl/fbo164EXEqNcjQ9WdWcK?ed=2560",
-        "headers": {
-          "Host": "1v5vp5jsq611a5dsm.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 02",
-      "server": "8.209.80.17",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 03",
-      "server": "8.209.73.203",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-    },
-    {
       "type": "trojan",
-      "tag": "🇺🇸 美国 04",
+      "tag": "🇺🇸 美国 01",
       "server": "12.217.32.106",
       "server_port": 443,
       "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
       "tls": {
         "enabled": true,
         "server_name": "a7x2a06a22.boredgamings.xyz",
-        "insecure": false
+        "insecure": true
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 05",
-      "server": "211.233.33.228",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "qpowi_vip_tunnel_2026_secure"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 06",
-      "server": "49.254.204.133",
-      "server_port": 1774,
-      "method": "aes-256-cfb",
-      "password": "1234!@#$"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 07",
-      "server": "195.133.135.238",
-      "server_port": 10086,
-      "uuid": "b831381d-6324-4d53-ad4f-8cda48b30811",
-      "security": "auto"
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 08",
-      "server": "116.48.34.227",
-      "server_port": 443,
-      "password": "fcd39788-ca23-11ed-86e2-f23c913c8d2b",
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 02",
+      "server": "ddrr2.tube-cat.com",
+      "server_port": 31730,
+      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
       "tls": {
         "enabled": true,
-        "server_name": "610dd534-tpneo0-u2e9xs-2b2n.hk3.hyhuawei.com",
-        "insecure": false
+        "server_name": "r.hk13.cat.bilibili.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 03",
+      "server": "ddrr2.tube-cat.com",
+      "server_port": 30492,
+      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "r.hk9.cat.bilibili.com",
+        "insecure": true
       }
     },
     {
       "type": "anytls",
-      "tag": "🇭🇰 中国香港 09",
+      "tag": "🇭🇰 中国香港 04",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -106,34 +52,52 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇰🇷 韩国 05",
+      "server": "ddrr1.tube-cat.com",
+      "server_port": 24977,
+      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "r.kr2.cat.bilibili.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇰🇷 韩国 06",
+      "server": "ddrr1.tube-cat.com",
+      "server_port": 32896,
+      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "r.kr2.cat.bilibili.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 01",
-        "🇩🇪 德国 02",
-        "🇩🇪 德国 03",
-        "🇺🇸 美国 04",
+        "🇺🇸 美国 01",
+        "🇭🇰 中国香港 02",
+        "🇭🇰 中国香港 03",
+        "🇭🇰 中国香港 04",
         "🇰🇷 韩国 05",
-        "🇰🇷 韩国 06",
-        "🇸🇬 新加坡 07",
-        "🇭🇰 中国香港 08",
-        "🇭🇰 中国香港 09"
+        "🇰🇷 韩国 06"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 01",
-        "🇩🇪 德国 02",
-        "🇩🇪 德国 03",
-        "🇺🇸 美国 04",
+        "🇺🇸 美国 01",
+        "🇭🇰 中国香港 02",
+        "🇭🇰 中国香港 03",
+        "🇭🇰 中国香港 04",
         "🇰🇷 韩国 05",
-        "🇰🇷 韩国 06",
-        "🇸🇬 新加坡 07",
-        "🇭🇰 中国香港 08",
-        "🇭🇰 中国香港 09"
+        "🇰🇷 韩国 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
