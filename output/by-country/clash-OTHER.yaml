@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 01
-  server: 188.114.99.137
+  server: 104.24.0.1
   port: 443
   udp: true
   type: vmess
@@ -21,84 +21,7 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 02
-  server: 188.114.99.137
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: guanwang.awsno.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 🌐 其他地区 03
-  server: 188.114.99.137
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: guanwang.awsno.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 🌐 其他地区 04
-  server: 188.114.99.137
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: guanwang.awsno.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 🌐 其他地区 05
-  server: 188.114.99.137
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: guanwang.awsno.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 🌐 其他地区 06
-  server: 104.21.7.133
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 07
-  server: 104.18.0.1
+  server: 104.18.37.116
   port: 80
   udp: true
   type: vmess
@@ -117,11 +40,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 01
   - 🌐 其他地区 02
-  - 🌐 其他地区 03
-  - 🌐 其他地区 04
-  - 🌐 其他地区 05
-  - 🌐 其他地区 06
-  - 🌐 其他地区 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -129,10 +47,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 01
   - 🌐 其他地区 02
-  - 🌐 其他地区 03
-  - 🌐 其他地区 04
-  - 🌐 其他地区 05
-  - 🌐 其他地区 06
-  - 🌐 其他地区 07
 rules:
 - MATCH,PROXIES

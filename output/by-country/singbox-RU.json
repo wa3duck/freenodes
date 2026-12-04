@@ -4,38 +4,62 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 01",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
-    },
-    {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 02",
-      "server": "145.249.109.248",
+      "tag": "🇷🇺 俄罗斯 01",
+      "server": "212.233.90.78",
       "server_port": 443,
-      "uuid": "85efb161-05b3-4329-a061-4a9acf11cd0c",
+      "uuid": "9548ef84-b54d-41dc-b17c-9da21d52ba82",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "mcsp.67resserv67.info",
+        "server_name": "birch-ledger.justext.space",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4",
-          "short_id": "29455a3a790acbd0"
+          "public_key": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
+          "short_id": "2c6df23e"
         }
       }
     },
     {
       "type": "vless",
+      "tag": "🇷🇺 俄罗斯 02",
+      "server": "vps3.nemnogogo.com",
+      "server_port": 443,
+      "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+      "tls": {
+        "enabled": true,
+        "server_name": "vps3.nemnogogo.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "mobile.api.Event"
+      }
+    },
+    {
+      "type": "hysteria2",
       "tag": "🇷🇺 俄罗斯 03",
-      "server": "195.206.235.232",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "srv-17e124.21freedom.net",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 04",
+      "server": "13.141.36.10",
       "server_port": 443,
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": {
@@ -43,7 +67,7 @@
         "server_name": "5d0319t.nl7.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -53,13 +77,63 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 05",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 06",
+      "server": "145.249.109.248",
+      "server_port": 443,
+      "uuid": "85efb161-05b3-4329-a061-4a9acf11cd0c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mcsp.67resserv67.info",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4",
+          "short_id": "29455a3a790acbd0"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 07",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 08",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇷🇺 俄罗斯 01",
         "🇷🇺 俄罗斯 02",
-        "🇷🇺 俄罗斯 03"
+        "🇷🇺 俄罗斯 03",
+        "🇷🇺 俄罗斯 04",
+        "🇷🇺 俄罗斯 05",
+        "🇷🇺 俄罗斯 06",
+        "🇷🇺 俄罗斯 07",
+        "🇷🇺 俄罗斯 08"
       ]
     },
     {
@@ -68,7 +142,12 @@
       "outbounds": [
         "🇷🇺 俄罗斯 01",
         "🇷🇺 俄罗斯 02",
-        "🇷🇺 俄罗斯 03"
+        "🇷🇺 俄罗斯 03",
+        "🇷🇺 俄罗斯 04",
+        "🇷🇺 俄罗斯 05",
+        "🇷🇺 俄罗斯 06",
+        "🇷🇺 俄罗斯 07",
+        "🇷🇺 俄罗斯 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

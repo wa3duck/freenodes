@@ -16,12 +16,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 02
-  server: sclass-01.catcat321.com
-  port: 20114
+  server: 103.88.232.55
+  port: 1270
   udp: true
-  type: trojan
-  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
-  sni: hk.catxstar.com
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES

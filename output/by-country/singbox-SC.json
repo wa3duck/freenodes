@@ -27,20 +27,43 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 02",
-      "server": "45.145.56.134",
+      "server": "45.145.56.45",
       "server_port": 443,
-      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
       "tls": {
         "enabled": true,
-        "server_name": "de5.omgcloud.ru",
+        "server_name": "45.145.56.78",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         }
       },
       "transport": {
         "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 03",
+      "server": "e89a95t.es4.nodegate.club",
+      "server_port": 443,
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
+      "tls": {
+        "enabled": true,
+        "server_name": "e89a95t.es4.nodegate.club",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM",
+          "short_id": "8723d5f85a95359d"
+        }
       }
     },
     {
@@ -49,7 +72,8 @@
       "outbounds": [
         "auto",
         "🇸🇨 塞舌尔 01",
-        "🇸🇨 塞舌尔 02"
+        "🇸🇨 塞舌尔 02",
+        "🇸🇨 塞舌尔 03"
       ]
     },
     {
@@ -57,7 +81,8 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇨 塞舌尔 01",
-        "🇸🇨 塞舌尔 02"
+        "🇸🇨 塞舌尔 02",
+        "🇸🇨 塞舌尔 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

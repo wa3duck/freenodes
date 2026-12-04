@@ -5,7 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 01
+  server: 34.240.234.237
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇮🇪 爱尔兰 02
   server: 34.253.72.154
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇮🇪 爱尔兰 03
+  server: 3.250.223.188
   port: 443
   udp: true
   type: ss
@@ -17,11 +31,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇮🇪 爱尔兰 01
+  - 🇮🇪 爱尔兰 02
+  - 🇮🇪 爱尔兰 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇪 爱尔兰 01
+  - 🇮🇪 爱尔兰 02
+  - 🇮🇪 爱尔兰 03
 rules:
 - MATCH,PROXIES

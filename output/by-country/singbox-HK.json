@@ -4,39 +4,53 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇭🇰 中国香港 01",
-      "server": "cfcda062-tpneo0-u4ai7k-z7a1.nw4.hyhuawei.com",
-      "server_port": 443,
-      "password": "3bd247a8-993e-11ec-a8bf-f23c91cfbbc9",
-      "tls": {
-        "enabled": true,
-        "server_name": "cfcda062-tpneo0-u4ai7k-z7a1.nw4.hyhuawei.com",
-        "insecure": false
-      }
+      "server": "27.124.5.86",
+      "server_port": 8388,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A="
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇭🇰 中国香港 02",
-      "server": "202.146.222.174",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "server": "8.217.1.203",
+      "server_port": 8443,
+      "uuid": "8b17beac-b143-447d-aa68-14cbb121a602",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "https%3a%2f%2ft.me%2foneclickvpnkeys",
-        "insecure": true
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38",
+          "short_id": "0bf55f64"
+        }
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇭🇰 中国香港 03",
-      "server": "202.146.222.89",
+      "server": "8.210.92.38",
       "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "uuid": "4fc9dc3d-0d57-49e7-9bc0-e323165241bf",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "t.me",
-        "insecure": true
+        "server_name": "www.ebay.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA",
+          "short_id": "d78318845237d9a9"
+        }
       }
     },
     {
@@ -54,37 +68,42 @@
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 05",
-      "server": "da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com",
+      "server": "202.146.222.29",
       "server_port": 443,
-      "password": "af7ddbb2-3567-11ec-bd7c-f23c913c8d2b",
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com",
-        "insecure": false
+        "server_name": "https://t.me/wangcai2�",
+        "insecure": true
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇭🇰 中国香港 06",
-      "server": "185.206.171.66",
-      "server_port": 8443,
-      "uuid": "b69cf773-da16-486e-afce-a45b94f998b3",
+      "server": "202.146.222.174",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "senflarelink-node-7uv.pages.dev",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/fp=chrome",
-        "headers": {
-          "Host": "senflarelink-node-7uv.pages.dev"
-        }
+        "server_name": "https%253a%252f%252ft.me%252foneclickvpnkeys",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 07",
+      "server": "202.146.222.89",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "202.146.222.89",
+        "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 07",
+      "tag": "🇭🇰 中国香港 08",
       "server": "103.238.227.211",
       "server_port": 21003,
       "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
@@ -104,9 +123,9 @@
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 08",
+      "tag": "🇭🇰 中国香港 09",
       "server": "103.238.227.211",
-      "server_port": 21004,
+      "server_port": 21001,
       "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
       "tls": {
         "enabled": true,
@@ -118,13 +137,13 @@
         "reality": {
           "enabled": true,
           "public_key": "EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo",
-          "short_id": "2f34703f16523c80"
+          "short_id": "b6dfd5c750351c57"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 09",
+      "tag": "🇭🇰 中国香港 10",
       "server": "103.238.227.211",
       "server_port": 21002,
       "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
@@ -143,8 +162,28 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 11",
+      "server": "103.238.227.211",
+      "server_port": 21004,
+      "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo",
+          "short_id": "2f34703f16523c80"
+        }
+      }
+    },
+    {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 10",
+      "tag": "🇭🇰 中国香港 12",
       "server": "152.32.254.68",
       "server_port": 5010,
       "password": "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ",
@@ -156,97 +195,6 @@
       "obfs": {
         "type": "salamander",
         "password": "7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9"
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 11",
-      "server": "27.124.5.86",
-      "server_port": 8388,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 12",
-      "server": "31.57.108.24",
-      "server_port": 154,
-      "method": "chacha20-ietf-poly1305",
-      "password": "PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL"
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 13",
-      "server": "2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com",
-      "server_port": 443,
-      "password": "8f99107c-f091-11ee-9935-f23c9164ca5d",
-      "tls": {
-        "enabled": true,
-        "server_name": "2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 14",
-      "server": "2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com",
-      "server_port": 443,
-      "password": "8f99107c-f091-11ee-9935-f23c9164ca5d",
-      "tls": {
-        "enabled": true,
-        "server_name": "2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 15",
-      "server": "bff4b219-tmkao0-tnnrly-g43g.hk3.hyhuawei.com",
-      "server_port": 443,
-      "password": "6ddb6a68-d5f5-ca30-3943-cf0c9876d50c",
-      "tls": {
-        "enabled": true,
-        "server_name": "bff4b219-tmkao0-tnnrly-g43g.hk3.hyhuawei.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 16",
-      "server": "479c54e2-tpneo0-u10a65-1os43.hk3.hyhuawei.com",
-      "server_port": 443,
-      "password": "96c798f6-4645-11ee-b8a1-f23c9164ca5d",
-      "tls": {
-        "enabled": true,
-        "server_name": "479c54e2-tpneo0-u10a65-1os43.hk3.hyhuawei.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 17",
-      "server": "64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com",
-      "server_port": 443,
-      "password": "6d4abac0-86e6-11ef-83cc-f23c913c8d2b",
-      "tls": {
-        "enabled": true,
-        "server_name": "64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇭🇰 中国香港 18",
-      "server": "47.244.120.197",
-      "server_port": 23026,
-      "uuid": "b9de1bc9-baa7-41ac-86f7-ccd59695cb21",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/arki",
-        "headers": {
-          "Host": "47.244.120.197"
-        }
       }
     },
     {
@@ -265,13 +213,7 @@
         "🇭🇰 中国香港 09",
         "🇭🇰 中国香港 10",
         "🇭🇰 中国香港 11",
-        "🇭🇰 中国香港 12",
-        "🇭🇰 中国香港 13",
-        "🇭🇰 中国香港 14",
-        "🇭🇰 中国香港 15",
-        "🇭🇰 中国香港 16",
-        "🇭🇰 中国香港 17",
-        "🇭🇰 中国香港 18"
+        "🇭🇰 中国香港 12"
       ]
     },
     {
@@ -289,13 +231,7 @@
         "🇭🇰 中国香港 09",
         "🇭🇰 中国香港 10",
         "🇭🇰 中国香港 11",
-        "🇭🇰 中国香港 12",
-        "🇭🇰 中国香港 13",
-        "🇭🇰 中国香港 14",
-        "🇭🇰 中国香港 15",
-        "🇭🇰 中国香港 16",
-        "🇭🇰 中国香港 17",
-        "🇭🇰 中国香港 18"
+        "🇭🇰 中国香港 12"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
