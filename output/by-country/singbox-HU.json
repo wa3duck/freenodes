@@ -5,26 +5,25 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇲 亚美尼亚 01",
-      "server": "88.218.94.135",
-      "server_port": 2053,
-      "uuid": "65e6ce01-105c-4c53-b93e-2a3a9b7ab631",
+      "tag": "🇭🇺 匈牙利 01",
+      "server": "172.67.131.125",
+      "server_port": 2083,
+      "uuid": "f418674e-f518-4318-8ff9-e10000000046",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
+        "server_name": "smart-edge-424.arti98399-1905.workers.dev",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "II3B4t8G_pXk56OuQO0x2UtXOU2WdazFfIElfnQCYGs",
-          "short_id": "35f7730dd4269c5d"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "eclipse"
+        "type": "ws",
+        "path": "/sync",
+        "headers": {
+          "Host": "smart-edge-424.arti98399-1905.workers.dev"
+        }
       }
     },
     {
@@ -32,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇲 亚美尼亚 01"
+        "🇭🇺 匈牙利 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇲 亚美尼亚 01"
+        "🇭🇺 匈牙利 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

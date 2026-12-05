@@ -24,9 +24,12 @@ proxies:
   tls: true
   servername: speedtestmark.com
   skip-cert-verify: false
+  client-fingerprint: ios
   network: ws
   ws-opts:
     path: /vless-ws
+    headers:
+      Host: speedtestmark.com
 proxy-groups:
 - name: PROXIES
   type: select

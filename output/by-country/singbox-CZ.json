@@ -33,14 +33,17 @@
         "enabled": true,
         "server_name": "speedtestmark.com",
         "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ]
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/vless-ws"
+        "path": "/vless-ws",
+        "headers": {
+          "Host": "speedtestmark.com"
+        }
       }
     },
     {

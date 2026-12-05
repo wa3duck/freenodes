@@ -7,45 +7,29 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 01",
       "server": "195.238.126.20",
-      "server_port": 9011,
-      "method": "aes-256-cfb",
-      "password": "M3t2ZEQcMGRWBjRa"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 02",
-      "server": "195.238.126.20",
-      "server_port": 9002,
-      "method": "aes-256-cfb",
-      "password": "b8KkNDjEd5QqFyRm"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 03",
-      "server": "195.238.126.20",
-      "server_port": 9001,
-      "method": "aes-256-cfb",
-      "password": "UkXRsXvR6buDMG2Y"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 04",
-      "server": "195.238.126.84",
-      "server_port": 9039,
-      "method": "aes-256-cfb",
-      "password": "qYEN5HX4JKeVCdEC"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 05",
-      "server": "195.238.126.20",
       "server_port": 9086,
       "method": "aes-256-cfb",
       "password": "37Z4TFCYhfxcpc9Q"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 06",
+      "tag": "🇱🇹 立陶宛 02",
+      "server": "195.238.126.20",
+      "server_port": 9011,
+      "method": "aes-256-cfb",
+      "password": "M3t2ZEQcMGRWBjRa"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 03",
+      "server": "195.238.126.20",
+      "server_port": 9012,
+      "method": "aes-256-cfb",
+      "password": "xaupMUvhptwxdDUg"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 04",
       "server": "195.238.126.20",
       "server_port": 9008,
       "method": "aes-256-cfb",
@@ -53,34 +37,74 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 07",
-      "server": "195.238.126.20",
-      "server_port": 9068,
-      "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 08",
+      "tag": "🇱🇹 立陶宛 05",
       "server": "195.238.126.20",
       "server_port": 9045,
       "method": "aes-256-cfb",
       "password": "Lp27rqyJq72bZsqX"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 06",
+      "server": "195.238.126.20",
+      "server_port": 9001,
+      "method": "aes-256-cfb",
+      "password": "UkXRsXvR6buDMG2Y"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 07",
+      "server": "195.238.126.84",
+      "server_port": 9039,
+      "method": "aes-256-cfb",
+      "password": "qYEN5HX4JKeVCdEC"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 08",
+      "server": "195.238.126.20",
+      "server_port": 9002,
+      "method": "aes-256-cfb",
+      "password": "b8KkNDjEd5QqFyRm"
+    },
+    {
       "type": "vless",
       "tag": "🇱🇹 立陶宛 09",
-      "server": "app.streamru19.net",
+      "server": "89.40.0.183",
       "server_port": 443,
-      "uuid": "fa44c992-c27d-41b9-8831-2db3c7d5bacc",
+      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+      "tls": {
+        "enabled": true,
+        "server_name": "bdc5a0t.lt3.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
+          "short_id": "0b7a02ad3ef5b4e3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 10",
+      "server": "185.192.247.74",
+      "server_port": 2096,
+      "uuid": "ccf2ef24-e32b-5835-8dc1-8aa5497d374b",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "app.streamru19.net",
-        "insecure": false,
+        "server_name": "timeweb.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "VlENbph-nv4ew_PNa88YYatzzLNdZpiYa4y_ACiz5Ss",
+          "short_id": "3350508d"
         }
       }
     },
@@ -97,7 +121,8 @@
         "🇱🇹 立陶宛 06",
         "🇱🇹 立陶宛 07",
         "🇱🇹 立陶宛 08",
-        "🇱🇹 立陶宛 09"
+        "🇱🇹 立陶宛 09",
+        "🇱🇹 立陶宛 10"
       ]
     },
     {
@@ -112,7 +137,8 @@
         "🇱🇹 立陶宛 06",
         "🇱🇹 立陶宛 07",
         "🇱🇹 立陶宛 08",
-        "🇱🇹 立陶宛 09"
+        "🇱🇹 立陶宛 09",
+        "🇱🇹 立陶宛 10"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

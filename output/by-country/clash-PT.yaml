@@ -4,32 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇲 亚美尼亚 01
-  server: 88.218.94.135
-  port: 2053
+- name: 🇵🇹 葡萄牙 01
+  server: 94.183.234.245
+  port: 443
   udp: true
   type: vless
-  uuid: 65e6ce01-105c-4c53-b93e-2a3a9b7ab631
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: II3B4t8G_pXk56OuQO0x2UtXOU2WdazFfIElfnQCYGs
-    short-id: 35f7730dd4269c5d
-  servername: www.apple.com
+    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
+    short-id: 7f1e29593aa94ad1
+  servername: www.bing.com
   client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: eclipse
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇲 亚美尼亚 01
+  - 🇵🇹 葡萄牙 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇲 亚美尼亚 01
+  - 🇵🇹 葡萄牙 01
 rules:
 - MATCH,PROXIES
