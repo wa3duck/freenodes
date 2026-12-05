@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 01
+  server: render.com
+  port: 2095
+  udp: true
+  type: vless
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+- name: 🇪🇪 爱沙尼亚 02
   server: 2.27.243.120
   port: 443
   udp: true
@@ -19,19 +30,14 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: 🇪🇪 爱沙尼亚 02
-  server: 168.113.141.142
+- name: 🇪🇪 爱沙尼亚 03
+  server: 31.56.187.52
   port: 443
   udp: true
-  type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-  servername: frames.larchstatic.com
-  client-fingerprint: firefox
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: ex.physics.rest
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +45,7 @@ proxy-groups:
   - AUTO
   - 🇪🇪 爱沙尼亚 01
   - 🇪🇪 爱沙尼亚 02
+  - 🇪🇪 爱沙尼亚 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -46,5 +53,6 @@ proxy-groups:
   proxies:
   - 🇪🇪 爱沙尼亚 01
   - 🇪🇪 爱沙尼亚 02
+  - 🇪🇪 爱沙尼亚 03
 rules:
 - MATCH,PROXIES

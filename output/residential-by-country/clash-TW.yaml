@@ -5,6 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 01
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  udp: true
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+- name: 🇹🇼 中国台湾 02
+  server: a54ge.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 03
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   udp: true
@@ -18,11 +37,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 01
+  - 🇹🇼 中国台湾 02
+  - 🇹🇼 中国台湾 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 01
+  - 🇹🇼 中国台湾 02
+  - 🇹🇼 中国台湾 03
 rules:
 - MATCH,PROXIES

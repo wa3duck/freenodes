@@ -5,44 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 01
-  server: 138.124.37.18
-  port: 443
+  server: 187.52.45.179
+  port: 34812
   udp: true
   type: vless
-  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
   tls: true
   reality-opts:
-    public-key: mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY
-  servername: de-modx.nodexphere.net
+    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
+    short-id: 8643513c64b7f35e
+  servername: cz2.jetstoreapp.ru
   client-fingerprint: firefox
-- name: 🇨🇿 捷克 02
-  server: 153.76.190.31
-  port: 2083
-  udp: true
-  type: vless
-  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
-  tls: true
-  servername: speedtestmark.com
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: speedtestmark.com
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7acacc2cc9d3
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇿 捷克 01
-  - 🇨🇿 捷克 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 捷克 01
-  - 🇨🇿 捷克 02
 rules:
 - MATCH,PROXIES

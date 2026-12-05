@@ -4,24 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇩🇪 德国 01",
-      "server": "172.64.88.98",
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 01",
+      "server": "zhilegelian444.bpca2026.top",
       "server_port": 443,
-      "uuid": "afa524de-2b93-4be9-b846-6bc88d8a2ce1",
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
       "tls": {
         "enabled": true,
-        "server_name": "1v5vp5jsq611a5dsm.pages.dev",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
+        "server_name": "zhilegelian444.bpca2026.top",
+        "insecure": true
       },
       "transport": {
         "type": "ws",
-        "path": "/vl/fbo164EXEqNcjQ9WdWcK?ed=2560",
+        "path": "/images",
         "headers": {
-          "Host": "1v5vp5jsq611a5dsm.pages.dev"
+          "Host": "zhilegelian444.bpca2026.top"
         }
       }
     },
@@ -40,6 +37,18 @@
     {
       "type": "anytls",
       "tag": "🇹🇼 中国台湾 03",
+      "server": "a54ge.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "tls": {
+        "enabled": true,
+        "server_name": "docs.microsoft.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇹🇼 中国台湾 04",
       "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -54,18 +63,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 01",
+        "🇹🇼 中国台湾 01",
         "🇭🇰 中国香港 02",
-        "🇹🇼 中国台湾 03"
+        "🇹🇼 中国台湾 03",
+        "🇹🇼 中国台湾 04"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 01",
+        "🇹🇼 中国台湾 01",
         "🇭🇰 中国香港 02",
-        "🇹🇼 中国台湾 03"
+        "🇹🇼 中国台湾 03",
+        "🇹🇼 中国台湾 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

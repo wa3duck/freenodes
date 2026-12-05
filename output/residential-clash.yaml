@@ -4,20 +4,17 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 01
-  server: 172.64.88.98
+- name: 🇹🇼 中国台湾 01
+  server: zhilegelian444.bpca2026.top
   port: 443
   udp: true
-  type: vless
-  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
-  tls: true
-  servername: 1v5vp5jsq611a5dsm.pages.dev
-  skip-cert-verify: false
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
-    headers:
-      Host: 1v5vp5jsq611a5dsm.pages.dev
+    path: /images
 - name: 🇭🇰 中国香港 02
   server: 5641sdds.df6h451rh.xin
   port: 443
@@ -27,6 +24,14 @@ proxies:
   sni: images.ctfassets.net
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 03
+  server: a54ge.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 04
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   udp: true
@@ -39,16 +44,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 01
+  - 🇹🇼 中国台湾 01
   - 🇭🇰 中国香港 02
   - 🇹🇼 中国台湾 03
+  - 🇹🇼 中国台湾 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 01
+  - 🇹🇼 中国台湾 01
   - 🇭🇰 中国香港 02
   - 🇹🇼 中国台湾 03
+  - 🇹🇼 中国台湾 04
 rules:
 - MATCH,PROXIES
