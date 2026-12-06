@@ -5,30 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 01
-  server: 103.115.109.49
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: t.me
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 02
   server: 160.187.100.109
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 'off'
+  sni: 127.0.0.1
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 03
-  server: 156.245.236.104
-  port: 59317
+- name: 🇹🇼 中国台湾 02
+  server: 103.115.109.49
+  port: 443
   udp: true
-  type: vless
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-  network: ws
-  ws-opts:
-    path: /adac6223
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -36,7 +27,6 @@ proxy-groups:
   - AUTO
   - 🇹🇼 中国台湾 01
   - 🇹🇼 中国台湾 02
-  - 🇹🇼 中国台湾 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,6 +34,5 @@ proxy-groups:
   proxies:
   - 🇹🇼 中国台湾 01
   - 🇹🇼 中国台湾 02
-  - 🇹🇼 中国台湾 03
 rules:
 - MATCH,PROXIES

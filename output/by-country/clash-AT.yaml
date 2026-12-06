@@ -19,15 +19,12 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇹 奥地利 03
-  server: 154.47.19.225
-  port: 1270
+  server: at.alderfield.apruxdomain.xyz
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: at.alderfield.apruxdomain.xyz
   skip-cert-verify: false
 - name: 🇦🇹 奥地利 04
   server: 13.143.137.15
@@ -41,7 +38,18 @@ proxies:
     public-key: KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E
     short-id: 2fb1f0c5f355bb10
   servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
-  client-fingerprint: firefox
+  client-fingerprint: random
+- name: 🇦🇹 奥地利 05
+  server: 154.47.19.225
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,6 +59,7 @@ proxy-groups:
   - 🇦🇹 奥地利 02
   - 🇦🇹 奥地利 03
   - 🇦🇹 奥地利 04
+  - 🇦🇹 奥地利 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,5 +69,6 @@ proxy-groups:
   - 🇦🇹 奥地利 02
   - 🇦🇹 奥地利 03
   - 🇦🇹 奥地利 04
+  - 🇦🇹 奥地利 05
 rules:
 - MATCH,PROXIES

@@ -16,23 +16,8 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇮🇱 以色列 02
-  server: 196.242.10.64
-  port: 443
-  udp: true
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  tls: true
-  reality-opts:
-    public-key: 9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI
-    short-id: 93dc5bd3c245edc3
-  servername: 00a70eg.il1.safetunn.shop
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 6b8f273de0a8
-- name: 🇮🇱 以色列 03
   server: 129.159.156.109
   port: 50160
   udp: true
@@ -40,7 +25,7 @@ proxies:
   password: f25f19f29ce3fb53a35bf1b35b452a43
   sni: www.bing.com
   skip-cert-verify: true
-- name: 🇮🇱 以色列 04
+- name: 🇮🇱 以色列 03
   server: 170.168.12.18
   port: 8443
   udp: true
@@ -61,7 +46,6 @@ proxy-groups:
   - 🇮🇱 以色列 01
   - 🇮🇱 以色列 02
   - 🇮🇱 以色列 03
-  - 🇮🇱 以色列 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -70,6 +54,5 @@ proxy-groups:
   - 🇮🇱 以色列 01
   - 🇮🇱 以色列 02
   - 🇮🇱 以色列 03
-  - 🇮🇱 以色列 04
 rules:
 - MATCH,PROXIES

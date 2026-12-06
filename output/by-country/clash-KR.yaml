@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 01
-  server: 3.36.122.11
+  server: 13.124.183.182
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 🇰🇷 韩国 02
-  server: 13.124.183.182
+  server: 3.36.122.11
   port: 443
   udp: true
   type: ss
@@ -27,22 +27,19 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 04
-  server: 132.226.226.189
-  port: 50160
+  server: 132.145.80.230
+  port: 80
   udp: true
-  type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: 'off'
-  skip-cert-verify: true
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 'null'
 - name: 🇰🇷 韩国 05
-  server: 152.70.237.123
-  port: 2053
-  udp: true
-  type: hysteria2
-  password: maintell
-  sni: bing.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 06
   server: 152.69.226.63
   port: 25555
   udp: true
@@ -51,6 +48,14 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- name: 🇰🇷 韩国 06
+  server: 152.67.200.82
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: 152.67.200.82
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 07
   server: 151.245.106.49
   port: 2053
@@ -62,26 +67,23 @@ proxies:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
-  client-fingerprint: edge
+  client-fingerprint: firefox
 - name: 🇰🇷 韩国 08
-  server: 152.67.200.82
+  server: 132.226.226.189
   port: 50160
   udp: true
   type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: www.bing.com
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 132.226.226.189
   skip-cert-verify: true
 - name: 🇰🇷 韩国 09
-  server: 161.118.136.62
-  port: 23620
+  server: 152.70.237.123
+  port: 2053
   udp: true
-  type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
+  type: hysteria2
+  password: maintell
+  sni: 152.70.237.123
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 10
   server: 8.220.198.29
   port: 443

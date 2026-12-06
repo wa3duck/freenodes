@@ -17,19 +17,6 @@ proxies:
   servername: mother-earth.fyi
   client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 02
-  server: 187.55.160.228
-  port: 443
-  udp: true
-  type: vless
-  uuid: c02437b5-e6cb-4359-8b0d-0ab6d2c49edf
-  tls: true
-  servername: dune-vale.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: yjeyys0xs3d98qcd
-- name: 🇷🇺 俄罗斯 03
   server: 37.235.217.232
   port: 443
   udp: true
@@ -41,7 +28,7 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 04
+- name: 🇷🇺 俄罗斯 03
   server: edge.bookmai.com
   port: 443
   udp: true
@@ -53,39 +40,25 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 05
+- name: 🇷🇺 俄罗斯 04
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 🇷🇺 俄罗斯 06
-  server: 176.114.83.147
+  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
+- name: 🇷🇺 俄罗斯 05
+  server: 176.108.253.141
   port: 443
   udp: true
   type: vless
   uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: okaqyrrjjtgvihuows.fcloudservices.site
+  servername: ouvlfjgijrshkcinmb.fcloudservices.site
   skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 07
-  server: 176.57.215.54
-  port: 37508
-  udp: true
-  type: vless
-  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
-  tls: true
-  reality-opts:
-    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
-    short-id: d3
-  servername: www.oracle.com
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇷🇺 俄罗斯 08
-  server: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 06
+  server: 13.141.36.10
   port: 443
   udp: true
   type: vless
@@ -95,10 +68,66 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 07
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 08
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 09
   server: 159.194.246.98
-  port: 8443
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 10
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 11
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 12
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 13
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 14
+  server: 159.194.246.98
+  port: 2053
   udp: true
   type: trojan
   password: 5GLNLmNZFM
@@ -118,6 +147,11 @@ proxy-groups:
   - 🇷🇺 俄罗斯 07
   - 🇷🇺 俄罗斯 08
   - 🇷🇺 俄罗斯 09
+  - 🇷🇺 俄罗斯 10
+  - 🇷🇺 俄罗斯 11
+  - 🇷🇺 俄罗斯 12
+  - 🇷🇺 俄罗斯 13
+  - 🇷🇺 俄罗斯 14
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -132,5 +166,10 @@ proxy-groups:
   - 🇷🇺 俄罗斯 07
   - 🇷🇺 俄罗斯 08
   - 🇷🇺 俄罗斯 09
+  - 🇷🇺 俄罗斯 10
+  - 🇷🇺 俄罗斯 11
+  - 🇷🇺 俄罗斯 12
+  - 🇷🇺 俄罗斯 13
+  - 🇷🇺 俄罗斯 14
 rules:
 - MATCH,PROXIES
