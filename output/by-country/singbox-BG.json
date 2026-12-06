@@ -7,25 +7,25 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 01",
       "server": "213.183.63.60",
-      "server_port": 9029,
+      "server_port": 9061,
       "method": "aes-256-cfb",
-      "password": "dU3DSNS8wYPXzEKw"
+      "password": "4R3hUfZ2FHhDmNcP"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 02",
       "server": "213.183.63.60",
-      "server_port": 9085,
+      "server_port": 9049,
       "method": "aes-256-cfb",
-      "password": "9ej82EKe2gq7gLAM"
+      "password": "PRBf4BS2HvJqtWxY"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 03",
       "server": "213.183.63.60",
-      "server_port": 9064,
+      "server_port": 9098,
       "method": "aes-256-cfb",
-      "password": "cp8pRSUAyLhTfVWH"
+      "password": "aLpQtfEZe445QyHk"
     },
     {
       "type": "shadowsocks",
@@ -39,21 +39,29 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 05",
       "server": "213.183.63.60",
-      "server_port": 9049,
+      "server_port": 9064,
       "method": "aes-256-cfb",
-      "password": "PRBf4BS2HvJqtWxY"
+      "password": "cp8pRSUAyLhTfVWH"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 06",
       "server": "213.183.63.60",
-      "server_port": 9061,
+      "server_port": 9030,
       "method": "aes-256-cfb",
-      "password": "4R3hUfZ2FHhDmNcP"
+      "password": "GeregetR8cvQHzYr"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 07",
+      "server": "213.183.63.60",
+      "server_port": 9029,
+      "method": "aes-256-cfb",
+      "password": "dU3DSNS8wYPXzEKw"
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 07",
+      "tag": "🇧🇬 保加利亚 08",
       "server": "195.123.226.21",
       "server_port": 443,
       "uuid": "6589c320-db68-43cd-a273-b46299bab355",
@@ -74,7 +82,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 08",
+      "tag": "🇧🇬 保加利亚 09",
       "server": "170.168.43.28",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -95,27 +103,23 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 09",
+      "tag": "🇧🇬 保加利亚 10",
       "server": "assets2.plumstatic.com",
       "server_port": 443,
       "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
       "tls": {
         "enabled": true,
         "server_name": "assets2.plumstatic.com",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
         "path": "/ws"
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 10",
-      "server": "213.183.63.60",
-      "server_port": 9066,
-      "method": "aes-256-cfb",
-      "password": "2KUaE2a8NWTvuCZ3"
     },
     {
       "type": "vless",
@@ -129,7 +133,7 @@
         "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,

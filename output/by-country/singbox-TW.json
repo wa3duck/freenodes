@@ -11,7 +11,7 @@
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https",
+        "server_name": "t.me",
         "insecure": true
       }
     },
@@ -23,7 +23,7 @@
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "vpn-tw-002.fastervpn.world",
+        "server_name": "off",
         "insecure": true
       }
     },
@@ -39,35 +39,13 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 04",
-      "server": "103.246.219.152",
-      "server_port": 443,
-      "uuid": "6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg",
-          "short_id": "5524f861c3b5d537"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇼 中国台湾 01",
         "🇹🇼 中国台湾 02",
-        "🇹🇼 中国台湾 03",
-        "🇹🇼 中国台湾 04"
+        "🇹🇼 中国台湾 03"
       ]
     },
     {
@@ -76,8 +54,7 @@
       "outbounds": [
         "🇹🇼 中国台湾 01",
         "🇹🇼 中国台湾 02",
-        "🇹🇼 中国台湾 03",
-        "🇹🇼 中国台湾 04"
+        "🇹🇼 中国台湾 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

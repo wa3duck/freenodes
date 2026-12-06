@@ -5,18 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 01
-  server: 37.235.217.232
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 02
   server: 37.235.217.114
   port: 443
   udp: true
@@ -28,21 +16,31 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 03
-  server: xinnusvpn.duckdns.org
-  port: 8443
+- name: 🇷🇺 俄罗斯 02
+  server: 187.55.160.228
+  port: 443
   udp: true
   type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: c02437b5-e6cb-4359-8b0d-0ab6d2c49edf
   tls: true
-  servername: xinnusvpn.duckdns.org
+  servername: dune-vale.cdn.cachefleet.com
   skip-cert-verify: false
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /wsnl
-    headers:
-      Host: xinnusvpn.duckdns.org
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: yjeyys0xs3d98qcd
+- name: 🇷🇺 俄罗斯 03
+  server: 37.235.217.232
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 04
   server: edge.bookmai.com
   port: 443
@@ -54,17 +52,24 @@ proxies:
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 05
-  server: 176.114.83.145
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: 🇷🇺 俄罗斯 06
+  server: 176.114.83.147
   port: 443
   udp: true
   type: vless
   uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: pahocvqbxnqezrxqgy.fcloudservices.site
+  servername: okaqyrrjjtgvihuows.fcloudservices.site
   skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 06
+- name: 🇷🇺 俄罗斯 07
   server: 176.57.215.54
   port: 37508
   udp: true
@@ -79,15 +84,8 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇷🇺 俄罗斯 07
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
 - name: 🇷🇺 俄罗斯 08
-  server: 164.37.224.51
+  server: 5d0319t.nl7.h1clayd.click
   port: 443
   udp: true
   type: vless
@@ -97,7 +95,15 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: random
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 09
+  server: 159.194.246.98
+  port: 8443
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -111,6 +117,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 06
   - 🇷🇺 俄罗斯 07
   - 🇷🇺 俄罗斯 08
+  - 🇷🇺 俄罗斯 09
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -124,5 +131,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 06
   - 🇷🇺 俄罗斯 07
   - 🇷🇺 俄罗斯 08
+  - 🇷🇺 俄罗斯 09
 rules:
 - MATCH,PROXIES

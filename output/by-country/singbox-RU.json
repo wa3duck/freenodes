@@ -6,27 +6,6 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 01",
-      "server": "37.235.217.232",
-      "server_port": 443,
-      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "mother-earth.fyi",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 02",
       "server": "37.235.217.114",
       "server_port": 443,
       "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
@@ -47,24 +26,45 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 03",
-      "server": "xinnusvpn.duckdns.org",
-      "server_port": 8443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tag": "🇷🇺 俄罗斯 02",
+      "server": "187.55.160.228",
+      "server_port": 443,
+      "uuid": "c02437b5-e6cb-4359-8b0d-0ab6d2c49edf",
       "tls": {
         "enabled": true,
-        "server_name": "xinnusvpn.duckdns.org",
+        "server_name": "dune-vale.cdn.cachefleet.com",
         "insecure": false,
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "qq"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/wsnl",
-        "headers": {
-          "Host": "xinnusvpn.duckdns.org"
+        "type": "grpc",
+        "service_name": "yjeyys0xs3d98qcd"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 03",
+      "server": "37.235.217.232",
+      "server_port": 443,
+      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mother-earth.fyi",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
         }
       }
     },
@@ -80,7 +80,7 @@
         "server_name": "mother-earth.fyi",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -90,20 +90,28 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 05",
-      "server": "176.114.83.145",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 06",
+      "server": "176.114.83.147",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "pahocvqbxnqezrxqgy.fcloudservices.site",
+        "server_name": "okaqyrrjjtgvihuows.fcloudservices.site",
         "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 06",
+      "tag": "🇷🇺 俄罗斯 07",
       "server": "176.57.215.54",
       "server_port": 37508,
       "uuid": "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0",
@@ -125,17 +133,9 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 07",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck="
-    },
-    {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 08",
-      "server": "164.37.224.51",
+      "server": "5d0319t.nl7.h1clayd.click",
       "server_port": 443,
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": {
@@ -143,13 +143,25 @@
         "server_name": "5d0319t.nl7.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
           "short_id": "361d0dd59c70516f"
         }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇷🇺 俄罗斯 09",
+      "server": "159.194.246.98",
+      "server_port": 8443,
+      "password": "5GLNLmNZFM",
+      "tls": {
+        "enabled": true,
+        "server_name": "159.194.246.98",
+        "insecure": false
       }
     },
     {
@@ -164,7 +176,8 @@
         "🇷🇺 俄罗斯 05",
         "🇷🇺 俄罗斯 06",
         "🇷🇺 俄罗斯 07",
-        "🇷🇺 俄罗斯 08"
+        "🇷🇺 俄罗斯 08",
+        "🇷🇺 俄罗斯 09"
       ]
     },
     {
@@ -178,7 +191,8 @@
         "🇷🇺 俄罗斯 05",
         "🇷🇺 俄罗斯 06",
         "🇷🇺 俄罗斯 07",
-        "🇷🇺 俄罗斯 08"
+        "🇷🇺 俄罗斯 08",
+        "🇷🇺 俄罗斯 09"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

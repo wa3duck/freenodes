@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https
+  sni: t.me
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 02
   server: 160.187.100.109
@@ -18,7 +18,7 @@ proxies:
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world
+  sni: 'off'
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 03
   server: 156.245.236.104
@@ -29,19 +29,6 @@ proxies:
   network: ws
   ws-opts:
     path: /adac6223
-- name: 🇹🇼 中国台湾 04
-  server: 103.246.219.152
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
-    short-id: 5524f861c3b5d537
-  servername: www.apple.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -50,7 +37,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 01
   - 🇹🇼 中国台湾 02
   - 🇹🇼 中国台湾 03
-  - 🇹🇼 中国台湾 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -59,6 +45,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 01
   - 🇹🇼 中国台湾 02
   - 🇹🇼 中国台湾 03
-  - 🇹🇼 中国台湾 04
 rules:
 - MATCH,PROXIES

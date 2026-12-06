@@ -6,11 +6,11 @@ log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 01
   server: 185.135.86.175
-  port: 9082
+  port: 9007
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 45xgMgm386pjWjTx
+  password: kSPmvwdFzGMMW5pY
 - name: 🇱🇻 拉脱维亚 02
   server: 185.135.86.175
   port: 9068
@@ -19,6 +19,48 @@ proxies:
   cipher: aes-256-cfb
   password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇻 拉脱维亚 03
+  server: 185.135.86.175
+  port: 9034
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: Yg4MbdXFQ9HFFVY6
+- name: 🇱🇻 拉脱维亚 04
+  server: 185.135.86.175
+  port: 9082
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 45xgMgm386pjWjTx
+- name: 🇱🇻 拉脱维亚 05
+  server: 185.135.86.175
+  port: 9017
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: HAVAdE3nXhqA5nHp
+- name: 🇱🇻 拉脱维亚 06
+  server: 185.135.86.175
+  port: 9036
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: hbtvgUz5uNYyB3Rf
+- name: 🇱🇻 拉脱维亚 07
+  server: 185.135.86.175
+  port: 9033
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: UTJA57ypk2XKQpnm
+- name: 🇱🇻 拉脱维亚 08
+  server: 185.135.86.175
+  port: 9086
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 37Z4TFCYhfxcpc9Q
+- name: 🇱🇻 拉脱维亚 09
   server: 195.123.213.28
   port: 443
   udp: true
@@ -30,21 +72,7 @@ proxies:
     public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
     short-id: 5c256336e3b673fa
   servername: www.cloudflare.com
-  client-fingerprint: ios
-- name: 🇱🇻 拉脱维亚 04
-  server: 185.135.86.175
-  port: 9007
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
-- name: 🇱🇻 拉脱维亚 05
-  server: 185.135.86.175
-  port: 9034
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Yg4MbdXFQ9HFFVY6
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,6 +83,10 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 03
   - 🇱🇻 拉脱维亚 04
   - 🇱🇻 拉脱维亚 05
+  - 🇱🇻 拉脱维亚 06
+  - 🇱🇻 拉脱维亚 07
+  - 🇱🇻 拉脱维亚 08
+  - 🇱🇻 拉脱维亚 09
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -65,5 +97,9 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 03
   - 🇱🇻 拉脱维亚 04
   - 🇱🇻 拉脱维亚 05
+  - 🇱🇻 拉脱维亚 06
+  - 🇱🇻 拉脱维亚 07
+  - 🇱🇻 拉脱维亚 08
+  - 🇱🇻 拉脱维亚 09
 rules:
 - MATCH,PROXIES

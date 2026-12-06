@@ -30,24 +30,39 @@
       "server": "196.242.10.64",
       "server_port": 443,
       "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "805c0et.il1.safetunn.shop",
+        "server_name": "00a70eg.il1.safetunn.shop",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ",
-          "short_id": "f29a40c384d08fe7"
+          "public_key": "9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI",
+          "short_id": "93dc5bd3c245edc3"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "6b8f273de0a8"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇮🇱 以色列 03",
+      "server": "129.159.156.109",
+      "server_port": 50160,
+      "password": "f25f19f29ce3fb53a35bf1b35b452a43",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇮🇱 以色列 03",
+      "tag": "🇮🇱 以色列 04",
       "server": "170.168.12.18",
       "server_port": 8443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -73,7 +88,8 @@
         "auto",
         "🇮🇱 以色列 01",
         "🇮🇱 以色列 02",
-        "🇮🇱 以色列 03"
+        "🇮🇱 以色列 03",
+        "🇮🇱 以色列 04"
       ]
     },
     {
@@ -82,7 +98,8 @@
       "outbounds": [
         "🇮🇱 以色列 01",
         "🇮🇱 以色列 02",
-        "🇮🇱 以色列 03"
+        "🇮🇱 以色列 03",
+        "🇮🇱 以色列 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

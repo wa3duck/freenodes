@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇳 CN 01
-  server: 39.108.113.127
-  port: 10086
-  udp: true
-  type: vmess
-  uuid: 7875fe17-1cd0-400c-a693-feb163f3b24a
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇨🇳 CN 02
   server: 120.48.133.162
   port: 10086
   udp: true
@@ -32,13 +21,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇳 CN 01
-  - 🇨🇳 CN 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇳 CN 01
-  - 🇨🇳 CN 02
 rules:
 - MATCH,PROXIES
