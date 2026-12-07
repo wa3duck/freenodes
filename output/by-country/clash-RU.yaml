@@ -5,60 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 01
-  server: 37.235.217.114
-  port: 443
+  server: 103.88.243.142
+  port: 11592
   udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 02
-  server: 37.235.217.232
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 03
-  server: edge.bookmai.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 04
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
-- name: 🇷🇺 俄罗斯 05
-  server: 176.108.253.141
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: ouvlfjgijrshkcinmb.fcloudservices.site
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 06
-  server: 13.141.36.10
+  server: 79.182.70.220
   port: 443
   udp: true
   type: vless
@@ -69,70 +24,16 @@ proxies:
     short-id: 361d0dd59c70516f
   servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 07
-  server: 159.194.246.98
-  port: 2053
+- name: 🇷🇺 俄罗斯 03
+  server: 176.114.83.149
+  port: 443
   udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 08
-  server: 159.194.246.98
-  port: 2053
-  udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 09
-  server: 159.194.246.98
-  port: 2053
-  udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: ybozcecwygfzwnshos.fcloudservices.site
   skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 10
-  server: 159.194.246.98
-  port: 2053
-  udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 11
-  server: 159.194.246.98
-  port: 2053
-  udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 12
-  server: 159.194.246.98
-  port: 2053
-  udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 13
-  server: 159.194.246.98
-  port: 2053
-  udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 14
-  server: 159.194.246.98
-  port: 2053
-  udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -141,17 +42,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 01
   - 🇷🇺 俄罗斯 02
   - 🇷🇺 俄罗斯 03
-  - 🇷🇺 俄罗斯 04
-  - 🇷🇺 俄罗斯 05
-  - 🇷🇺 俄罗斯 06
-  - 🇷🇺 俄罗斯 07
-  - 🇷🇺 俄罗斯 08
-  - 🇷🇺 俄罗斯 09
-  - 🇷🇺 俄罗斯 10
-  - 🇷🇺 俄罗斯 11
-  - 🇷🇺 俄罗斯 12
-  - 🇷🇺 俄罗斯 13
-  - 🇷🇺 俄罗斯 14
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -160,16 +50,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 01
   - 🇷🇺 俄罗斯 02
   - 🇷🇺 俄罗斯 03
-  - 🇷🇺 俄罗斯 04
-  - 🇷🇺 俄罗斯 05
-  - 🇷🇺 俄罗斯 06
-  - 🇷🇺 俄罗斯 07
-  - 🇷🇺 俄罗斯 08
-  - 🇷🇺 俄罗斯 09
-  - 🇷🇺 俄罗斯 10
-  - 🇷🇺 俄罗斯 11
-  - 🇷🇺 俄罗斯 12
-  - 🇷🇺 俄罗斯 13
-  - 🇷🇺 俄罗斯 14
 rules:
 - MATCH,PROXIES

@@ -18,14 +18,6 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
 - name: 🇮🇱 以色列 02
-  server: 129.159.156.109
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: f25f19f29ce3fb53a35bf1b35b452a43
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇮🇱 以色列 03
   server: 170.168.12.18
   port: 8443
   udp: true
@@ -45,7 +37,6 @@ proxy-groups:
   - AUTO
   - 🇮🇱 以色列 01
   - 🇮🇱 以色列 02
-  - 🇮🇱 以色列 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -53,6 +44,5 @@ proxy-groups:
   proxies:
   - 🇮🇱 以色列 01
   - 🇮🇱 以色列 02
-  - 🇮🇱 以色列 03
 rules:
 - MATCH,PROXIES

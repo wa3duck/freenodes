@@ -17,6 +17,13 @@ proxies:
   udp: true
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+- name: 🇹🇷 土耳其 03
+  server: tr.subscriptionservice.ir
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
 proxy-groups:
 - name: PROXIES
   type: select
@@ -24,6 +31,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 01
   - 🇹🇷 土耳其 02
+  - 🇹🇷 土耳其 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -31,5 +39,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 01
   - 🇹🇷 土耳其 02
+  - 🇹🇷 土耳其 03
 rules:
 - MATCH,PROXIES

@@ -7,25 +7,25 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 01",
       "server": "185.135.86.175",
-      "server_port": 9086,
+      "server_port": 9033,
       "method": "aes-256-cfb",
-      "password": "37Z4TFCYhfxcpc9Q"
+      "password": "UTJA57ypk2XKQpnm"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 02",
       "server": "185.135.86.175",
-      "server_port": 9007,
+      "server_port": 9094,
       "method": "aes-256-cfb",
-      "password": "kSPmvwdFzGMMW5pY"
+      "password": "rpgbNnU9rDDU4aWZ"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 03",
       "server": "185.135.86.175",
-      "server_port": 9068,
+      "server_port": 9007,
       "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
+      "password": "kSPmvwdFzGMMW5pY"
     },
     {
       "type": "shadowsocks",
@@ -47,21 +47,29 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 06",
       "server": "185.135.86.175",
+      "server_port": 9036,
+      "method": "aes-256-cfb",
+      "password": "hbtvgUz5uNYyB3Rf"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇻 拉脱维亚 07",
+      "server": "185.135.86.175",
       "server_port": 9082,
       "method": "aes-256-cfb",
       "password": "45xgMgm386pjWjTx"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 07",
+      "tag": "🇱🇻 拉脱维亚 08",
       "server": "185.135.86.175",
-      "server_port": 9094,
+      "server_port": 9068,
       "method": "aes-256-cfb",
-      "password": "rpgbNnU9rDDU4aWZ"
+      "password": "mwgRg9hRq3b4Qnwb"
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 08",
+      "tag": "🇱🇻 拉脱维亚 09",
       "server": "195.123.213.28",
       "server_port": 443,
       "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
@@ -71,7 +79,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -82,18 +90,14 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 09",
+      "tag": "🇱🇻 拉脱维亚 10",
       "server": "s3.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
       "tls": {
         "enabled": true,
         "server_name": "s3.plumstatic.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
@@ -102,14 +106,18 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 10",
+      "tag": "🇱🇻 拉脱维亚 11",
       "server": "dl.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
       "tls": {
         "enabled": true,
         "server_name": "dl.plumstatic.com",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
@@ -130,7 +138,8 @@
         "🇱🇻 拉脱维亚 07",
         "🇱🇻 拉脱维亚 08",
         "🇱🇻 拉脱维亚 09",
-        "🇱🇻 拉脱维亚 10"
+        "🇱🇻 拉脱维亚 10",
+        "🇱🇻 拉脱维亚 11"
       ]
     },
     {
@@ -146,7 +155,8 @@
         "🇱🇻 拉脱维亚 07",
         "🇱🇻 拉脱维亚 08",
         "🇱🇻 拉脱维亚 09",
-        "🇱🇻 拉脱维亚 10"
+        "🇱🇻 拉脱维亚 10",
+        "🇱🇻 拉脱维亚 11"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
