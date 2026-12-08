@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 01
-  server: 199.181.197.99
+- name: 🇺🇦 乌克兰 01
+  server: 139.100.213.31
   port: 443
   udp: true
   type: vless
-  uuid: 70756c73-0000-4000-8000-650000000000
+  uuid: 6f34a071-9a87-0082-b01a-4b5a5c95e552
   tls: true
-  servername: parsa-panel-u48we.wotic15356.workers.dev
+  servername: shmyak-game.com
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /pulse
+    path: /ws-d3dce97ffc67ffae781a6122
     headers:
-      Host: parsa-panel-u48we.wotic15356.workers.dev
+      Host: shmyak-game.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 01
+  - 🇺🇦 乌克兰 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 01
+  - 🇺🇦 乌克兰 01
 rules:
 - MATCH,PROXIES

@@ -5,20 +5,15 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 01",
-      "server": "199.181.197.99",
-      "server_port": 443,
-      "uuid": "70756c73-0000-4000-8000-650000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "parsa-panel-u48we.wotic15356.workers.dev",
-        "insecure": false
-      },
+      "tag": "🇧🇪 比利时 01",
+      "server": "172.67.155.136",
+      "server_port": 2095,
+      "uuid": "73796e63-0000-4000-8000-000000000008",
       "transport": {
         "type": "ws",
-        "path": "/pulse",
+        "path": "/sync",
         "headers": {
-          "Host": "parsa-panel-u48we.wotic15356.workers.dev"
+          "Host": "vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev"
         }
       }
     },
@@ -27,14 +22,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 01"
+        "🇧🇪 比利时 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 01"
+        "🇧🇪 比利时 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

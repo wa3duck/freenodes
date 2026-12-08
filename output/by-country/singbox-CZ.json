@@ -6,46 +6,21 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 01",
-      "server": "109.238.94.140",
+      "server": "95.182.80.144",
       "server_port": 8443,
-      "uuid": "4fa0ca1b-0742-419d-8fd2-3f698e06b206",
-      "flow": "xtls-rprx-vision",
+      "uuid": "2db97b2a-8ce7-484c-99b2-51d96e563937",
       "tls": {
         "enabled": true,
-        "server_name": "w-mebel.pro",
+        "server_name": "www.speedtest.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "YhT24GkuI1r7Fwo8pxIYH3CmTtbRlYs5X7fWtYp3vTY",
-          "short_id": "05f4f85fdc6c1379"
+          "public_key": "yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI",
+          "short_id": "52c46bf7fdd3b5be"
         }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇿 捷克 02",
-      "server": "187.52.45.179",
-      "server_port": 34812,
-      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
-      "tls": {
-        "enabled": true,
-        "server_name": "cz2.jetstoreapp.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU",
-          "short_id": "8643513c64b7f35e"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "7acacc2cc9d3"
       }
     },
     {
@@ -53,16 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 01",
-        "🇨🇿 捷克 02"
+        "🇨🇿 捷克 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 01",
-        "🇨🇿 捷克 02"
+        "🇨🇿 捷克 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

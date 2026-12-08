@@ -49,28 +49,28 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 03",
-      "server": "196.199.122.3",
-      "server_port": 25661,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+      "server": "45.158.185.170",
+      "server_port": 443,
+      "uuid": "e0491fdb-aa3f-4b6b-b96e-f2f91aa5a38f",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "drive-spain.peregrine-sub.net",
+        "server_name": "pl3.omgcloud.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
-          "public_key": "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4",
-          "short_id": "515609a16c7e755d"
+          "public_key": "PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM",
+          "short_id": ""
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 04",
-      "server": "ec5a2bg.es2.hopnode.icu",
+      "server": "196.196.149.4",
       "server_port": 443,
       "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "tls": {
@@ -78,7 +78,7 @@
         "server_name": "ec5a2bg.es2.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -92,6 +92,18 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇸🇨 塞舌尔 05",
+      "server": "156.226.174.41",
+      "server_port": 8773,
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "tls": {
+        "enabled": true,
+        "server_name": "t21.emnode.top",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -99,7 +111,8 @@
         "🇸🇨 塞舌尔 01",
         "🇸🇨 塞舌尔 02",
         "🇸🇨 塞舌尔 03",
-        "🇸🇨 塞舌尔 04"
+        "🇸🇨 塞舌尔 04",
+        "🇸🇨 塞舌尔 05"
       ]
     },
     {
@@ -109,7 +122,8 @@
         "🇸🇨 塞舌尔 01",
         "🇸🇨 塞舌尔 02",
         "🇸🇨 塞舌尔 03",
-        "🇸🇨 塞舌尔 04"
+        "🇸🇨 塞舌尔 04",
+        "🇸🇨 塞舌尔 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

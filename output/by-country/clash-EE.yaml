@@ -5,30 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 01
-  server: 177.202.118.198
-  port: 3257
-  udp: true
-  type: vless
-  uuid: f4068b0c-ce37-4de2-9652-9e6dd86a5d49
-  tls: true
-  servername: ee1-g4i.wcloud.su
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇪🇪 爱沙尼亚 02
-  server: 196.198.111.197
-  port: 8443
-  udp: true
-  type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: false
-  client-fingerprint: edge
-- name: 🇪🇪 爱沙尼亚 03
   server: 2.27.243.120
   port: 443
   udp: true
@@ -43,17 +19,17 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: 🇪🇪 爱沙尼亚 04
-  server: render.com
-  port: 2095
+- name: 🇪🇪 爱沙尼亚 02
+  server: 196.198.111.198
+  port: 8443
   udp: true
   type: vless
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /
-    headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,8 +37,6 @@ proxy-groups:
   - AUTO
   - 🇪🇪 爱沙尼亚 01
   - 🇪🇪 爱沙尼亚 02
-  - 🇪🇪 爱沙尼亚 03
-  - 🇪🇪 爱沙尼亚 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -70,7 +44,5 @@ proxy-groups:
   proxies:
   - 🇪🇪 爱沙尼亚 01
   - 🇪🇪 爱沙尼亚 02
-  - 🇪🇪 爱沙尼亚 03
-  - 🇪🇪 爱沙尼亚 04
 rules:
 - MATCH,PROXIES
