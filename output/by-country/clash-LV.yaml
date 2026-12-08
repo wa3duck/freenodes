@@ -6,54 +6,53 @@ log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 01
   server: 185.135.86.175
-  port: 9007
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
-- name: 🇱🇻 拉脱维亚 02
-  server: 185.135.86.175
-  port: 9036
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: hbtvgUz5uNYyB3Rf
-- name: 🇱🇻 拉脱维亚 03
-  server: 185.135.86.175
-  port: 9082
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 45xgMgm386pjWjTx
-- name: 🇱🇻 拉脱维亚 04
-  server: 185.135.86.175
-  port: 9086
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
-- name: 🇱🇻 拉脱维亚 05
-  server: 185.135.86.175
   port: 9094
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: rpgbNnU9rDDU4aWZ
-- name: 🇱🇻 拉脱维亚 06
+- name: 🇱🇻 拉脱维亚 02
+  server: 185.135.86.175
+  port: 9068
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: mwgRg9hRq3b4Qnwb
+- name: 🇱🇻 拉脱维亚 03
   server: 185.135.86.175
   port: 9034
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: Yg4MbdXFQ9HFFVY6
-- name: 🇱🇻 拉脱维亚 07
+- name: 🇱🇻 拉脱维亚 04
   server: 185.135.86.175
-  port: 9017
+  port: 9007
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: HAVAdE3nXhqA5nHp
-- name: 🇱🇻 拉脱维亚 08
+  password: kSPmvwdFzGMMW5pY
+- name: 🇱🇻 拉脱维亚 05
+  server: 185.135.86.175
+  port: 9086
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 37Z4TFCYhfxcpc9Q
+- name: 🇱🇻 拉脱维亚 06
+  server: 131.123.13.211
+  port: 443
+  udp: true
+  type: vless
+  uuid: d5b9b669-40f8-4cbb-9920-073e63301391
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk
+    short-id: fd68f2d46eb72c06
+  servername: fi-sn.shelter-vpn.site
+  client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 07
   server: 195.123.213.28
   port: 443
   udp: true
@@ -65,51 +64,6 @@ proxies:
     public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
     short-id: 5c256336e3b673fa
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇱🇻 拉脱维亚 09
-  server: 185.135.86.175
-  port: 9033
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: UTJA57ypk2XKQpnm
-- name: 🇱🇻 拉脱维亚 10
-  server: s3.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: s3.plumstatic.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇱🇻 拉脱维亚 11
-  server: dl.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: dl.plumstatic.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇱🇻 拉脱维亚 12
-  server: 45.38.143.210
-  port: 30584
-  udp: true
-  type: vless
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-  tls: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-    short-id: 67ece882d65d0f1a
-  servername: m.vk.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -123,11 +77,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 05
   - 🇱🇻 拉脱维亚 06
   - 🇱🇻 拉脱维亚 07
-  - 🇱🇻 拉脱维亚 08
-  - 🇱🇻 拉脱维亚 09
-  - 🇱🇻 拉脱维亚 10
-  - 🇱🇻 拉脱维亚 11
-  - 🇱🇻 拉脱维亚 12
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -140,10 +89,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 05
   - 🇱🇻 拉脱维亚 06
   - 🇱🇻 拉脱维亚 07
-  - 🇱🇻 拉脱维亚 08
-  - 🇱🇻 拉脱维亚 09
-  - 🇱🇻 拉脱维亚 10
-  - 🇱🇻 拉脱维亚 11
-  - 🇱🇻 拉脱维亚 12
 rules:
 - MATCH,PROXIES

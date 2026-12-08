@@ -4,31 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇦 乌克兰 01
-  server: 139.100.213.31
+- name: 🇲🇩 摩尔多瓦 01
+  server: 89.35.14.41
   port: 443
   udp: true
   type: vless
-  uuid: 6f34a071-9a87-0082-b01a-4b5a5c95e552
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
   tls: true
-  servername: shmyak-game.com
+  servername: feeds-k8uw.sagereef.org
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws-d3dce97ffc67ffae781a6122
-    headers:
-      Host: shmyak-game.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇦 乌克兰 01
+  - 🇲🇩 摩尔多瓦 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇦 乌克兰 01
+  - 🇲🇩 摩尔多瓦 01
 rules:
 - MATCH,PROXIES

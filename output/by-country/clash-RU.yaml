@@ -5,313 +5,51 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 01
-  server: 187.55.160.228
+  server: 187.55.172.172
   port: 443
   udp: true
   type: vless
-  uuid: 8dfe0fdd-dceb-40f4-84ad-8bd700f35a52
+  uuid: 36c7a91d-d589-4c26-ac59-a4999d700eb2
+  flow: xtls-rprx-vision
   tls: true
-  servername: dune-vale.cdn.cachefleet.com
+  servername: news.cityguide.site
   skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: yjeyys0xs3d98qcd
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 02
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 🇷🇺 俄罗斯 03
-  server: xinnusvpn.duckdns.org
-  port: 8443
-  udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xinnusvpn.duckdns.org
-  skip-cert-verify: false
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /wsnl
-    headers:
-      Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 04
   server: 103.88.243.142
   port: 11592
   udp: true
   type: hysteria2
   password: 41edb44c8e
-  sni: srv-17e124.21freedom.net
+  sni: srv-17e124
   skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 05
-  server: 45.10.43.219
+- name: 🇷🇺 俄罗斯 03
+  server: 3ac64dg.msk5.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  reality-opts:
+    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
+    short-id: 36042356472229fd
+  servername: 3ac64dg.msk5.hopnode.icu
+  client-fingerprint: ''
+  network: grpc
+  grpc-opts:
+    grpc-service-name: df15f9ab7ee1
+- name: 🇷🇺 俄罗斯 04
+  server: 95.81.123.150
   port: 8443
   udp: true
   type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: xzhridtnihtmtgdoic.my-fade.cloud
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: xzhridtnihtmtgdoic.my-fade.cloud
-- name: 🇷🇺 俄罗斯 06
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 07
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 08
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 09
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 10
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 11
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 12
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 13
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 14
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 15
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 16
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /fp=edge
-- name: 🇷🇺 俄罗斯 17
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 18
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: android
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 19
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: baza221.wba-pn.ru
-- name: 🇷🇺 俄罗斯 20
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: b525921f-1902-0001-9b18-34aa847f5b57
-  tls: true
-  servername: api.14887277.xyz
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 21
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: d39eefdc-8e5a-0001-8bde-b333b1f03519
-  tls: true
-  servername: api.14887277.xyz
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 22
-  server: api.14887277.xyz
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 23
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7a321b5c-521a-0001-a902-32716218a804
-  tls: true
-  servername: api.14887277.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 24
-  server: 201.8.64.254
-  port: 443
-  udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
   tls: true
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
+    short-id: 11fabcaec9235f38
+  servername: make-academy.ru
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -321,26 +59,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 02
   - 🇷🇺 俄罗斯 03
   - 🇷🇺 俄罗斯 04
-  - 🇷🇺 俄罗斯 05
-  - 🇷🇺 俄罗斯 06
-  - 🇷🇺 俄罗斯 07
-  - 🇷🇺 俄罗斯 08
-  - 🇷🇺 俄罗斯 09
-  - 🇷🇺 俄罗斯 10
-  - 🇷🇺 俄罗斯 11
-  - 🇷🇺 俄罗斯 12
-  - 🇷🇺 俄罗斯 13
-  - 🇷🇺 俄罗斯 14
-  - 🇷🇺 俄罗斯 15
-  - 🇷🇺 俄罗斯 16
-  - 🇷🇺 俄罗斯 17
-  - 🇷🇺 俄罗斯 18
-  - 🇷🇺 俄罗斯 19
-  - 🇷🇺 俄罗斯 20
-  - 🇷🇺 俄罗斯 21
-  - 🇷🇺 俄罗斯 22
-  - 🇷🇺 俄罗斯 23
-  - 🇷🇺 俄罗斯 24
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -350,25 +68,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 02
   - 🇷🇺 俄罗斯 03
   - 🇷🇺 俄罗斯 04
-  - 🇷🇺 俄罗斯 05
-  - 🇷🇺 俄罗斯 06
-  - 🇷🇺 俄罗斯 07
-  - 🇷🇺 俄罗斯 08
-  - 🇷🇺 俄罗斯 09
-  - 🇷🇺 俄罗斯 10
-  - 🇷🇺 俄罗斯 11
-  - 🇷🇺 俄罗斯 12
-  - 🇷🇺 俄罗斯 13
-  - 🇷🇺 俄罗斯 14
-  - 🇷🇺 俄罗斯 15
-  - 🇷🇺 俄罗斯 16
-  - 🇷🇺 俄罗斯 17
-  - 🇷🇺 俄罗斯 18
-  - 🇷🇺 俄罗斯 19
-  - 🇷🇺 俄罗斯 20
-  - 🇷🇺 俄罗斯 21
-  - 🇷🇺 俄罗斯 22
-  - 🇷🇺 俄罗斯 23
-  - 🇷🇺 俄罗斯 24
 rules:
 - MATCH,PROXIES

@@ -5,23 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇵🇪 秘鲁 01",
-      "server": "134.185.81.5",
-      "server_port": 47881,
-      "uuid": "59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇲🇩 摩尔多瓦 01",
+      "server": "89.35.14.41",
+      "server_port": 443,
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
-        "server_name": "www.tesla.com",
+        "server_name": "feeds-k8uw.sagereef.org",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6XmXX1QXGodmtqU37Zx9CDHnCnPtonRdq8ieLmt__g4",
-          "short_id": "38d72071"
+          "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "mobile.api.Event"
       }
     },
     {
@@ -29,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇪 秘鲁 01"
+        "🇲🇩 摩尔多瓦 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇪 秘鲁 01"
+        "🇲🇩 摩尔多瓦 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

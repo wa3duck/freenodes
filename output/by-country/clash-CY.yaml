@@ -5,24 +5,11 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇾 塞浦路斯 01
-  server: 195.133.93.227
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇨🇾 塞浦路斯 02
   server: vde.b.qaz.it.com
   port: 9543
   udp: true
   type: vless
-  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  uuid: fdbffe99-2c3f-4e6e-8f95-b630986fba22
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -30,51 +17,17 @@ proxies:
     short-id: 123abcdf
   servername: storage.yandexcloud.net
   client-fingerprint: firefox
-- name: 🇨🇾 塞浦路斯 03
-  server: 132.243.242.216
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇨🇾 塞浦路斯 04
-  server: 3ac64dg.msk5.hopnode.icu
-  port: 443
-  udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  reality-opts:
-    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
-    short-id: 36042356472229fd
-  servername: 3ac64dg.msk5.hopnode.icu
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: df15f9ab7ee1
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇾 塞浦路斯 01
-  - 🇨🇾 塞浦路斯 02
-  - 🇨🇾 塞浦路斯 03
-  - 🇨🇾 塞浦路斯 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇾 塞浦路斯 01
-  - 🇨🇾 塞浦路斯 02
-  - 🇨🇾 塞浦路斯 03
-  - 🇨🇾 塞浦路斯 04
 rules:
 - MATCH,PROXIES

@@ -5,30 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 01
-  server: 213.176.92.148
-  port: 40647
+  server: 0:0:0:0:0:ffff:8d0b:9561
+  port: 666
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  type: vmess
+  uuid: rootface
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /tg@rootface
 - name: 🇭🇰 中国香港 02
-  server: 202.146.222.54
+  server: 8.210.92.38
   port: 443
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
-  skip-cert-verify: true
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: firefox
 - name: 🇭🇰 中国香港 03
-  server: 202.146.222.89
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vk.com"
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 04
-  server: hk3n.wxgqlfx.vip
+  server: 156.226.168.221
   port: 35193
   udp: true
   type: vless
@@ -40,13 +41,21 @@ proxies:
     short-id: e8daed2d
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 05
-  server: 202.146.222.29
+- name: 🇭🇰 中国香港 04
+  server: 202.146.222.89
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd%ef%bf%bd%ef%bf%bd%ef%bf%bd
+  sni: vk.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 05
+  server: 202.146.222.54
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 06
   server: 202.146.222.174
@@ -54,40 +63,16 @@ proxies:
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
+  sni: https://t.me/wangcai2🇨🇳
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 07
-  server: 156.245.232.239
-  port: 35043
-  udp: true
-  type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 156.245.232.239
-- name: 🇭🇰 中国香港 08
-  server: 31.57.108.24
-  port: 154
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X
-- name: 🇭🇰 中国香港 09
-  server: 82.29.36.252
+  server: 202.146.222.29
   port: 443
   udp: true
-  type: vless
-  uuid: df0afe5d-4300-43fa-ae10-fece8bc90ee4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: N-fcZsehZk3eIoo3bfjCdtYXsy1luM9Iz6LscVEr33U
-  servername: www.mtr.com.hk
-  client-fingerprint: chrome
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2����
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,8 +85,6 @@ proxy-groups:
   - 🇭🇰 中国香港 05
   - 🇭🇰 中国香港 06
   - 🇭🇰 中国香港 07
-  - 🇭🇰 中国香港 08
-  - 🇭🇰 中国香港 09
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -114,7 +97,5 @@ proxy-groups:
   - 🇭🇰 中国香港 05
   - 🇭🇰 中国香港 06
   - 🇭🇰 中国香港 07
-  - 🇭🇰 中国香港 08
-  - 🇭🇰 中国香港 09
 rules:
 - MATCH,PROXIES
