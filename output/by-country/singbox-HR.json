@@ -6,52 +6,6 @@
     {
       "type": "vless",
       "tag": "🇭🇷 克罗地亚 01",
-      "server": "45.95.169.31",
-      "server_port": 443,
-      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloud-3ijg.sagereef.org",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "mobile.api.Event"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇷 克罗地亚 02",
-      "server": "45.95.169.44",
-      "server_port": 443,
-      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-      "tls": {
-        "enabled": true,
-        "server_name": "shop-2pbd.sagereef.org",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "mobile.api.Event"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇷 克罗地亚 03",
       "server": "45.95.169.35",
       "server_port": 443,
       "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
@@ -73,13 +27,35 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇭🇷 克罗地亚 02",
+      "server": "shop-2pbd.sagereef.org",
+      "server_port": 443,
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+      "tls": {
+        "enabled": true,
+        "server_name": "shop-2pbd.sagereef.org",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "mobile.api.Event"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇭🇷 克罗地亚 01",
-        "🇭🇷 克罗地亚 02",
-        "🇭🇷 克罗地亚 03"
+        "🇭🇷 克罗地亚 02"
       ]
     },
     {
@@ -87,8 +63,7 @@
       "tag": "auto",
       "outbounds": [
         "🇭🇷 克罗地亚 01",
-        "🇭🇷 克罗地亚 02",
-        "🇭🇷 克罗地亚 03"
+        "🇭🇷 克罗地亚 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

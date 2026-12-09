@@ -7,22 +7,54 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 01",
       "server": "195.238.126.20",
+      "server_port": 9078,
+      "method": "aes-256-cfb",
+      "password": "JCJpbRbQZNw9XFZG"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 02",
+      "server": "195.238.126.20",
       "server_port": 9012,
       "method": "aes-256-cfb",
       "password": "xaupMUvhptwxdDUg"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 02",
+      "tag": "🇱🇹 立陶宛 03",
       "server": "195.238.126.20",
-      "server_port": 9078,
+      "server_port": 9045,
       "method": "aes-256-cfb",
-      "password": "JCJpbRbQZNw9XFZG"
+      "password": "Lp27rqyJq72bZsqX"
     },
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 03",
-      "server": "bdc5a0t.lt4.h1clayd.click",
+      "tag": "🇱🇹 立陶宛 04",
+      "server": "lt.happy-cozy.com",
+      "server_port": 443,
+      "uuid": "aeb891b8-defc-4148-5355-b078eefc9a58",
+      "tls": {
+        "enabled": true,
+        "server_name": "ufw.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs",
+          "short_id": "595704f74eb6"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "UserService"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 05",
+      "server": "45.15.179.54",
       "server_port": 443,
       "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
       "tls": {
@@ -46,7 +78,9 @@
         "auto",
         "🇱🇹 立陶宛 01",
         "🇱🇹 立陶宛 02",
-        "🇱🇹 立陶宛 03"
+        "🇱🇹 立陶宛 03",
+        "🇱🇹 立陶宛 04",
+        "🇱🇹 立陶宛 05"
       ]
     },
     {
@@ -55,7 +89,9 @@
       "outbounds": [
         "🇱🇹 立陶宛 01",
         "🇱🇹 立陶宛 02",
-        "🇱🇹 立陶宛 03"
+        "🇱🇹 立陶宛 03",
+        "🇱🇹 立陶宛 04",
+        "🇱🇹 立陶宛 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

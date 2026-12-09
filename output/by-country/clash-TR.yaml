@@ -11,24 +11,20 @@ proxies:
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 02
-  server: 188.132.174.237
-  port: 44309
+  server: tr-bur-01.theunknows.com
+  port: 444
   udp: true
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+  type: hysteria2
+  password: a8dffcbf-d83e-4711-8694-3a865c39704f
+  sni: tr-bur-01.theunknows.com
+  skip-cert-verify: false
 - name: 🇹🇷 土耳其 03
-  server: 144.31.130.96
-  port: 443
+  server: 107.161.174.215
+  port: 2089
   udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  servername: tr1.nfnpx.online
-  client-fingerprint: chrome
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
 - name: 🇹🇷 土耳其 04
   server: 78.135.73.190
   port: 443
@@ -38,19 +34,9 @@ proxies:
   tls: true
   servername: direct-turkey.gamecenter-apple.info
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /2PDrNF7CCXQrRUSXflJ1Mw3l
-    headers:
-      Host: direct-turkey.gamecenter-apple.info
-- name: 🇹🇷 土耳其 05
-  server: tr.subscriptionservice.ir
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
 proxy-groups:
 - name: PROXIES
   type: select
@@ -60,7 +46,6 @@ proxy-groups:
   - 🇹🇷 土耳其 02
   - 🇹🇷 土耳其 03
   - 🇹🇷 土耳其 04
-  - 🇹🇷 土耳其 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -70,6 +55,5 @@ proxy-groups:
   - 🇹🇷 土耳其 02
   - 🇹🇷 土耳其 03
   - 🇹🇷 土耳其 04
-  - 🇹🇷 土耳其 05
 rules:
 - MATCH,PROXIES

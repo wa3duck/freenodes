@@ -16,9 +16,9 @@ proxies:
     public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇸🇨 塞舌尔 02
-  server: 45.145.56.45
+  server: leviko-de0840.shopingggg.ir
   port: 443
   udp: true
   type: vless
@@ -31,7 +31,17 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 03
-  server: da1c91t.es2.hopnode.icu
+  server: unlodduva.mvp-rk.site
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3ba290ff-83c2-47f4-8332-6de45626598b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: unlodduva.mvp-rk.site
+  skip-cert-verify: false
+- name: 🇸🇨 塞舌尔 04
+  server: 196.242.3.52
   port: 443
   udp: true
   type: vless
@@ -51,6 +61,7 @@ proxy-groups:
   - 🇸🇨 塞舌尔 01
   - 🇸🇨 塞舌尔 02
   - 🇸🇨 塞舌尔 03
+  - 🇸🇨 塞舌尔 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -59,5 +70,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 01
   - 🇸🇨 塞舌尔 02
   - 🇸🇨 塞舌尔 03
+  - 🇸🇨 塞舌尔 04
 rules:
 - MATCH,PROXIES
