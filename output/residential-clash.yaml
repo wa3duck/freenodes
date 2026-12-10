@@ -10,6 +10,7 @@ proxies:
   udp: true
   type: vless
   uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
@@ -17,7 +18,7 @@ proxies:
   servername: www.microsoft.com
   client-fingerprint: chrome
 - name: 🇹🇷 土耳其 02
-  server: 188.132.174.106
+  server: 38.17.64.196
   port: 443
   udp: true
   type: vless
@@ -29,6 +30,14 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
+- name: 🇰🇷 韩国 03
+  server: ddrr2.tube-cat.com
+  port: 25476
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: r.KR3.cat.bilibili.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -36,6 +45,7 @@ proxy-groups:
   - AUTO
   - 🇺🇸 美国 01
   - 🇹🇷 土耳其 02
+  - 🇰🇷 韩国 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -43,5 +53,6 @@ proxy-groups:
   proxies:
   - 🇺🇸 美国 01
   - 🇹🇷 土耳其 02
+  - 🇰🇷 韩国 03
 rules:
 - MATCH,PROXIES

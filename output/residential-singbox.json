@@ -9,6 +9,7 @@
       "server": "204.138.145.163",
       "server_port": 443,
       "uuid": "9e92bb57-2332-4c30-bb97-f269a94e53a3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "www.microsoft.com",
@@ -26,7 +27,7 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 02",
-      "server": "188.132.174.106",
+      "server": "38.17.64.196",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "flow": "xtls-rprx-vision",
@@ -45,12 +46,25 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇰🇷 韩国 03",
+      "server": "ddrr2.tube-cat.com",
+      "server_port": 25476,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tls": {
+        "enabled": true,
+        "server_name": "r.KR3.cat.bilibili.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇺🇸 美国 01",
-        "🇹🇷 土耳其 02"
+        "🇹🇷 土耳其 02",
+        "🇰🇷 韩国 03"
       ]
     },
     {
@@ -58,7 +72,8 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇸 美国 01",
-        "🇹🇷 土耳其 02"
+        "🇹🇷 土耳其 02",
+        "🇰🇷 韩国 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

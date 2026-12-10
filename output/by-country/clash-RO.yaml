@@ -5,20 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 罗马尼亚 01
-  server: 72.5.43.195
-  port: 443
+  server: 82.152.132.211
+  port: 8044
   udp: true
-  type: hysteria2
-  password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
-  sni: buch-3.turbo-tunnel.com
-  skip-cert-verify: false
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
 - name: 🇷🇴 罗马尼亚 02
   server: 185.156.44.99
   port: 443
   udp: true
   type: hysteria2
   password: gf1:gfhysteria2024
-  sni: css.rbxcdn.com
+  sni: 185.156.44.99
   skip-cert-verify: true
 - name: 🇷🇴 罗马尼亚 03
   server: 46.28.67.55
@@ -32,14 +31,30 @@ proxies:
     public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
-  client-fingerprint: ios
+  client-fingerprint: edge
 - name: 🇷🇴 罗马尼亚 04
-  server: 82.152.132.211
-  port: 8044
+  server: 72.5.43.195
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
+  type: hysteria2
+  password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
+  sni: buch-3.turbo-tunnel.com
+  skip-cert-verify: false
+- name: 🇷🇴 罗马尼亚 05
+  server: 104.21.75.4
+  port: 443
+  udp: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+  tls: true
+  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
+    headers:
+      Host: rezblheru5ds.8cznx9eeukls.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +64,7 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 02
   - 🇷🇴 罗马尼亚 03
   - 🇷🇴 罗马尼亚 04
+  - 🇷🇴 罗马尼亚 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -58,5 +74,6 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 02
   - 🇷🇴 罗马尼亚 03
   - 🇷🇴 罗马尼亚 04
+  - 🇷🇴 罗马尼亚 05
 rules:
 - MATCH,PROXIES

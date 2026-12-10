@@ -15,7 +15,7 @@
         "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -27,7 +27,7 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 02",
-      "server": "leviko-de0840.shopingggg.ir",
+      "server": "45.145.56.45",
       "server_port": 443,
       "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
       "tls": {
@@ -47,25 +47,56 @@
       }
     },
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇸🇨 塞舌尔 03",
-      "server": "unlodduva.mvp-rk.site",
+      "server": "132.243.223.7",
       "server_port": 443,
-      "uuid": "3ba290ff-83c2-47f4-8332-6de45626598b",
-      "flow": "xtls-rprx-vision",
+      "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U",
       "tls": {
         "enabled": true,
-        "server_name": "unlodduva.mvp-rk.site",
+        "server_name": "fl.global-cdn.org",
         "insecure": false,
         "alpn": [
-          "http/1.1"
-        ]
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ajv"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇨 塞舌尔 04",
+      "server": "156.226.174.41",
+      "server_port": 8773,
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "tls": {
+        "enabled": true,
+        "server_name": "t21.emnode.top",
+        "insecure": false
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇨 塞舌尔 05",
+      "server": "156.226.174.41",
+      "server_port": 3232,
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "tls": {
+        "enabled": true,
+        "server_name": "t29.emnode.top",
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 04",
-      "server": "196.242.3.52",
+      "tag": "🇸🇨 塞舌尔 06",
+      "server": "da1c91t.es2.hopnode.icu",
       "server_port": 443,
       "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "flow": "xtls-rprx-vision",
@@ -74,7 +105,7 @@
         "server_name": "da1c91t.es2.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -91,7 +122,9 @@
         "🇸🇨 塞舌尔 01",
         "🇸🇨 塞舌尔 02",
         "🇸🇨 塞舌尔 03",
-        "🇸🇨 塞舌尔 04"
+        "🇸🇨 塞舌尔 04",
+        "🇸🇨 塞舌尔 05",
+        "🇸🇨 塞舌尔 06"
       ]
     },
     {
@@ -101,7 +134,9 @@
         "🇸🇨 塞舌尔 01",
         "🇸🇨 塞舌尔 02",
         "🇸🇨 塞舌尔 03",
-        "🇸🇨 塞舌尔 04"
+        "🇸🇨 塞舌尔 04",
+        "🇸🇨 塞舌尔 05",
+        "🇸🇨 塞舌尔 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

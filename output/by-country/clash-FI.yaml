@@ -5,18 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 01
-  server: 95.216.27.15
-  port: 2054
+  server: fnq1.sublinkplas.ir
+  port: 53731
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: zaj3Rk08lm9OOZbRSnx-cuAt6aszK_Il
+- name: 🇫🇮 芬兰 02
+  server: 144.31.150.19
+  port: 443
   udp: true
   type: vless
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: abc0f18b2c98bc7e
-  servername: www.google.com
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  servername: fi-outgress.cdn.msemse.ru
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 02
+- name: 🇫🇮 芬兰 03
   server: 85.192.48.101
   port: 443
   udp: true
@@ -29,34 +37,20 @@ proxies:
     short-id: c47eebaddf019503
   servername: fin1.nfnpx.online
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 03
-  server: 201.24.125.191
-  port: 25570
-  udp: true
-  type: vless
-  uuid: 4411b617-20d4-4cae-a7d9-15012bfa847b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: 43dcff53849b81e6
-  servername: kookas.fi
-  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 04
-  server: 77.83.247.149
-  port: 443
+  server: 95.216.27.15
+  port: 2054
   udp: true
   type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  flow: xtls-rprx-vision
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
   tls: true
   reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: safari
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+    short-id: abc0f18b2c98bc7e
+  servername: www.google.com
+  client-fingerprint: chrome
 - name: 🇫🇮 芬兰 05
-  server: storage-finland.peregrine-sub.net
+  server: 196.196.204.164
   port: 25353
   udp: true
   type: vless
@@ -68,6 +62,77 @@ proxies:
     short-id: 664b92f5168dd1b4
   servername: storage-finland.peregrine-sub.net
   client-fingerprint: firefox
+- name: 🇫🇮 芬兰 06
+  server: 77.83.247.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 07
+  server: 31.76.31.88
+  port: 443
+  udp: true
+  type: vless
+  uuid: 369b346d-9e35-42c2-8b72-6399c691af98
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: sGlaNHK8ML5XFA2XDMhnKh6fOfGQPjdP0IXQWCWKsSA
+  servername: filasssa2.white-aist.com
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 08
+  server: 31.76.21.209
+  port: 443
+  udp: true
+  type: hysteria2
+  password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
+  sni: pine60.gazette.help
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 09
+  server: ad6bb4g.fi21.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: e42b7d8e-7754-462a-8385-577de9fd117b
+  tls: true
+  reality-opts:
+    public-key: rkax-LU-XEcZT3AWVKkSZPb17QpoSHJcU3yAGcQlmSo
+    short-id: 5b16341515b4d808
+  servername: ad6bb4g.fi21.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7fd13c9b9cee
+- name: 🇫🇮 芬兰 10
+  server: ser4.plasmoon.ir
+  port: 2070
+  udp: true
+  type: vless
+  uuid: 3bbc8a66-da16-4118-8280-091a9477e7bc
+  tls: true
+  servername: tun2.plasmoon.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 11
+  server: 201.24.125.191
+  port: 25570
+  udp: true
+  type: vless
+  uuid: 740b9c33-3f1a-4269-bd09-a9fa7e4a80c1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: 43dcff53849b81e6
+  servername: kookas.fi
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,6 +143,12 @@ proxy-groups:
   - 🇫🇮 芬兰 03
   - 🇫🇮 芬兰 04
   - 🇫🇮 芬兰 05
+  - 🇫🇮 芬兰 06
+  - 🇫🇮 芬兰 07
+  - 🇫🇮 芬兰 08
+  - 🇫🇮 芬兰 09
+  - 🇫🇮 芬兰 10
+  - 🇫🇮 芬兰 11
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,5 +159,11 @@ proxy-groups:
   - 🇫🇮 芬兰 03
   - 🇫🇮 芬兰 04
   - 🇫🇮 芬兰 05
+  - 🇫🇮 芬兰 06
+  - 🇫🇮 芬兰 07
+  - 🇫🇮 芬兰 08
+  - 🇫🇮 芬兰 09
+  - 🇫🇮 芬兰 10
+  - 🇫🇮 芬兰 11
 rules:
 - MATCH,PROXIES

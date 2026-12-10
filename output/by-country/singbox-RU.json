@@ -8,14 +8,11 @@
       "tag": "🇷🇺 俄罗斯 01",
       "server": "222.167.237.236",
       "server_port": 443,
-      "uuid": "ec1df061-d747-4624-9bc6-439ddc5fa945",
+      "uuid": "c8e7e1f9-64b3-41bf-a3f8-43bf297137b5",
       "tls": {
         "enabled": true,
         "server_name": "tansy-crest.cdn.cachefleet.com",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
@@ -32,234 +29,98 @@
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck="
+      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 03",
+      "server": "80.66.78.25",
+      "server_port": 443,
+      "uuid": "bde22041-7a40-4a0f-8996-84d971716b43",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "files67.rumost.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "KZdYRVCYUADt37WH41yChksQdmVb6HnJ5vEHOQJLbi4",
+          "short_id": "29b58c558144"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 04",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "103.88.243.142",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 05",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
       "tls": {
         "enabled": true,
         "server_name": "xinnusvpn.duckdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/wsnl",
-        "headers": {
-          "Host": "xinnusvpn.duckdns.org"
-        }
+        "path": "/wsnl"
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 04",
-      "server": "45.152.113.35",
-      "server_port": 443,
-      "uuid": "676da115-f184-0001-9400-1b73c59b133a",
-      "tls": {
-        "enabled": true,
-        "server_name": "svrwuvoncuaapgubkr.fcloudservices.site",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 05",
-      "server": "45.152.113.35",
-      "server_port": 443,
-      "uuid": "3d5cb431-1e44-0001-98e6-8629d9cabec0",
-      "tls": {
-        "enabled": true,
-        "server_name": "svrwuvoncuaapgubkr.fcloudservices.site",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
       "tag": "🇷🇺 俄罗斯 06",
-      "server": "103.88.243.142",
-      "server_port": 11592,
-      "password": "41edb44c8e",
+      "server": "176.57.215.54",
+      "server_port": 37508,
+      "uuid": "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0",
       "tls": {
         "enabled": true,
-        "server_name": "srv-17e124.21freedom.net",
-        "insecure": true
+        "server_name": "www.oracle.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8",
+          "short_id": "d3"
+        }
+      },
+      "transport": {
+        "type": "grpc"
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 07",
-      "server": "81.177.219.9",
+      "server": "9a7c6ct.msk5.hopnode.icu",
       "server_port": 443,
-      "uuid": "c7cfb9df-6669-0001-b067-a6cebd156aa9",
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "qospnctxoflmacqsro.fcloudservices.site",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "9a7c6ct.msk5.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 08",
-      "server": "81.177.219.9",
-      "server_port": 443,
-      "uuid": "c7cfb9df-6669-0001-b067-a6cebd156aa9",
-      "tls": {
-        "enabled": true,
-        "server_name": "qospnctxoflmacqsro.fcloudservices.site",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 09",
-      "server": "78.159.240.11",
-      "server_port": 445,
-      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
-      "tls": {
-        "enabled": true,
-        "server_name": "passport.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
-          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-          "short_id": ""
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 10",
-      "server": "46.243.234.230",
-      "server_port": 2053,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "burstwe.net",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/events",
-        "headers": {
-          "Host": "burstwe.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 11",
-      "server": "45.152.113.35",
-      "server_port": 443,
-      "uuid": "999e0f5f-91e7-0001-a97b-425d9cdc3d56",
-      "tls": {
-        "enabled": true,
-        "server_name": "svrwuvoncuaapgubkr.fcloudservices.site",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 12",
-      "server": "45.152.113.35",
-      "server_port": 443,
-      "uuid": "02e49867-9f06-0001-95aa-d87bb6516125",
-      "tls": {
-        "enabled": true,
-        "server_name": "svrwuvoncuaapgubkr.fcloudservices.site",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 13",
-      "server": "176.108.253.141",
-      "server_port": 443,
-      "password": "b0e219f0-0caa-0001-a202-dccc408afe61",
-      "tls": {
-        "enabled": true,
-        "server_name": "ouvlfjgijrshkcinmb.fcloudservices.site",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 14",
-      "server": "217.168.247.60",
-      "server_port": 443,
-      "uuid": "f114a32f-d5d8-0001-9424-be9ac497cba5",
-      "tls": {
-        "enabled": true,
-        "server_name": "yeknstiaipdvsxiygx.fcloudservices.site",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 15",
-      "server": "217.168.247.60",
-      "server_port": 443,
-      "uuid": "08f3c14c-7e69-0001-8333-7d7fb2207a82",
-      "tls": {
-        "enabled": true,
-        "server_name": "yeknstiaipdvsxiygx.fcloudservices.site",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
+          "short_id": "2c88f347d4db6b6c"
         }
       }
     },
@@ -274,15 +135,7 @@
         "🇷🇺 俄罗斯 04",
         "🇷🇺 俄罗斯 05",
         "🇷🇺 俄罗斯 06",
-        "🇷🇺 俄罗斯 07",
-        "🇷🇺 俄罗斯 08",
-        "🇷🇺 俄罗斯 09",
-        "🇷🇺 俄罗斯 10",
-        "🇷🇺 俄罗斯 11",
-        "🇷🇺 俄罗斯 12",
-        "🇷🇺 俄罗斯 13",
-        "🇷🇺 俄罗斯 14",
-        "🇷🇺 俄罗斯 15"
+        "🇷🇺 俄罗斯 07"
       ]
     },
     {
@@ -295,15 +148,7 @@
         "🇷🇺 俄罗斯 04",
         "🇷🇺 俄罗斯 05",
         "🇷🇺 俄罗斯 06",
-        "🇷🇺 俄罗斯 07",
-        "🇷🇺 俄罗斯 08",
-        "🇷🇺 俄罗斯 09",
-        "🇷🇺 俄罗斯 10",
-        "🇷🇺 俄罗斯 11",
-        "🇷🇺 俄罗斯 12",
-        "🇷🇺 俄罗斯 13",
-        "🇷🇺 俄罗斯 14",
-        "🇷🇺 俄罗斯 15"
+        "🇷🇺 俄罗斯 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -16,9 +16,9 @@ proxies:
     public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇸🇨 塞舌尔 02
-  server: leviko-de0840.shopingggg.ir
+  server: 45.145.56.45
   port: 443
   udp: true
   type: vless
@@ -31,17 +31,34 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 03
-  server: unlodduva.mvp-rk.site
+  server: 132.243.223.7
   port: 443
   udp: true
-  type: vless
-  uuid: 3ba290ff-83c2-47f4-8332-6de45626598b
-  flow: xtls-rprx-vision
-  tls: true
-  servername: unlodduva.mvp-rk.site
+  type: trojan
+  password: RYu8qCUwDP80Ts6d36977u6o0ea1qb0U
+  sni: fl.global-cdn.org
   skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ajv
 - name: 🇸🇨 塞舌尔 04
-  server: 196.242.3.52
+  server: 156.226.174.41
+  port: 8773
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t21.emnode.top
+  skip-cert-verify: false
+- name: 🇸🇨 塞舌尔 05
+  server: 156.226.174.41
+  port: 3232
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t29.emnode.top
+  skip-cert-verify: false
+- name: 🇸🇨 塞舌尔 06
+  server: da1c91t.es2.hopnode.icu
   port: 443
   udp: true
   type: vless
@@ -52,7 +69,7 @@ proxies:
     public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
     short-id: 495b02e4ce9bacd3
   servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -62,6 +79,8 @@ proxy-groups:
   - 🇸🇨 塞舌尔 02
   - 🇸🇨 塞舌尔 03
   - 🇸🇨 塞舌尔 04
+  - 🇸🇨 塞舌尔 05
+  - 🇸🇨 塞舌尔 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -71,5 +90,7 @@ proxy-groups:
   - 🇸🇨 塞舌尔 02
   - 🇸🇨 塞舌尔 03
   - 🇸🇨 塞舌尔 04
+  - 🇸🇨 塞舌尔 05
+  - 🇸🇨 塞舌尔 06
 rules:
 - MATCH,PROXIES

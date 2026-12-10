@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 01
+  server: 79.182.169.64
+  port: 443
+  udp: true
+  type: vless
+  uuid: 95973ddb-ba0f-4f3f-80df-77e7d7ead010
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: L3IX1Bhg9YnR6bm9UOiDpZTNXnv4oMsUkXy7gipau2w
+    short-id: 79ce1f37f5bed128
+  servername: drop12.rumost.top
+  client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦 02
   server: 194.87.138.206
   port: 443
   udp: true
@@ -17,7 +30,7 @@ proxies:
     short-id: c47eebaddf019503
   servername: kz4.nfnpx.online
   client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 02
+- name: 🇰🇿 哈萨克斯坦 03
   server: 185.224.210.89
   port: 443
   udp: true
@@ -29,8 +42,8 @@ proxies:
     short-id: '31'
   servername: google.com
   client-fingerprint: chrome
-- name: 🇰🇿 哈萨克斯坦 03
-  server: 38.107.234.57
+- name: 🇰🇿 哈萨克斯坦 04
+  server: 3h-kazakhstan1.09vpn.com
   port: 8443
   udp: true
   type: vless
@@ -38,9 +51,25 @@ proxies:
   tls: true
   servername: 3h-kazakhstan1.09vpn.com
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /vless/
+    headers:
+      Host: 3h-kazakhstan1.09vpn.com
+- name: 🇰🇿 哈萨克斯坦 05
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: 3h-kazakhstan1.09vpn.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +78,8 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 01
   - 🇰🇿 哈萨克斯坦 02
   - 🇰🇿 哈萨克斯坦 03
+  - 🇰🇿 哈萨克斯坦 04
+  - 🇰🇿 哈萨克斯坦 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,5 +88,7 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 01
   - 🇰🇿 哈萨克斯坦 02
   - 🇰🇿 哈萨克斯坦 03
+  - 🇰🇿 哈萨克斯坦 04
+  - 🇰🇿 哈萨克斯坦 05
 rules:
 - MATCH,PROXIES
