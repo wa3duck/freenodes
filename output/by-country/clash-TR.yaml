@@ -5,12 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 01
-  server: 188.132.174.237
-  port: 55164
-  udp: true
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- name: 🇹🇷 土耳其 02
   server: 144.31.130.96
   port: 443
   udp: true
@@ -23,20 +17,7 @@ proxies:
     short-id: 76fcb5564b425e62
   servername: tr1.nfnpx.online
   client-fingerprint: chrome
-- name: 🇹🇷 土耳其 03
-  server: 45.141.148.251
-  port: 2083
-  udp: true
-  type: vless
-  uuid: a12875f4-5f79-463c-8f16-6b4099ccb24c
-  tls: true
-  servername: 45.141.148.251
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: insta-52d8d9b3
-- name: 🇹🇷 土耳其 04
+- name: 🇹🇷 土耳其 02
   server: b2f3fet.tr2.safetunn.shop
   port: 443
   udp: true
@@ -48,43 +29,13 @@ proxies:
     short-id: 246659a22149b0bf
   servername: b2f3fet.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇹🇷 土耳其 05
-  server: 107.161.174.215
+- name: 🇹🇷 土耳其 03
+  server: tr.subscriptionservice.ir
   port: 2089
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-- name: 🇹🇷 土耳其 06
-  server: 45.141.148.251
-  port: 2087
-  udp: true
-  type: vless
-  uuid: a12875f4-5f79-463c-8f16-6b4099ccb24c
-  tls: true
-  servername: 45.141.148.251
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /yt-28aa510a
-    headers:
-      Host: 45.141.148.251
-- name: 🇹🇷 土耳其 07
-  server: direct-turkey.gamecenter-apple.info
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18
-  tls: true
-  servername: direct-turkey.gamecenter-apple.info
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /2PDrNF7CCXQrRUSXflJ1Mw3l
-    headers:
-      Host: direct-turkey.gamecenter-apple.info
 proxy-groups:
 - name: PROXIES
   type: select
@@ -93,10 +44,6 @@ proxy-groups:
   - 🇹🇷 土耳其 01
   - 🇹🇷 土耳其 02
   - 🇹🇷 土耳其 03
-  - 🇹🇷 土耳其 04
-  - 🇹🇷 土耳其 05
-  - 🇹🇷 土耳其 06
-  - 🇹🇷 土耳其 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -105,9 +52,5 @@ proxy-groups:
   - 🇹🇷 土耳其 01
   - 🇹🇷 土耳其 02
   - 🇹🇷 土耳其 03
-  - 🇹🇷 土耳其 04
-  - 🇹🇷 土耳其 05
-  - 🇹🇷 土耳其 06
-  - 🇹🇷 土耳其 07
 rules:
 - MATCH,PROXIES

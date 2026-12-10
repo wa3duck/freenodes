@@ -6,13 +6,6 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 01",
-      "server": "188.132.174.237",
-      "server_port": 55164,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 02",
       "server": "144.31.130.96",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -33,30 +26,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 03",
-      "server": "45.141.148.251",
-      "server_port": 2083,
-      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.141.148.251",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "insta-52d8d9b3"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 04",
+      "tag": "🇹🇷 土耳其 02",
       "server": "b2f3fet.tr2.safetunn.shop",
       "server_port": 443,
       "uuid": "d3f69409-2298-4d9f-adf1-c90812f0bffa",
@@ -76,63 +46,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 05",
-      "server": "107.161.174.215",
+      "tag": "🇹🇷 土耳其 03",
+      "server": "tr.subscriptionservice.ir",
       "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
       "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 06",
-      "server": "45.141.148.251",
-      "server_port": 2087,
-      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.141.148.251",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/yt-28aa510a",
-        "headers": {
-          "Host": "45.141.148.251"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 07",
-      "server": "direct-turkey.gamecenter-apple.info",
-      "server_port": 443,
-      "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
-      "tls": {
-        "enabled": true,
-        "server_name": "direct-turkey.gamecenter-apple.info",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/2PDrNF7CCXQrRUSXflJ1Mw3l",
-        "headers": {
-          "Host": "direct-turkey.gamecenter-apple.info"
-        }
-      }
     },
     {
       "type": "selector",
@@ -141,11 +59,7 @@
         "auto",
         "🇹🇷 土耳其 01",
         "🇹🇷 土耳其 02",
-        "🇹🇷 土耳其 03",
-        "🇹🇷 土耳其 04",
-        "🇹🇷 土耳其 05",
-        "🇹🇷 土耳其 06",
-        "🇹🇷 土耳其 07"
+        "🇹🇷 土耳其 03"
       ]
     },
     {
@@ -154,11 +68,7 @@
       "outbounds": [
         "🇹🇷 土耳其 01",
         "🇹🇷 土耳其 02",
-        "🇹🇷 土耳其 03",
-        "🇹🇷 土耳其 04",
-        "🇹🇷 土耳其 05",
-        "🇹🇷 土耳其 06",
-        "🇹🇷 土耳其 07"
+        "🇹🇷 土耳其 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

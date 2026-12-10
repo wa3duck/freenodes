@@ -5,12 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 01
-  server: 172.105.39.124
-  port: 7002
+  server: 178.212.35.198
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
+  type: vless
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  tls: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 02
   server: 194.61.31.126
   port: 2053
@@ -24,32 +29,7 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
 - name: 🇮🇳 印度 03
-  server: 178.212.35.198
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  tls: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇳 印度 04
-  server: 93.152.217.175
-  port: 443
-  udp: true
-  type: vless
-  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
-  tls: true
-  servername: insightfailover.ratethatrestaurant.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /media/ws/
-- name: 🇮🇳 印度 05
-  server: 13.140.74.242
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
   port: 443
   udp: true
   type: vless
@@ -57,13 +37,13 @@ proxies:
   tls: true
   servername: xray-ikmqcro3-rapid-river-6.cloady.io
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /c54a815e676d9acc
     headers:
       Host: xray-ikmqcro3-rapid-river-6.cloady.io
-- name: 🇮🇳 印度 06
+- name: 🇮🇳 印度 04
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -72,8 +52,17 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 13.140.56.100
+- name: 🇮🇳 印度 05
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,7 +73,6 @@ proxy-groups:
   - 🇮🇳 印度 03
   - 🇮🇳 印度 04
   - 🇮🇳 印度 05
-  - 🇮🇳 印度 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -95,6 +83,5 @@ proxy-groups:
   - 🇮🇳 印度 03
   - 🇮🇳 印度 04
   - 🇮🇳 印度 05
-  - 🇮🇳 印度 06
 rules:
 - MATCH,PROXIES

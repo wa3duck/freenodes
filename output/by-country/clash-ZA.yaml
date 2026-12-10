@@ -18,21 +18,6 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
-- name: 🇿🇦 南非 03
-  server: 185.12.127.228
-  port: 13443
-  udp: true
-  type: vless
-  uuid: ea3c32ff-8f23-4cde-b6ff-beed320fba82
-  tls: true
-  reality-opts:
-    public-key: 2zSEmBB_OPLYs7s-c28sEjx7mjEZLqxKDGFhPK9RvG8
-    short-id: e427eae4
-  servername: press.stonebridge-atelier.vip
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: cas-za
 proxy-groups:
 - name: PROXIES
   type: select
@@ -40,7 +25,6 @@ proxy-groups:
   - AUTO
   - 🇿🇦 南非 01
   - 🇿🇦 南非 02
-  - 🇿🇦 南非 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -48,6 +32,5 @@ proxy-groups:
   proxies:
   - 🇿🇦 南非 01
   - 🇿🇦 南非 02
-  - 🇿🇦 南非 03
 rules:
 - MATCH,PROXIES

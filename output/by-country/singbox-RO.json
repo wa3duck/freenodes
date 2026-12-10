@@ -4,28 +4,20 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇴 罗马尼亚 01",
-      "server": "82.152.132.211",
-      "server_port": 8044,
-      "method": "chacha20-ietf-poly1305",
-      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇷🇴 罗马尼亚 02",
+      "tag": "🇷🇴 罗马尼亚 01",
       "server": "185.156.44.99",
       "server_port": 443,
       "password": "gf1:gfhysteria2024",
       "tls": {
         "enabled": true,
-        "server_name": "185.156.44.99",
+        "server_name": "speedtest.tinkoff.ru",
         "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 03",
+      "tag": "🇷🇴 罗马尼亚 02",
       "server": "46.28.67.55",
       "server_port": 443,
       "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
@@ -35,7 +27,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -45,39 +37,12 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇷🇴 罗马尼亚 04",
-      "server": "72.5.43.195",
-      "server_port": 443,
-      "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
-      "tls": {
-        "enabled": true,
-        "server_name": "buch-3.turbo-tunnel.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 05",
-      "server": "104.21.75.4",
-      "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-3491f38fc8f6",
-      "tls": {
-        "enabled": true,
-        "server_name": "rezblheru5ds.8cznx9eeukls.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/3491f38fc8f6/loc-0",
-        "headers": {
-          "Host": "rezblheru5ds.8cznx9eeukls.workers.dev"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇷🇴 罗马尼亚 03",
+      "server": "82.152.132.211",
+      "server_port": 8044,
+      "method": "chacha20-ietf-poly1305",
+      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
     },
     {
       "type": "selector",
@@ -86,9 +51,7 @@
         "auto",
         "🇷🇴 罗马尼亚 01",
         "🇷🇴 罗马尼亚 02",
-        "🇷🇴 罗马尼亚 03",
-        "🇷🇴 罗马尼亚 04",
-        "🇷🇴 罗马尼亚 05"
+        "🇷🇴 罗马尼亚 03"
       ]
     },
     {
@@ -97,9 +60,7 @@
       "outbounds": [
         "🇷🇴 罗马尼亚 01",
         "🇷🇴 罗马尼亚 02",
-        "🇷🇴 罗马尼亚 03",
-        "🇷🇴 罗马尼亚 04",
-        "🇷🇴 罗马尼亚 05"
+        "🇷🇴 罗马尼亚 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

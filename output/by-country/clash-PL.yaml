@@ -6,86 +6,75 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 01
   server: 217.30.10.44
+  port: 9006
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: FAdUvMJUq5vDgKEq
+- name: 🇵🇱 波兰 02
+  server: 217.30.10.44
   port: 9099
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 7heRqkPG3hg4UnRm
-- name: 🇵🇱 波兰 02
-  server: 217.30.10.44
-  port: 9076
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S2zDyyPcmZN2h8EC
 - name: 🇵🇱 波兰 03
-  server: 217.30.10.44
-  port: 9071
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 04
   server: 217.30.10.44
   port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: U6qnYRhfyDmn8sgn
+- name: 🇵🇱 波兰 04
+  server: 217.30.10.44
+  port: 9071
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: mENfxTFQpRKKh4As
 - name: 🇵🇱 波兰 05
-  server: 217.30.10.44
-  port: 9006
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
-- name: 🇵🇱 波兰 06
-  server: 217.30.10.44
-  port: 9095
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: N7j3pdTYkKmsy8CR
-- name: 🇵🇱 波兰 07
-  server: 217.30.10.44
-  port: 9052
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: jt2ekBNc9HuVtm2a
-- name: 🇵🇱 波兰 08
-  server: 217.30.10.44
-  port: 9042
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
-- name: 🇵🇱 波兰 09
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 10
   server: 217.30.10.44
   port: 9063
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: aQqJbtwFGcCCaeL3
-- name: 🇵🇱 波兰 11
-  server: 45.194.66.177
-  port: 443
+- name: 🇵🇱 波兰 06
+  server: 217.30.10.44
+  port: 9052
   udp: true
-  type: vless
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 31tawwo0.virtual-network.lol
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 12
+  type: ss
+  cipher: aes-256-cfb
+  password: jt2ekBNc9HuVtm2a
+- name: 🇵🇱 波兰 07
+  server: 217.30.10.44
+  port: 9095
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: N7j3pdTYkKmsy8CR
+- name: 🇵🇱 波兰 08
+  server: 217.30.10.44
+  port: 9062
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: tkhHVxxfM2QErBWe
+- name: 🇵🇱 波兰 09
+  server: 217.30.10.44
+  port: 9076
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S2zDyyPcmZN2h8EC
+- name: 🇵🇱 波兰 10
+  server: 217.30.10.44
+  port: 9042
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+- name: 🇵🇱 波兰 11
   server: 144.31.171.1
   port: 443
   udp: true
@@ -98,99 +87,17 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
+- name: 🇵🇱 波兰 12
+  server: 45.194.66.177
+  port: 443
+  udp: true
+  type: vless
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 31tawwo0.virtual-network.lol
+  skip-cert-verify: false
 - name: 🇵🇱 波兰 13
-  server: 144.31.4.91
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: pl2.nfnpx.online
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 14
-  server: 82.22.41.62
-  port: 443
-  udp: true
-  type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
-    short-id: db6c5ea1b87e1f59
-  servername: usher.ttvnw.net
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 15
-  server: credit.last-man-app.tokenized.name
-  port: 21652
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: adgmxvCMpQrseAKMNL4jpL46M9go7CjHvvrdVuRy5Fg=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
-- name: 🇵🇱 波兰 16
-  server: 195.206.235.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
-    short-id: 5cbfeb6eeec6c9d0
-  servername: 85d9e9g.pl17.hopnode.icu
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: df97e0be0d84
-- name: 🇵🇱 波兰 17
-  server: pl3.nihaoschool.space
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 0456b119-77f5-4262-9220-a4ce928de66a
-  sni: pl3.nihaoschool.space
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 18
-  server: 151.115.101.137
-  port: 443
-  udp: true
-  type: trojan
-  password: B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg
-  sni: 151.115.101.137
-  skip-cert-verify: true
-- name: 🇵🇱 波兰 19
-  server: 170.168.5.35
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1f43201f-a694-0017-bf02-7403987c198b
-  tls: true
-  servername: ru1g.offzaim.online
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /cd
-    headers:
-      Host: ru1g.offzaim.online
-- name: 🇵🇱 波兰 20
-  server: 150.251.113.34
-  port: 443
-  udp: true
-  type: vless
-  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
-    short-id: 150a627d15154cf2
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 21
   server: 82.118.22.161
   port: 443
   udp: true
@@ -202,17 +109,74 @@ proxies:
     public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
     short-id: fa3ea655619a3e78
   servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: 🇵🇱 波兰 22
-  server: 185.32.6.143
+  client-fingerprint: edge
+- name: 🇵🇱 波兰 14
+  server: 619d4dt.pl12.safetunn.shop
   port: 443
   udp: true
   type: vless
-  uuid: 27dd3737-8723-46ea-b4a4-ef6862f9a6a4
+  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
+  tls: true
+  reality-opts:
+    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
+    short-id: 3931b14844ada3ca
+  servername: 619d4dt.pl12.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 15
+  server: 85d9e9g.pl17.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
+    short-id: 5cbfeb6eeec6c9d0
+  servername: 85d9e9g.pl17.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: df97e0be0d84
+- name: 🇵🇱 波兰 16
+  server: 151.115.101.137
+  port: 443
+  udp: true
+  type: trojan
+  password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
+  sni: 151.115.101.137
+  skip-cert-verify: true
+- name: 🇵🇱 波兰 17
+  server: credit.last-man-app.tokenized.name
+  port: 21652
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: adgmxvCMpQrseAKMNL4jpL46M9go7CjHvvrdVuRy5Fg=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+- name: 🇵🇱 波兰 18
+  server: 77.83.198.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
   flow: xtls-rprx-vision
   tls: true
-  servername: star-kpl1.dombyt.uk
-  skip-cert-verify: false
+  reality-opts:
+    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
+    short-id: ade1cf236f098397
+  servername: 6a64d6t.pl5.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 19
+  server: media-pl2.starmy.store
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: pl2.nfnpx.online
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -238,9 +202,6 @@ proxy-groups:
   - 🇵🇱 波兰 17
   - 🇵🇱 波兰 18
   - 🇵🇱 波兰 19
-  - 🇵🇱 波兰 20
-  - 🇵🇱 波兰 21
-  - 🇵🇱 波兰 22
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -265,8 +226,5 @@ proxy-groups:
   - 🇵🇱 波兰 17
   - 🇵🇱 波兰 18
   - 🇵🇱 波兰 19
-  - 🇵🇱 波兰 20
-  - 🇵🇱 波兰 21
-  - 🇵🇱 波兰 22
 rules:
 - MATCH,PROXIES

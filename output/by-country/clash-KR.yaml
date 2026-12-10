@@ -13,13 +13,28 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 02
-  server: 49.254.204.134
+  server: 49.254.204.133
   port: 1774
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 1234!@#$
 - name: 🇰🇷 韩国 03
+  server: 49.254.204.134
+  port: 1774
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 1234!@#$
+- name: 🇰🇷 韩国 04
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 132.226.226.189,kr
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 05
   server: 203.227.191.97
   port: 443
   udp: true
@@ -31,16 +46,16 @@ proxies:
     public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
     short-id: 48a23b8e56c6a285
   servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 04
+  client-fingerprint: random
+- name: 🇰🇷 韩国 06
   server: 152.70.237.123
   port: 2053
   udp: true
   type: hysteria2
   password: maintell
-  sni: 'off'
+  sni: bing.comsocks5://152.70.237.238:3128
   skip-cert-verify: true
-- name: 🇰🇷 韩国 05
+- name: 🇰🇷 韩国 07
   server: 152.69.226.63
   port: 25555
   udp: true
@@ -49,33 +64,27 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 06
-  server: 132.226.226.189
-  port: 50160
+- name: 🇰🇷 韩国 08
+  server: 151.245.106.49
+  port: 2053
   udp: true
-  type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: 132.226.226.189
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 07
+  type: vless
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  tls: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇰🇷 韩国 09
   server: 152.67.200.82
   port: 50160
   udp: true
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: google.com
+  sni: 152.67.200.82
   skip-cert-verify: true
-- name: 🇰🇷 韩国 08
-  server: 152-69-231-175.liao.kdns.fr
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  sni: 127.0.0.1
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 09
+- name: 🇰🇷 韩国 10
   server: 8.220.198.29
   port: 443
   udp: true
@@ -88,7 +97,31 @@ proxies:
     short-id: ad9e6079
   servername: www.cloudflare.com
   client-fingerprint: random
-- name: 🇰🇷 韩国 10
+- name: 🇰🇷 韩国 11
+  server: 161.118.136.62
+  port: 23620
+  udp: true
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 161.118.136.62
+- name: 🇰🇷 韩国 12
+  server: 161.118.136.62
+  port: 23620
+  udp: true
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇰🇷 韩国 13
   server: 47.80.19.173
   port: 2053
   udp: true
@@ -100,7 +133,7 @@ proxies:
     public-key: DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms
     short-id: 3c4041d3
   servername: gateway.icloud.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -116,6 +149,9 @@ proxy-groups:
   - 🇰🇷 韩国 08
   - 🇰🇷 韩国 09
   - 🇰🇷 韩国 10
+  - 🇰🇷 韩国 11
+  - 🇰🇷 韩国 12
+  - 🇰🇷 韩国 13
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -131,5 +167,8 @@ proxy-groups:
   - 🇰🇷 韩国 08
   - 🇰🇷 韩国 09
   - 🇰🇷 韩国 10
+  - 🇰🇷 韩国 11
+  - 🇰🇷 韩国 12
+  - 🇰🇷 韩国 13
 rules:
 - MATCH,PROXIES

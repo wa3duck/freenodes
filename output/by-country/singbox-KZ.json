@@ -6,27 +6,6 @@
     {
       "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 01",
-      "server": "79.182.169.64",
-      "server_port": 443,
-      "uuid": "95973ddb-ba0f-4f3f-80df-77e7d7ead010",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "drop12.rumost.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "L3IX1Bhg9YnR6bm9UOiDpZTNXnv4oMsUkXy7gipau2w",
-          "short_id": "79ce1f37f5bed128"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 02",
       "server": "194.87.138.206",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -42,6 +21,27 @@
           "enabled": true,
           "public_key": "dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418",
           "short_id": "c47eebaddf019503"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 02",
+      "server": "79.182.169.64",
+      "server_port": 443,
+      "uuid": "1e391410-221f-4c5e-be91-fb680ef7c1c8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "drop12.rumost.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "L3IX1Bhg9YnR6bm9UOiDpZTNXnv4oMsUkXy7gipau2w",
+          "short_id": "79ce1f37f5bed128"
         }
       }
     },
@@ -66,53 +66,13 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 04",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 8443,
-      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
-      "tls": {
-        "enabled": true,
-        "server_name": "3h-kazakhstan1.09vpn.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 05",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇰🇿 哈萨克斯坦 01",
         "🇰🇿 哈萨克斯坦 02",
-        "🇰🇿 哈萨克斯坦 03",
-        "🇰🇿 哈萨克斯坦 04",
-        "🇰🇿 哈萨克斯坦 05"
+        "🇰🇿 哈萨克斯坦 03"
       ]
     },
     {
@@ -121,9 +81,7 @@
       "outbounds": [
         "🇰🇿 哈萨克斯坦 01",
         "🇰🇿 哈萨克斯坦 02",
-        "🇰🇿 哈萨克斯坦 03",
-        "🇰🇿 哈萨克斯坦 04",
-        "🇰🇿 哈萨克斯坦 05"
+        "🇰🇿 哈萨克斯坦 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

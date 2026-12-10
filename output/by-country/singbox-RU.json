@@ -8,15 +8,11 @@
       "tag": "🇷🇺 俄罗斯 01",
       "server": "222.167.237.236",
       "server_port": 443,
-      "uuid": "c8e7e1f9-64b3-41bf-a3f8-43bf297137b5",
+      "uuid": "6a5c4777-1341-47ac-acc2-edd4473df18d",
       "tls": {
         "enabled": true,
         "server_name": "tansy-crest.cdn.cachefleet.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "grpc",
@@ -24,56 +20,19 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 02",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 03",
-      "server": "80.66.78.25",
-      "server_port": 443,
-      "uuid": "bde22041-7a40-4a0f-8996-84d971716b43",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "files67.rumost.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "KZdYRVCYUADt37WH41yChksQdmVb6HnJ5vEHOQJLbi4",
-          "short_id": "29b58c558144"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 04",
-      "server": "103.88.243.142",
-      "server_port": 11592,
-      "password": "41edb44c8e",
-      "tls": {
-        "enabled": true,
-        "server_name": "103.88.243.142",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 05",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
       "tls": {
         "enabled": true,
         "server_name": "xinnusvpn.duckdns.org",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
@@ -81,46 +40,40 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 06",
-      "server": "176.57.215.54",
-      "server_port": 37508,
-      "uuid": "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0",
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 03",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
       "tls": {
         "enabled": true,
-        "server_name": "www.oracle.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8",
-          "short_id": "d3"
-        }
-      },
-      "transport": {
-        "type": "grpc"
+        "server_name": "srv-17e124.21freedom.net",
+        "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 07",
-      "server": "9a7c6ct.msk5.hopnode.icu",
+      "tag": "🇷🇺 俄罗斯 04",
+      "server": "185.178.208.167",
       "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
+      "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
       "tls": {
         "enabled": true,
-        "server_name": "9a7c6ct.msk5.hopnode.icu",
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
-          "short_id": "2c88f347d4db6b6c"
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
         }
       }
     },
@@ -132,10 +85,7 @@
         "🇷🇺 俄罗斯 01",
         "🇷🇺 俄罗斯 02",
         "🇷🇺 俄罗斯 03",
-        "🇷🇺 俄罗斯 04",
-        "🇷🇺 俄罗斯 05",
-        "🇷🇺 俄罗斯 06",
-        "🇷🇺 俄罗斯 07"
+        "🇷🇺 俄罗斯 04"
       ]
     },
     {
@@ -145,10 +95,7 @@
         "🇷🇺 俄罗斯 01",
         "🇷🇺 俄罗斯 02",
         "🇷🇺 俄罗斯 03",
-        "🇷🇺 俄罗斯 04",
-        "🇷🇺 俄罗斯 05",
-        "🇷🇺 俄罗斯 06",
-        "🇷🇺 俄罗斯 07"
+        "🇷🇺 俄罗斯 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

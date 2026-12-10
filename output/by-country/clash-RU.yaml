@@ -9,43 +9,14 @@ proxies:
   port: 443
   udp: true
   type: vless
-  uuid: c8e7e1f9-64b3-41bf-a3f8-43bf297137b5
+  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
   tls: true
   servername: tansy-crest.cdn.cachefleet.com
   skip-cert-verify: false
-  client-fingerprint: qq
   network: grpc
   grpc-opts:
     grpc-service-name: 3fa1cdac1830d911
 - name: 🇷🇺 俄罗斯 02
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
-- name: 🇷🇺 俄罗斯 03
-  server: 80.66.78.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: bde22041-7a40-4a0f-8996-84d971716b43
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: KZdYRVCYUADt37WH41yChksQdmVb6HnJ5vEHOQJLbi4
-    short-id: 29b58c558144
-  servername: files67.rumost.top
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 04
-  server: 103.88.243.142
-  port: 11592
-  udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: 103.88.243.142
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 05
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -54,37 +25,33 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /wsnl
-- name: 🇷🇺 俄罗斯 06
-  server: 176.57.215.54
-  port: 37508
+- name: 🇷🇺 俄罗斯 03
+  server: 103.88.243.142
+  port: 11592
   udp: true
-  type: vless
-  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
-  tls: true
-  reality-opts:
-    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
-    short-id: d3
-  servername: www.oracle.com
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇷🇺 俄罗斯 07
-  server: 9a7c6ct.msk5.hopnode.icu
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 04
+  server: 185.178.208.167
   port: 443
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
+  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
   tls: true
-  reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  servername: 9a7c6ct.msk5.hopnode.icu
-  client-fingerprint: ''
+  servername: bioton-trade.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -94,9 +61,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 02
   - 🇷🇺 俄罗斯 03
   - 🇷🇺 俄罗斯 04
-  - 🇷🇺 俄罗斯 05
-  - 🇷🇺 俄罗斯 06
-  - 🇷🇺 俄罗斯 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -106,8 +70,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 02
   - 🇷🇺 俄罗斯 03
   - 🇷🇺 俄罗斯 04
-  - 🇷🇺 俄罗斯 05
-  - 🇷🇺 俄罗斯 06
-  - 🇷🇺 俄罗斯 07
 rules:
 - MATCH,PROXIES
