@@ -5,18 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 01
-  server: 144.31.130.96
-  port: 443
+  server: 45.92.219.110
+  port: 2089
   udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  servername: tr1.nfnpx.online
-  client-fingerprint: chrome
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
 - name: 🇹🇷 土耳其 02
   server: b2f3fet.tr2.safetunn.shop
   port: 443
@@ -29,13 +23,6 @@ proxies:
     short-id: 246659a22149b0bf
   servername: b2f3fet.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇹🇷 土耳其 03
-  server: tr.subscriptionservice.ir
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
 proxy-groups:
 - name: PROXIES
   type: select
@@ -43,7 +30,6 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 01
   - 🇹🇷 土耳其 02
-  - 🇹🇷 土耳其 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -51,6 +37,5 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 01
   - 🇹🇷 土耳其 02
-  - 🇹🇷 土耳其 03
 rules:
 - MATCH,PROXIES

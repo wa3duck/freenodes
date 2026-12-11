@@ -15,7 +15,7 @@
         "server_name": "kz4.nfnpx.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -27,27 +27,6 @@
     {
       "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 02",
-      "server": "79.182.169.64",
-      "server_port": 443,
-      "uuid": "1e391410-221f-4c5e-be91-fb680ef7c1c8",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "drop12.rumost.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "L3IX1Bhg9YnR6bm9UOiDpZTNXnv4oMsUkXy7gipau2w",
-          "short_id": "79ce1f37f5bed128"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 03",
       "server": "185.224.210.89",
       "server_port": 443,
       "uuid": "9f8eb995-e392-41e8-94c4-ba8d84c96030",
@@ -62,6 +41,29 @@
           "enabled": true,
           "public_key": "UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg",
           "short_id": "31"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 03",
+      "server": "3h-kazakhstan1.09vpn.com",
+      "server_port": 8443,
+      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
+      "tls": {
+        "enabled": true,
+        "server_name": "3h-kazakhstan1.09vpn.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless/",
+        "headers": {
+          "Host": "3h-kazakhstan1.09vpn.com"
         }
       }
     },

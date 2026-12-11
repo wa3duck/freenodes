@@ -14,14 +14,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 02",
-      "server": "79.127.184.104",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 03",
       "server": "23.166.88.127",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -29,27 +21,23 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 03",
+      "server": "leviko-ch0902.shopingggg.ir",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "ncIkubmoDGslAA"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 04",
-      "server": "79.127.184.75",
+      "server": "leviko-ch4663.shopingggg.ir",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "hysteria2",
-      "tag": "🇨🇭 瑞士 05",
-      "server": "140.238.213.114",
-      "server_port": 50160,
-      "password": "84a506ca5aca505696a454d828420b3f",
-      "tls": {
-        "enabled": true,
-        "server_name": "off",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 06",
+      "tag": "🇨🇭 瑞士 05",
       "server": "208.69.78.217",
       "server_port": 2053,
       "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
@@ -58,7 +46,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -68,74 +56,16 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 06",
+      "server": "79.127.184.104",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
       "tag": "🇨🇭 瑞士 07",
-      "server": "45.90.59.15",
-      "server_port": 443,
-      "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
-          "short_id": "19253fae84102271"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇭 瑞士 08",
-      "server": "185.223.57.105",
-      "server_port": 443,
-      "uuid": "92be0508-c375-42d1-a2ed-717ac362fd73",
-      "tls": {
-        "enabled": true,
-        "server_name": "b7fc52g.fi16.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "gNzfcjuvYxhC5lvUYrr_c4g4PvM0P8fHPU2onruZWTo",
-          "short_id": "7876171ef1d2a639"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "a27238d690f1"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇭 瑞士 09",
-      "server": "cloud.somoni-network.work",
-      "server_port": 443,
-      "uuid": "851608cf-695a-000a-856c-9459172a3798",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloud.somoni-network.work",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "F50kBpSzEPB_qLPOTgh2DJqy0fsG1ELdC2Sz13eH5x4",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇭 瑞士 10",
       "server": "84.75.64.48",
       "server_port": 443,
       "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
@@ -154,55 +84,23 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 11",
-      "server": "208.69.78.133",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "ncIkubmoDGslAA"
-    },
-    {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 12",
-      "server": "ch4.timingsupport.ir",
-      "server_port": 30004,
-      "uuid": "9eb74f46-a4d2-4776-8298-35b6dbb218e4",
+      "tag": "🇨🇭 瑞士 08",
+      "server": "45.90.59.15",
+      "server_port": 443,
+      "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "chtls.timingsupport.ir",
-        "insecure": false,
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "chtls.timingsupport.ir"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇭 瑞士 13",
-      "server": "82.22.36.16",
-      "server_port": 2053,
-      "uuid": "b5bf9485-f066-448d-afb6-ad4a003573cd",
-      "tls": {
-        "enabled": true,
-        "server_name": "d-ch2.mixerobxod.site",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/e836aaccf195",
-        "headers": {
-          "Host": "d-ch2.mixerobxod.site"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
+          "short_id": "19253fae84102271"
         }
       }
     },
@@ -218,12 +116,7 @@
         "🇨🇭 瑞士 05",
         "🇨🇭 瑞士 06",
         "🇨🇭 瑞士 07",
-        "🇨🇭 瑞士 08",
-        "🇨🇭 瑞士 09",
-        "🇨🇭 瑞士 10",
-        "🇨🇭 瑞士 11",
-        "🇨🇭 瑞士 12",
-        "🇨🇭 瑞士 13"
+        "🇨🇭 瑞士 08"
       ]
     },
     {
@@ -237,12 +130,7 @@
         "🇨🇭 瑞士 05",
         "🇨🇭 瑞士 06",
         "🇨🇭 瑞士 07",
-        "🇨🇭 瑞士 08",
-        "🇨🇭 瑞士 09",
-        "🇨🇭 瑞士 10",
-        "🇨🇭 瑞士 11",
-        "🇨🇭 瑞士 12",
-        "🇨🇭 瑞士 13"
+        "🇨🇭 瑞士 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

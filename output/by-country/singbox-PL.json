@@ -7,13 +7,21 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 01",
       "server": "217.30.10.44",
-      "server_port": 9006,
+      "server_port": 9063,
       "method": "aes-256-cfb",
-      "password": "FAdUvMJUq5vDgKEq"
+      "password": "aQqJbtwFGcCCaeL3"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 02",
+      "server": "217.30.10.44",
+      "server_port": 9042,
+      "method": "aes-256-cfb",
+      "password": "S7KwUu7yBy58S3Ga"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 03",
       "server": "217.30.10.44",
       "server_port": 9099,
       "method": "aes-256-cfb",
@@ -21,47 +29,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 03",
-      "server": "217.30.10.44",
-      "server_port": 9041,
-      "method": "aes-256-cfb",
-      "password": "U6qnYRhfyDmn8sgn"
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 04",
-      "server": "217.30.10.44",
-      "server_port": 9071,
-      "method": "aes-256-cfb",
-      "password": "mENfxTFQpRKKh4As"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 05",
-      "server": "217.30.10.44",
-      "server_port": 9063,
-      "method": "aes-256-cfb",
-      "password": "aQqJbtwFGcCCaeL3"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 06",
-      "server": "217.30.10.44",
-      "server_port": 9052,
-      "method": "aes-256-cfb",
-      "password": "jt2ekBNc9HuVtm2a"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 07",
-      "server": "217.30.10.44",
-      "server_port": 9095,
-      "method": "aes-256-cfb",
-      "password": "N7j3pdTYkKmsy8CR"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 08",
       "server": "217.30.10.44",
       "server_port": 9062,
       "method": "aes-256-cfb",
@@ -69,45 +37,68 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 09",
+      "tag": "🇵🇱 波兰 05",
       "server": "217.30.10.44",
-      "server_port": 9076,
+      "server_port": 9071,
       "method": "aes-256-cfb",
-      "password": "S2zDyyPcmZN2h8EC"
+      "password": "mENfxTFQpRKKh4As"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 10",
+      "tag": "🇵🇱 波兰 06",
       "server": "217.30.10.44",
-      "server_port": 9042,
+      "server_port": 9095,
       "method": "aes-256-cfb",
-      "password": "S7KwUu7yBy58S3Ga"
+      "password": "N7j3pdTYkKmsy8CR"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 07",
+      "server": "217.30.10.44",
+      "server_port": 9006,
+      "method": "aes-256-cfb",
+      "password": "FAdUvMJUq5vDgKEq"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 08",
+      "server": "217.30.10.44",
+      "server_port": 9041,
+      "method": "aes-256-cfb",
+      "password": "U6qnYRhfyDmn8sgn"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 09",
+      "server": "217.30.10.44",
+      "server_port": 9052,
+      "method": "aes-256-cfb",
+      "password": "jt2ekBNc9HuVtm2a"
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 11",
-      "server": "144.31.171.1",
-      "server_port": 443,
-      "uuid": "aa3a0bcb-41e9-42cf-b083-b1fce7fc950f",
+      "tag": "🇵🇱 波兰 10",
+      "server": "45.198.0.190",
+      "server_port": 2224,
+      "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "www.nvidia.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "randomized"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0",
+          "short_id": "cd"
         }
-      },
-      "transport": {
-        "type": "grpc"
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 12",
+      "tag": "🇵🇱 波兰 11",
       "server": "45.194.66.177",
       "server_port": 443,
       "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
@@ -120,29 +111,29 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 13",
-      "server": "82.118.22.161",
-      "server_port": 443,
-      "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
+      "tag": "🇵🇱 波兰 12",
+      "server": "45.198.0.190",
+      "server_port": 8443,
+      "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "www.nvidia.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "randomized"
         },
         "reality": {
           "enabled": true,
-          "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-          "short_id": "fa3ea655619a3e78"
+          "public_key": "Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs",
+          "short_id": "cd"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 14",
-      "server": "619d4dt.pl12.safetunn.shop",
+      "tag": "🇵🇱 波兰 13",
+      "server": "84.75.64.153",
       "server_port": 443,
       "uuid": "ae727302-8491-4887-b1c5-559cf7e348bf",
       "tls": {
@@ -161,34 +152,29 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 15",
-      "server": "85d9e9g.pl17.hopnode.icu",
+      "tag": "🇵🇱 波兰 14",
+      "server": "144.31.171.12",
       "server_port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
       "tls": {
         "enabled": true,
-        "server_name": "85d9e9g.pl17.hopnode.icu",
+        "server_name": "pl2.omgcloud.ru",
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w",
-          "short_id": "5cbfeb6eeec6c9d0"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "df97e0be0d84"
+        "type": "grpc"
       }
     },
     {
       "type": "trojan",
-      "tag": "🇵🇱 波兰 16",
+      "tag": "🇵🇱 波兰 15",
       "server": "151.115.101.137",
       "server_port": 443,
-      "password": "2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh",
+      "password": "bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w",
       "tls": {
         "enabled": true,
         "server_name": "151.115.101.137",
@@ -196,53 +182,68 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 17",
-      "server": "credit.last-man-app.tokenized.name",
-      "server_port": 21652,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "adgmxvCMpQrseAKMNL4jpL46M9go7CjHvvrdVuRy5Fg=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw="
-    },
-    {
       "type": "vless",
-      "tag": "🇵🇱 波兰 18",
-      "server": "77.83.198.35",
+      "tag": "🇵🇱 波兰 16",
+      "server": "82.118.22.161",
       "server_port": 443,
-      "uuid": "69c4d58e-b232-4668-97d7-b43d96b739fb",
+      "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "6a64d6t.pl5.hopnode.icu",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
-          "public_key": "zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA",
-          "short_id": "ade1cf236f098397"
+          "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
+          "short_id": "fa3ea655619a3e78"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 19",
-      "server": "media-pl2.starmy.store",
+      "tag": "🇵🇱 波兰 17",
+      "server": "45.92.143.22",
       "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-      "flow": "xtls-rprx-vision",
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
       "tls": {
         "enabled": true,
-        "server_name": "pl2.nfnpx.online",
+        "server_name": "95e489t.pl17.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4",
+          "short_id": "1463e3da6fb051f8"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 18",
+      "server": "103.112.70.144",
+      "server_port": 32812,
+      "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.jetstoreapp.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
-          "short_id": "c47eebaddf019503"
+          "public_key": "rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E",
+          "short_id": "d43a51d6b0196f97"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "9d0812dacc59"
       }
     },
     {
@@ -267,8 +268,7 @@
         "🇵🇱 波兰 15",
         "🇵🇱 波兰 16",
         "🇵🇱 波兰 17",
-        "🇵🇱 波兰 18",
-        "🇵🇱 波兰 19"
+        "🇵🇱 波兰 18"
       ]
     },
     {
@@ -292,8 +292,7 @@
         "🇵🇱 波兰 15",
         "🇵🇱 波兰 16",
         "🇵🇱 波兰 17",
-        "🇵🇱 波兰 18",
-        "🇵🇱 波兰 19"
+        "🇵🇱 波兰 18"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -16,21 +16,8 @@ proxies:
     public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
     short-id: c47eebaddf019503
   servername: kz4.nfnpx.online
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇰🇿 哈萨克斯坦 02
-  server: 79.182.169.64
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1e391410-221f-4c5e-be91-fb680ef7c1c8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: L3IX1Bhg9YnR6bm9UOiDpZTNXnv4oMsUkXy7gipau2w
-    short-id: 79ce1f37f5bed128
-  servername: drop12.rumost.top
-  client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 03
   server: 185.224.210.89
   port: 443
   udp: true
@@ -42,6 +29,21 @@ proxies:
     short-id: '31'
   servername: google.com
   client-fingerprint: chrome
+- name: 🇰🇿 哈萨克斯坦 03
+  server: 3h-kazakhstan1.09vpn.com
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  tls: true
+  servername: 3h-kazakhstan1.09vpn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: 3h-kazakhstan1.09vpn.com
 proxy-groups:
 - name: PROXIES
   type: select
