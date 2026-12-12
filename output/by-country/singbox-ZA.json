@@ -4,20 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇿🇦 南非 01",
-      "server": "187.55.160.3",
-      "server_port": 443,
-      "uuid": "beba0174-8eaa-4061-b1db-ef1481a9b296",
-      "tls": {
-        "enabled": true,
-        "server_name": "heron-glade.cdn.cachefleet.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "lqf494l6wg00q71y"
-      }
+      "server": "102.133.165.160",
+      "server_port": 16233,
+      "method": "chacha20-ietf-poly1305",
+      "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
     },
     {
       "type": "shadowsocks",
@@ -28,21 +20,12 @@
       "password": "aduB9HGxQHjA2SBMRjkHX6"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇿🇦 南非 03",
-      "server": "102.133.165.160",
-      "server_port": 16233,
-      "method": "chacha20-ietf-poly1305",
-      "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇿🇦 南非 01",
-        "🇿🇦 南非 02",
-        "🇿🇦 南非 03"
+        "🇿🇦 南非 02"
       ]
     },
     {
@@ -50,8 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇿🇦 南非 01",
-        "🇿🇦 南非 02",
-        "🇿🇦 南非 03"
+        "🇿🇦 南非 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

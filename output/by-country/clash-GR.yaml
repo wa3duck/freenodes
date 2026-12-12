@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 捷克 01
-  server: 95.182.87.188
-  port: 8443
+- name: 🇬🇷 希腊 01
+  server: 85.90.197.220
+  port: 443
   udp: true
   type: vless
-  uuid: d639b803-3748-4883-824f-a9816fa082db
+  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: okbRy4yKxfETTJy2lbf2XWZOd7pT0a68D2IpgdpbOSU
-    short-id: 9c6e9c8b
-  servername: learn.microsoft.com
-  client-fingerprint: firefox
+    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
+    short-id: 94acb54627612d43
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 捷克 01
+  - 🇬🇷 希腊 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 捷克 01
+  - 🇬🇷 希腊 01
 rules:
 - MATCH,PROXIES

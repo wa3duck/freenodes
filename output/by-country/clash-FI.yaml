@@ -11,44 +11,6 @@ proxies:
   type: vless
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 02
-  server: 85.192.48.101
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-139b-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: fin1.nfnpx.online
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 03
-  server: 95.216.27.15
-  port: 2054
-  udp: true
-  type: vless
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  tls: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: abc0f18b2c98bc7e
-  servername: www.google.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 04
-  server: 153.56.228.250
-  port: 25353
-  udp: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
-    short-id: 664b92f5168dd1b4
-  servername: storage-finland.peregrine-sub.net
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 05
   server: 45.15.165.61
   port: 443
   udp: true
@@ -60,8 +22,8 @@ proxies:
     public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
     short-id: 2d68a3ea032368b8
   servername: fi.nepulsed.org
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 06
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 03
   server: 201.24.125.191
   port: 25570
   udp: true
@@ -73,15 +35,28 @@ proxies:
     public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
     short-id: 43dcff53849b81e6
   servername: kookas.fi
-  client-fingerprint: safari
-- name: 🇫🇮 芬兰 07
-  server: leviko-fi9955.shopingggg.ir
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 04
+  server: fin6.starmy.store
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2ps91pazzkPu0OEsaBfxc6HRrYGQyBc3xiSyIWWkDVw
+    short-id: a1de153fb7a7709c
+  servername: fin6.starmy.store
+  client-fingerprint: edge
+- name: 🇫🇮 芬兰 05
+  server: 213.176.92.148
   port: 40647
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 08
+- name: 🇫🇮 芬兰 06
   server: 77.83.247.149
   port: 443
   udp: true
@@ -93,7 +68,7 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: safari
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,8 +80,6 @@ proxy-groups:
   - 🇫🇮 芬兰 04
   - 🇫🇮 芬兰 05
   - 🇫🇮 芬兰 06
-  - 🇫🇮 芬兰 07
-  - 🇫🇮 芬兰 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -118,7 +91,5 @@ proxy-groups:
   - 🇫🇮 芬兰 04
   - 🇫🇮 芬兰 05
   - 🇫🇮 芬兰 06
-  - 🇫🇮 芬兰 07
-  - 🇫🇮 芬兰 08
 rules:
 - MATCH,PROXIES

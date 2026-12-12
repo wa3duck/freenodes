@@ -12,11 +12,7 @@
       "tls": {
         "enabled": true,
         "server_name": "myrtle-sound.cdn.cachefleet.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "grpc",
@@ -24,8 +20,16 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 02",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 03",
       "server": "103.88.243.142",
       "server_port": 11592,
       "password": "41edb44c8e",
@@ -37,63 +41,48 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 03",
-      "server": "9a7c6ct.msk5.hopnode.icu",
+      "tag": "🇷🇺 俄罗斯 04",
+      "server": "176.109.108.223",
       "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "9a7c6ct.msk5.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
-          "short_id": "2c88f347d4db6b6c"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 04",
-      "server": "95.81.123.150",
-      "server_port": 8443,
-      "uuid": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
-      "tls": {
-        "enabled": true,
-        "server_name": "make-academy.ru",
+        "server_name": "user-ru24.nfnpx.online",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
-          "short_id": "11fabcaec9235f38"
+          "public_key": "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30",
+          "short_id": "ce4cd8d433634055"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 05",
-      "server": "bg-entry6.chick-chirik.com",
-      "server_port": 31569,
-      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
-      "flow": "xtls-rprx-vision",
+      "server": "185.178.208.167",
+      "server_port": 443,
+      "uuid": "77732a7c-ee0b-0001-ac74-1859ca2bf9ad",
       "tls": {
         "enabled": true,
-        "server_name": "bg.chick-chirik.com",
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6E5mOchF1kE3xeVVZmdJhmOG1K6zlrovSCvJKmCUxzY",
-          "short_id": "67ce41457763df90"
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
         }
       }
     },
