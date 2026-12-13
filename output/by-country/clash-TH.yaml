@@ -5,16 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 01
-  server: aisplay.ais.co.th
+  server: 99.86.77.80
   port: 80
   udp: true
   type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   network: ws
   ws-opts:
-    path: /put
+    path: /zaya
     headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
+      Host: d18hybc8il36ui.cloudfront.net
 - name: 🇹🇭 泰国 02
   server: aisplay.ais.co.th
   port: 80
@@ -31,12 +31,12 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
   network: ws
   ws-opts:
-    path: /zaya
+    path: /put
     headers:
-      Host: d18hybc8il36ui.cloudfront.net
+      Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇹🇭 泰国 04
   server: aisplay.ais.co.th
   port: 80

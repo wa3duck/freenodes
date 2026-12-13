@@ -5,153 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 01
-  server: 222.167.237.177
-  port: 443
-  udp: true
-  type: vless
-  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
-  tls: true
-  servername: myrtle-sound.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 86851c9f1da3ba07
-- name: 🇷🇺 俄罗斯 02
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
-- name: 🇷🇺 俄罗斯 03
-  server: 147.45.221.88
-  port: 443
-  udp: true
-  type: vless
-  uuid: 221227ab-e070-4302-aecb-09ab0346ccb5
-  tls: true
-  servername: nd2.efv.me
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: media.60d44c201fc77d48.SessionGateway
-- name: 🇷🇺 俄罗斯 04
-  server: 45.132.178.173
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7e38bd8f-c4b6-49c4-8b53-4efb7055dce5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
-    short-id: ce4cd8d433634055
-  servername: user-ru24.nfnpx.online
-  client-fingerprint: edge
-- name: 🇷🇺 俄罗斯 05
-  server: 45.132.178.173
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 3e8477a53e7269ba
-  servername: ger10.starmy.store
-  client-fingerprint: edge
-- name: 🇷🇺 俄罗斯 06
-  server: 103.88.243.142
-  port: 11592
-  udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 07
-  server: 45.151.31.207
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6R0TLJAkg7iU6i8cZxhTlAh4XbcjN9bTId8pC9_pYSE
-    short-id: deb082597de3b923
-  servername: tr1.nfnpx.online
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 08
-  server: 176.108.250.223
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7e38bd8f-c4b6-49c4-8b53-4efb7055dce5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
-    short-id: ce4cd8d433634055
-  servername: user-ru24.nfnpx.online
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 09
-  server: 46.243.234.101
-  port: 445
-  udp: true
-  type: vless
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  tls: true
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  servername: passport.yandex.ru
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇷🇺 俄罗斯 10
-  server: 147.45.97.130
-  port: 2066
-  udp: true
-  type: vless
-  uuid: 4bec3709-0954-4173-ae59-3dee6cb8b961
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg
-    short-id: 1b2a3f
-  servername: google.com
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 11
-  server: 130.49.10.5
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 00754787-07b0-f4b2-912e-a73ac0adcfb0
-  tls: true
-  reality-opts:
-    public-key: -GbQJg3bnEGEVFjVaRRu01cgF1f0K_maI4d5MWtMb28
-  servername: www.epson.com
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: TunService
-- name: 🇷🇺 俄罗斯 12
-  server: 176.108.255.143
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8
-    short-id: 105c8ced5e3ffd65
-  servername: by1.nfnpx.online
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 13
+  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
+- name: 🇷🇺 俄罗斯 02
   server: 80.66.79.158
   port: 443
   udp: true
@@ -163,48 +23,34 @@ proxies:
     short-id: ec25ece1e3a2ca63
   servername: 90ac46t.msk1.safetunn.shop
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 14
-  server: 3ac64dg.msk5.hopnode.icu
-  port: 443
+- name: 🇷🇺 俄罗斯 03
+  server: 147.45.97.130
+  port: 2066
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  reality-opts:
-    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
-    short-id: 36042356472229fd
-  servername: 3ac64dg.msk5.hopnode.icu
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: df15f9ab7ee1
-- name: 🇷🇺 俄罗斯 15
-  server: 78.159.246.83
-  port: 445
-  udp: true
-  type: vless
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  tls: true
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  servername: passport.yandex.ru
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇷🇺 俄罗斯 16
-  server: 85.208.86.249
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  uuid: 4bec3709-0954-4173-ae59-3dee6cb8b961
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8
-    short-id: ae31864abedb1b6a
-  servername: pl5.starmy.store
+    public-key: kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg
+    short-id: 1b2a3f
+  servername: google.com
+  client-fingerprint: edge
+- name: 🇷🇺 俄罗斯 04
+  server: 185.178.208.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: 696c54e7-5da8-0001-b34a-42ac0725ff6e
+  tls: true
+  servername: bioton-trade.ru
+  skip-cert-verify: false
   client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -214,18 +60,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 02
   - 🇷🇺 俄罗斯 03
   - 🇷🇺 俄罗斯 04
-  - 🇷🇺 俄罗斯 05
-  - 🇷🇺 俄罗斯 06
-  - 🇷🇺 俄罗斯 07
-  - 🇷🇺 俄罗斯 08
-  - 🇷🇺 俄罗斯 09
-  - 🇷🇺 俄罗斯 10
-  - 🇷🇺 俄罗斯 11
-  - 🇷🇺 俄罗斯 12
-  - 🇷🇺 俄罗斯 13
-  - 🇷🇺 俄罗斯 14
-  - 🇷🇺 俄罗斯 15
-  - 🇷🇺 俄罗斯 16
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -235,17 +69,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 02
   - 🇷🇺 俄罗斯 03
   - 🇷🇺 俄罗斯 04
-  - 🇷🇺 俄罗斯 05
-  - 🇷🇺 俄罗斯 06
-  - 🇷🇺 俄罗斯 07
-  - 🇷🇺 俄罗斯 08
-  - 🇷🇺 俄罗斯 09
-  - 🇷🇺 俄罗斯 10
-  - 🇷🇺 俄罗斯 11
-  - 🇷🇺 俄罗斯 12
-  - 🇷🇺 俄罗斯 13
-  - 🇷🇺 俄罗斯 14
-  - 🇷🇺 俄罗斯 15
-  - 🇷🇺 俄罗斯 16
 rules:
 - MATCH,PROXIES

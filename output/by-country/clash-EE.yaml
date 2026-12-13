@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 01
-  server: c0i7av4nfj4.country-300.de-nfast.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: f0cfa810-165b-4dd4-8aa3-6047f4f2a8c2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: -tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw
-    short-id: '50'
-  servername: nl.olonhotablegame.ru
-  client-fingerprint: qq
-- name: 🇪🇪 爱沙尼亚 02
   server: 196.198.111.198
   port: 8443
   udp: true
@@ -28,7 +15,7 @@ proxies:
   servername: 6b128932-v4.cervantes.org.uk
   skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 03
+- name: 🇪🇪 爱沙尼亚 02
   server: 216.24.57.1
   port: 2095
   udp: true
@@ -39,6 +26,21 @@ proxies:
     path: /
     headers:
       Host: xn--alspeedtest.net.onlinewebsite24.ir
+- name: 🇪🇪 爱沙尼亚 03
+  server: 2.27.243.120
+  port: 443
+  udp: true
+  type: vless
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  tls: true
+  servername: germanyhetz.onlineblog.ir
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
