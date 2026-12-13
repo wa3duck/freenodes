@@ -14,22 +14,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 02",
-      "server": "79.127.184.104",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 03",
-      "server": "79.127.184.75",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 04",
       "server": "23.166.88.127",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -37,47 +21,31 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 05",
+      "tag": "🇨🇭 瑞士 03",
+      "server": "79.127.184.104",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 04",
       "server": "208.69.78.133",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "ncIkubmoDGslAA"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 05",
+      "server": "79.127.184.75",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
       "tag": "🇨🇭 瑞士 06",
-      "server": "208.69.78.217",
-      "server_port": 2053,
-      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
-          "short_id": "e5bf7369f94cab43"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇨🇭 瑞士 07",
-      "server": "140.238.213.114",
-      "server_port": 50160,
-      "password": "84a506ca5aca505696a454d828420b3f",
-      "tls": {
-        "enabled": true,
-        "server_name": "off",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇭 瑞士 08",
       "server": "45.90.59.15",
       "server_port": 443,
       "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
@@ -87,7 +55,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -98,43 +66,34 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 09",
-      "server": "94.183.234.245",
-      "server_port": 443,
-      "uuid": "5de0c218-0138-45d8-94d2-c2c3f37a1a6d",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇨🇭 瑞士 07",
+      "server": "208.69.78.217",
+      "server_port": 2053,
+      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc",
-          "short_id": "7f1e29593aa94ad1"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇭 瑞士 10",
-      "server": "153.56.229.45",
-      "server_port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
-      "tls": {
-        "enabled": true,
-        "server_name": "db66aft.ch1.h1clayd.click",
+        "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY",
-          "short_id": "8e80a263986b5eac"
+          "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
+          "short_id": "e5bf7369f94cab43"
         }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇨🇭 瑞士 08",
+      "server": "140.238.213.114",
+      "server_port": 50160,
+      "password": "84a506ca5aca505696a454d828420b3f",
+      "tls": {
+        "enabled": true,
+        "server_name": "140.238.213.114",
+        "insecure": true
       }
     },
     {
@@ -149,9 +108,7 @@
         "🇨🇭 瑞士 05",
         "🇨🇭 瑞士 06",
         "🇨🇭 瑞士 07",
-        "🇨🇭 瑞士 08",
-        "🇨🇭 瑞士 09",
-        "🇨🇭 瑞士 10"
+        "🇨🇭 瑞士 08"
       ]
     },
     {
@@ -165,9 +122,7 @@
         "🇨🇭 瑞士 05",
         "🇨🇭 瑞士 06",
         "🇨🇭 瑞士 07",
-        "🇨🇭 瑞士 08",
-        "🇨🇭 瑞士 09",
-        "🇨🇭 瑞士 10"
+        "🇨🇭 瑞士 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

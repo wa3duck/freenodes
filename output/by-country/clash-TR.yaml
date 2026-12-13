@@ -5,24 +5,40 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 01
-  server: 155.103.70.195
-  port: 26779
+  server: shieldheart.safezone.cv
+  port: 7030
   udp: true
   type: vmess
-  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
+  uuid: Telegram_MojiVPN
   alterId: 0
   cipher: auto
+- name: 🇹🇷 土耳其 02
+  server: 104.17.116.71
+  port: 443
+  udp: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-64fa4cf9e334
+  tls: true
+  servername: ztzo10e1uczs.pasargad7.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/64fa4cf9e334/loc-0
+    headers:
+      Host: ztzo10e1uczs.pasargad7.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 01
+  - 🇹🇷 土耳其 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 01
+  - 🇹🇷 土耳其 02
 rules:
 - MATCH,PROXIES

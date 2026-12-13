@@ -22,6 +22,27 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 03",
+      "server": "144.31.130.140",
+      "server_port": 443,
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ae1.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo",
+          "short_id": "eda3fdbedf69a6a3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 04",
       "server": "31.59.169.173",
       "server_port": 443,
       "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
@@ -45,12 +66,54 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 04",
+      "tag": "🇦🇪 阿联酋 05",
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 06",
       "server": "uae.unixzone.us",
       "server_port": 22573,
       "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
       "transport": {
-        "type": "ws"
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "uae.unixzone.us"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 07",
+      "server": "103.112.70.144",
+      "server_port": 38812,
+      "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
+      "tls": {
+        "enabled": true,
+        "server_name": "ae.jetstoreapp.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk",
+          "short_id": "caf16a472b63e11b"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "8b42df25bd3a"
       }
     },
     {
@@ -61,7 +124,10 @@
         "🇦🇪 阿联酋 01",
         "🇦🇪 阿联酋 02",
         "🇦🇪 阿联酋 03",
-        "🇦🇪 阿联酋 04"
+        "🇦🇪 阿联酋 04",
+        "🇦🇪 阿联酋 05",
+        "🇦🇪 阿联酋 06",
+        "🇦🇪 阿联酋 07"
       ]
     },
     {
@@ -71,7 +137,10 @@
         "🇦🇪 阿联酋 01",
         "🇦🇪 阿联酋 02",
         "🇦🇪 阿联酋 03",
-        "🇦🇪 阿联酋 04"
+        "🇦🇪 阿联酋 04",
+        "🇦🇪 阿联酋 05",
+        "🇦🇪 阿联酋 06",
+        "🇦🇪 阿联酋 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
