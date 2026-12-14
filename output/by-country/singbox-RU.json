@@ -4,32 +4,31 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 01",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "xinnusvpn.duckdns.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsnl",
+        "headers": {
+          "Host": "xinnusvpn.duckdns.org"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 02",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 02",
-      "server": "80.66.79.158",
-      "server_port": 443,
-      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
-      "tls": {
-        "enabled": true,
-        "server_name": "90ac46t.msk1.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
-          "short_id": "ec25ece1e3a2ca63"
-        }
-      }
+      "password": "eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o="
     },
     {
       "type": "vless",
@@ -57,7 +56,97 @@
       "tag": "🇷🇺 俄罗斯 04",
       "server": "185.178.208.167",
       "server_port": 443,
-      "uuid": "696c54e7-5da8-0001-b34a-42ac0725ff6e",
+      "uuid": "56ec9c00-e986-0001-a896-2c0bd729f648",
+      "tls": {
+        "enabled": true,
+        "server_name": "bioton-trade.ru",
+        "insecure": true,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 05",
+      "server": "80.66.79.158",
+      "server_port": 443,
+      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
+      "tls": {
+        "enabled": true,
+        "server_name": "90ac46t.msk1.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
+          "short_id": "ec25ece1e3a2ca63"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 06",
+      "server": "95.81.123.150",
+      "server_port": 8443,
+      "uuid": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
+      "tls": {
+        "enabled": true,
+        "server_name": "make-academy.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
+          "short_id": "11fabcaec9235f38"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 07",
+      "server": "92.243.66.100",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "tls": {
+        "enabled": true,
+        "server_name": "3ac64dg.msk5.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
+          "short_id": "36042356472229fd"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "df15f9ab7ee1"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 08",
+      "server": "185.178.208.167",
+      "server_port": 443,
+      "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
       "tls": {
         "enabled": true,
         "server_name": "bioton-trade.ru",
@@ -67,7 +156,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "android"
         }
       },
       "transport": {
@@ -86,7 +175,11 @@
         "🇷🇺 俄罗斯 01",
         "🇷🇺 俄罗斯 02",
         "🇷🇺 俄罗斯 03",
-        "🇷🇺 俄罗斯 04"
+        "🇷🇺 俄罗斯 04",
+        "🇷🇺 俄罗斯 05",
+        "🇷🇺 俄罗斯 06",
+        "🇷🇺 俄罗斯 07",
+        "🇷🇺 俄罗斯 08"
       ]
     },
     {
@@ -96,7 +189,11 @@
         "🇷🇺 俄罗斯 01",
         "🇷🇺 俄罗斯 02",
         "🇷🇺 俄罗斯 03",
-        "🇷🇺 俄罗斯 04"
+        "🇷🇺 俄罗斯 04",
+        "🇷🇺 俄罗斯 05",
+        "🇷🇺 俄罗斯 06",
+        "🇷🇺 俄罗斯 07",
+        "🇷🇺 俄罗斯 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

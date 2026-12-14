@@ -6,20 +6,21 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 01",
-      "server": "95.216.27.15",
-      "server_port": 2054,
-      "uuid": "68015e8f-7a89-458d-88e0-fb31d607c3e0",
+      "server": "178.214.125.6",
+      "server_port": 443,
+      "uuid": "8e0f350a-d57a-4f59-945a-1ca52efda968",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.google.com",
+        "server_name": "7k2mx9qvwp.mail.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM",
-          "short_id": "abc0f18b2c98bc7e"
+          "public_key": "ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY",
+          "short_id": "6172ba9cffe9c22f"
         }
       }
     },
@@ -42,48 +43,73 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 03",
-      "server": "109.172.54.170",
-      "server_port": 8443,
-      "uuid": "9f195b92-1122-51ce-84de-13f339786fed",
-      "flow": "xtls-rprx-vision",
+      "server": "95.216.27.15",
+      "server_port": 2054,
+      "uuid": "68015e8f-7a89-458d-88e0-fb31d607c3e0",
       "tls": {
         "enabled": true,
-        "server_name": "fi.illusion-vpn.ru",
+        "server_name": "www.google.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc",
-          "short_id": "36a7c1d53916950c"
+          "public_key": "Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM",
+          "short_id": "abc0f18b2c98bc7e"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 04",
-      "server": "h59o62bt0uo.country-101.de-nfast.com",
+      "server": "ru25.addonway.top",
       "server_port": 443,
-      "uuid": "f43e68bd-d1ac-4c06-9b6f-dd1fb881a061",
+      "uuid": "834f621a-8033-4529-b1be-7eae628b256c",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fi2.olonhotablegame.ru",
+        "server_name": "ru25.addonway.top",
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "short_id": "50"
+          "public_key": "7FHkLyvjMXLuRv_BUv5ZMcj-Ik73-x0q6Uy0X6EjLxY",
+          "short_id": "cf87d86271b63fcb"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 05",
+      "server": "37.139.40.128",
+      "server_port": 443,
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
+      "tls": {
+        "enabled": true,
+        "server_name": "notes128.gazette.help",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/notes/v128-fi",
+        "headers": {
+          "Host": "notes128.gazette.help"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 06",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -93,7 +119,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -111,7 +137,8 @@
         "🇫🇮 芬兰 02",
         "🇫🇮 芬兰 03",
         "🇫🇮 芬兰 04",
-        "🇫🇮 芬兰 05"
+        "🇫🇮 芬兰 05",
+        "🇫🇮 芬兰 06"
       ]
     },
     {
@@ -122,7 +149,8 @@
         "🇫🇮 芬兰 02",
         "🇫🇮 芬兰 03",
         "🇫🇮 芬兰 04",
-        "🇫🇮 芬兰 05"
+        "🇫🇮 芬兰 05",
+        "🇫🇮 芬兰 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
