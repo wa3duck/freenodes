@@ -5,23 +5,25 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 01",
-      "server": "goji.dexort.space",
-      "server_port": 17065,
-      "uuid": "51c2a578-0e07-4862-82c9-1428e317b132",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇸🇦 沙特 01",
+      "server": "81.208.170.142",
+      "server_port": 1500,
+      "uuid": "e332f028-d343-5b44-8016-b3130f39e133",
       "tls": {
         "enabled": true,
-        "server_name": "kz.chick-team.ru",
+        "server_name": "www.ebay.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "93924LbE6cwVVF6kCIT1Z0hoKmWJu_0RmnKzQsTz_SM",
-          "short_id": "f9f1d5f7fa9ce307"
+          "public_key": "VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE",
+          "short_id": "775eb6408888248e"
         }
+      },
+      "transport": {
+        "type": "grpc"
       }
     },
     {
@@ -29,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇿 哈萨克斯坦 01"
+        "🇸🇦 沙特 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 哈萨克斯坦 01"
+        "🇸🇦 沙特 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

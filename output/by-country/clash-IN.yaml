@@ -17,6 +17,13 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: random
 - name: 🇮🇳 印度 02
+  server: 172.105.39.124
+  port: 7002
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+- name: 🇮🇳 印度 03
   server: 194.61.31.126
   port: 2053
   udp: true
@@ -27,8 +34,19 @@ proxies:
     public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 03
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 04
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇮🇳 印度 05
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -37,6 +55,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
+    headers:
+      Host: 13.140.56.100
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,6 +65,8 @@ proxy-groups:
   - 🇮🇳 印度 01
   - 🇮🇳 印度 02
   - 🇮🇳 印度 03
+  - 🇮🇳 印度 04
+  - 🇮🇳 印度 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -53,5 +75,7 @@ proxy-groups:
   - 🇮🇳 印度 01
   - 🇮🇳 印度 02
   - 🇮🇳 印度 03
+  - 🇮🇳 印度 04
+  - 🇮🇳 印度 05
 rules:
 - MATCH,PROXIES

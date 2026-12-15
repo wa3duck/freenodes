@@ -4,30 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇰🇷 韩国 01",
-      "server": "ddrr2.tube-cat.com",
-      "server_port": 25476,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
-      "tls": {
-        "enabled": true,
-        "server_name": "r.KR3.cat.bilibili.com",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 01",
+      "server": "47.81.145.184",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 01"
+        "🇲🇾 马来西亚 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 01"
+        "🇲🇾 马来西亚 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

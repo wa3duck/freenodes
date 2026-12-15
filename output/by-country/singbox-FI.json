@@ -6,43 +6,13 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 01",
-      "server": "178.214.125.6",
-      "server_port": 443,
-      "uuid": "8e0f350a-d57a-4f59-945a-1ca52efda968",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "7k2mx9qvwp.mail.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY",
-          "short_id": "6172ba9cffe9c22f"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇫🇮 芬兰 02",
-      "server": "95.216.27.15",
-      "server_port": 8444,
-      "password": "capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn.local",
-        "insecure": true
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "RdUhzis2KPCYxV3y"
-      }
+      "server": "65.109.182.74",
+      "server_port": 8585,
+      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84"
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 03",
+      "tag": "🇫🇮 芬兰 02",
       "server": "95.216.27.15",
       "server_port": 2054,
       "uuid": "68015e8f-7a89-458d-88e0-fb31d607c3e0",
@@ -62,54 +32,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 04",
-      "server": "ru25.addonway.top",
-      "server_port": 443,
-      "uuid": "834f621a-8033-4529-b1be-7eae628b256c",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ru25.addonway.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "7FHkLyvjMXLuRv_BUv5ZMcj-Ik73-x0q6Uy0X6EjLxY",
-          "short_id": "cf87d86271b63fcb"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 05",
-      "server": "37.139.40.128",
-      "server_port": 443,
-      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
-      "tls": {
-        "enabled": true,
-        "server_name": "notes128.gazette.help",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/notes/v128-fi",
-        "headers": {
-          "Host": "notes128.gazette.help"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 06",
+      "tag": "🇫🇮 芬兰 03",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -119,12 +42,33 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
           "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
           "short_id": "1b430b2d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 04",
+      "server": "196.196.204.171",
+      "server_port": 443,
+      "uuid": "804a5943-d73a-4961-aebc-aa73c8d6515c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "f0d6a8t.fi11.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs",
+          "short_id": "e4df9a46ae4246b7"
         }
       }
     },
@@ -136,9 +80,7 @@
         "🇫🇮 芬兰 01",
         "🇫🇮 芬兰 02",
         "🇫🇮 芬兰 03",
-        "🇫🇮 芬兰 04",
-        "🇫🇮 芬兰 05",
-        "🇫🇮 芬兰 06"
+        "🇫🇮 芬兰 04"
       ]
     },
     {
@@ -148,9 +90,7 @@
         "🇫🇮 芬兰 01",
         "🇫🇮 芬兰 02",
         "🇫🇮 芬兰 03",
-        "🇫🇮 芬兰 04",
-        "🇫🇮 芬兰 05",
-        "🇫🇮 芬兰 06"
+        "🇫🇮 芬兰 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

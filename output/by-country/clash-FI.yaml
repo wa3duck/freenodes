@@ -5,29 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 01
-  server: 178.214.125.6
-  port: 443
+  server: 65.109.182.74
+  port: 8585
   udp: true
   type: vless
-  uuid: 8e0f350a-d57a-4f59-945a-1ca52efda968
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
-    short-id: 6172ba9cffe9c22f
-  servername: 7k2mx9qvwp.mail.ru
-  client-fingerprint: firefox
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 02
-  server: 95.216.27.15
-  port: 8444
-  udp: true
-  type: hysteria2
-  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: RdUhzis2KPCYxV3y
-- name: 🇫🇮 芬兰 03
   server: 95.216.27.15
   port: 2054
   udp: true
@@ -39,35 +22,7 @@ proxies:
     short-id: abc0f18b2c98bc7e
   servername: www.google.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 04
-  server: ru25.addonway.top
-  port: 443
-  udp: true
-  type: vless
-  uuid: 834f621a-8033-4529-b1be-7eae628b256c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 7FHkLyvjMXLuRv_BUv5ZMcj-Ik73-x0q6Uy0X6EjLxY
-    short-id: cf87d86271b63fcb
-  servername: ru25.addonway.top
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 05
-  server: 37.139.40.128
-  port: 443
-  udp: true
-  type: vless
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
-  tls: true
-  servername: notes128.gazette.help
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /api/notes/v128-fi
-    headers:
-      Host: notes128.gazette.help
-- name: 🇫🇮 芬兰 06
+- name: 🇫🇮 芬兰 03
   server: 77.83.247.149
   port: 443
   udp: true
@@ -79,6 +34,19 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇫🇮 芬兰 04
+  server: 196.196.204.171
+  port: 443
+  udp: true
+  type: vless
+  uuid: 804a5943-d73a-4961-aebc-aa73c8d6515c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
+    short-id: e4df9a46ae4246b7
+  servername: f0d6a8t.fi11.hopnode.icu
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -89,8 +57,6 @@ proxy-groups:
   - 🇫🇮 芬兰 02
   - 🇫🇮 芬兰 03
   - 🇫🇮 芬兰 04
-  - 🇫🇮 芬兰 05
-  - 🇫🇮 芬兰 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -100,7 +66,5 @@ proxy-groups:
   - 🇫🇮 芬兰 02
   - 🇫🇮 芬兰 03
   - 🇫🇮 芬兰 04
-  - 🇫🇮 芬兰 05
-  - 🇫🇮 芬兰 06
 rules:
 - MATCH,PROXIES
