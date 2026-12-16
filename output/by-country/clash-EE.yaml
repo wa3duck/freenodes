@@ -4,15 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇩 孟加拉 01
-  server: 158.173.247.66
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇩 孟加拉 02
-  server: 158.173.247.66
+- name: 🇪🇪 爱沙尼亚 01
+  server: 158.173.197.7
   port: 52014
   udp: true
   type: vless
@@ -24,19 +17,34 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇪🇪 爱沙尼亚 02
+  server: 2.27.243.120
+  port: 443
+  udp: true
+  type: vless
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  tls: true
+  servername: germanyhetz.onlineblog.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇩 孟加拉 01
-  - 🇧🇩 孟加拉 02
+  - 🇪🇪 爱沙尼亚 01
+  - 🇪🇪 爱沙尼亚 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇩 孟加拉 01
-  - 🇧🇩 孟加拉 02
+  - 🇪🇪 爱沙尼亚 01
+  - 🇪🇪 爱沙尼亚 02
 rules:
 - MATCH,PROXIES

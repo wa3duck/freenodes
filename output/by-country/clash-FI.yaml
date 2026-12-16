@@ -11,19 +11,7 @@ proxies:
   type: vless
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 02
-  server: 95.216.27.15
-  port: 2054
-  udp: true
-  type: vless
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  tls: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: abc0f18b2c98bc7e
-  servername: www.google.com
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 03
-  server: leviko-fi2936.shopingggg.ir
+  server: 107.149.35.16
   port: 52014
   udp: true
   type: vless
@@ -34,43 +22,65 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇫🇮 芬兰 04
-  server: fi12.h1cloud.net
-  port: 25346
+  client-fingerprint: ''
+- name: 🇫🇮 芬兰 03
+  server: 95.216.27.15
+  port: 2054
   udp: true
   type: vless
-  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  tls: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+    short-id: abc0f18b2c98bc7e
+  servername: www.google.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 04
+  server: 109.172.54.170
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 9f195b92-1122-51ce-84de-13f339786fed
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w
-    short-id: f4b172a5760c2a5a
-  servername: cdn-fi.floweb.club
+    public-key: 4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc
+    short-id: 36a7c1d53916950c
+  servername: fi.illusion-vpn.ru
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 05
+  server: p1real3.greewebservices.ir
+  port: 1250
+  udp: true
+  type: vless
+  uuid: 2787fd1b-9ca6-4f42-ad3a-5f67f8969428
+  tls: true
+  reality-opts:
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+    short-id: 9b60d3
+  servername: play.googleapis.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 06
+  server: fi-pool-rw.hpdata.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc
+    short-id: c28fef206ef396db
+  servername: wargaming.net
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 07
   server: 213.176.92.148
   port: 40647
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 06
-  server: trx.tools
-  port: 443
-  udp: true
-  type: vless
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
-  tls: true
-  servername: trx.tools
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
-- name: 🇫🇮 芬兰 07
+- name: 🇫🇮 芬兰 08
   server: 77.83.247.149
   port: 443
   udp: true
@@ -82,20 +92,7 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 08
-  server: 82.24.145.172
-  port: 443
-  udp: true
-  type: vless
-  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
-    short-id: e4df9a46ae4246b7
-  servername: f0d6a8t.fi11.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

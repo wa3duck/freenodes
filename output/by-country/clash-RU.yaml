@@ -5,26 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 01
-  server: 222.167.237.177
-  port: 443
-  udp: true
-  type: vless
-  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
-  tls: true
-  servername: myrtle-sound.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 86851c9f1da3ba07
-- name: 🇷🇺 俄罗斯 02
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
-- name: 🇷🇺 俄罗斯 03
   server: 159.194.229.179
   port: 443
   udp: true
@@ -37,32 +17,17 @@ proxies:
     short-id: '00000000'
   servername: static.rutube.ru
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 04
-  server: 78.159.246.83
-  port: 445
+- name: 🇷🇺 俄罗斯 02
+  server: 188.130.233.23
+  port: 8506
   udp: true
   type: vless
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  servername: passport.yandex.ru
+  servername: loravu.karzino-connected.com
+  skip-cert-verify: false
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇷🇺 俄罗斯 05
-  server: f776ae32.al4.hopnode.icu
-  port: 443
-  udp: true
-  type: vless
-  uuid: e777327e-b885-4aba-9a4f-e0d0fc0986fb
-  tls: true
-  reality-opts:
-    public-key: Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik
-    short-id: dc05dd1014774457
-  servername: f776ae32.al4.hopnode.icu
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -70,9 +35,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 01
   - 🇷🇺 俄罗斯 02
-  - 🇷🇺 俄罗斯 03
-  - 🇷🇺 俄罗斯 04
-  - 🇷🇺 俄罗斯 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -80,8 +42,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 01
   - 🇷🇺 俄罗斯 02
-  - 🇷🇺 俄罗斯 03
-  - 🇷🇺 俄罗斯 04
-  - 🇷🇺 俄罗斯 05
 rules:
 - MATCH,PROXIES
