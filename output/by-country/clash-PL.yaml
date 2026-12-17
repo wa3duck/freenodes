@@ -6,25 +6,25 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 01
   server: 217.30.10.44
+  port: 9042
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+- name: 🇵🇱 波兰 02
+  server: 217.30.10.44
   port: 9062
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 02
+- name: 🇵🇱 波兰 03
   server: 217.30.10.44
   port: 9076
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: S2zDyyPcmZN2h8EC
-- name: 🇵🇱 波兰 03
-  server: 217.30.10.44
-  port: 9041
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
 - name: 🇵🇱 波兰 04
   server: 217.30.10.44
   port: 9052
@@ -34,32 +34,32 @@ proxies:
   password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 05
   server: 217.30.10.44
-  port: 9071
+  port: 9006
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
+  password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 06
+  server: 178.95.224.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇱 波兰 07
   server: 217.30.10.44
   port: 9099
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 7heRqkPG3hg4UnRm
-- name: 🇵🇱 波兰 07
-  server: 217.30.10.44
-  port: 9006
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 08
   server: 217.30.10.44
-  port: 9095
+  port: 9071
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: N7j3pdTYkKmsy8CR
+  password: mENfxTFQpRKKh4As
 - name: 🇵🇱 波兰 09
   server: 217.30.10.44
   port: 9063
@@ -68,45 +68,54 @@ proxies:
   cipher: aes-256-cfb
   password: aQqJbtwFGcCCaeL3
 - name: 🇵🇱 波兰 10
-  server: 144.31.171.20
+  server: 217.30.10.44
+  port: 9095
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: N7j3pdTYkKmsy8CR
+- name: 🇵🇱 波兰 11
+  server: 217.30.10.44
+  port: 9041
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇵🇱 波兰 12
+  server: 144.31.171.1
   port: 443
   udp: true
   type: vless
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 11
-  server: 178.95.224.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: ''
-- name: 🇵🇱 波兰 12
-  server: 31.59.159.28
-  port: 443
-  udp: true
-  type: vless
-  uuid: a341fa62-790d-47d5-919d-33d7c183b9a1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: chrome
 - name: 🇵🇱 波兰 13
+  server: 178.95.224.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 14
+  server: 178.95.224.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 15
   server: 54.37.131.126
   port: 80
   udp: true
@@ -119,38 +128,7 @@ proxies:
     path: /
     headers:
       Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
-- name: 🇵🇱 波兰 14
-  server: 178.95.224.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 15
-  server: 31.59.159.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: ''
 - name: 🇵🇱 波兰 16
-  server: 31.77.75.78.sslip.io
-  port: 8388
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
-- name: 🇵🇱 波兰 17
   server: 0dbe20t.pl9.pellwick.top
   port: 443
   udp: true
@@ -162,17 +140,20 @@ proxies:
     short-id: a0b179dd8354b7b2
   servername: 0dbe20t.pl9.pellwick.top
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 18
-  server: 188.130.233.23
-  port: 8506
+- name: 🇵🇱 波兰 17
+  server: 178.95.224.7
+  port: 52014
   udp: true
   type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
-  servername: loravu.karzino-connected.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 19
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇵🇱 波兰 18
   server: 150.251.113.34
   port: 443
   udp: true
@@ -184,7 +165,14 @@ proxies:
     public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
     short-id: 150a627d15154cf2
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: safari
+- name: 🇵🇱 波兰 19
+  server: 31.77.75.78.sslip.io
+  port: 8388
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
 - name: 🇵🇱 波兰 20
   server: 82.118.22.161
   port: 443
@@ -197,7 +185,32 @@ proxies:
     public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
     short-id: fa3ea655619a3e78
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: safari
+- name: 🇵🇱 波兰 21
+  server: 188.132.174.143
+  port: 443
+  udp: true
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  tls: true
+  reality-opts:
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
+  servername: dc56f0g.pl6.hopnode.icu
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: f285e2f0f29d
+- name: 🇵🇱 波兰 22
+  server: 188.130.139.13
+  port: 8506
+  udp: true
+  type: vless
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: figuno.karzino-connected.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -223,6 +236,8 @@ proxy-groups:
   - 🇵🇱 波兰 18
   - 🇵🇱 波兰 19
   - 🇵🇱 波兰 20
+  - 🇵🇱 波兰 21
+  - 🇵🇱 波兰 22
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -248,5 +263,7 @@ proxy-groups:
   - 🇵🇱 波兰 18
   - 🇵🇱 波兰 19
   - 🇵🇱 波兰 20
+  - 🇵🇱 波兰 21
+  - 🇵🇱 波兰 22
 rules:
 - MATCH,PROXIES

@@ -5,12 +5,56 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 01
+  server: 136.176.200.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 中国台湾 02
+  server: 136.176.200.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 中国台湾 03
+  server: 136.176.200.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 04
+  server: 136.176.200.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 05
+  server: 103.115.109.49
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525f0%25259f%252587%2525a8%2525f0%25259f%252587%2525b3
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 06
   server: vpn-tw-002.fastervpn.world
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: google.com
+  sni: speedtest.tinkoff.ru
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -18,11 +62,21 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 01
+  - 🇹🇼 中国台湾 02
+  - 🇹🇼 中国台湾 03
+  - 🇹🇼 中国台湾 04
+  - 🇹🇼 中国台湾 05
+  - 🇹🇼 中国台湾 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 01
+  - 🇹🇼 中国台湾 02
+  - 🇹🇼 中国台湾 03
+  - 🇹🇼 中国台湾 04
+  - 🇹🇼 中国台湾 05
+  - 🇹🇼 中国台湾 06
 rules:
 - MATCH,PROXIES

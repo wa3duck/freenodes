@@ -6,25 +6,6 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 01",
-      "server": "45.145.56.45",
-      "server_port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.145.56.78",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 02",
       "server": "169.40.37.218",
       "server_port": 25330,
       "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
@@ -45,39 +26,48 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 03",
-      "server": "196.242.3.52",
+      "tag": "🇸🇨 塞舌尔 02",
+      "server": "ec5a2bg.es2.hopnode.icu",
       "server_port": 443,
       "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "da1c91t.es2.hopnode.icu",
+        "server_name": "ec5a2bg.es2.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ",
-          "short_id": "495b02e4ce9bacd3"
+          "public_key": "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8",
+          "short_id": "5bdc33e6167b1475"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "fbff9296e4c2"
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇸🇨 塞舌尔 04",
-      "server": "t21.emnode.top",
-      "server_port": 8773,
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 03",
+      "server": "45.145.56.45",
+      "server_port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
       "tls": {
         "enabled": true,
-        "server_name": "t21.emnode.top",
+        "server_name": "45.145.56.78",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
+      },
+      "transport": {
+        "type": "grpc"
       }
     },
     {
@@ -87,8 +77,7 @@
         "auto",
         "🇸🇨 塞舌尔 01",
         "🇸🇨 塞舌尔 02",
-        "🇸🇨 塞舌尔 03",
-        "🇸🇨 塞舌尔 04"
+        "🇸🇨 塞舌尔 03"
       ]
     },
     {
@@ -97,8 +86,7 @@
       "outbounds": [
         "🇸🇨 塞舌尔 01",
         "🇸🇨 塞舌尔 02",
-        "🇸🇨 塞舌尔 03",
-        "🇸🇨 塞舌尔 04"
+        "🇸🇨 塞舌尔 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

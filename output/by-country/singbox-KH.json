@@ -4,26 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 01",
-      "server": "guangzhou.ednovas.life",
-      "server_port": 22222,
-      "uuid": "eaaef743-5189-4ccb-bbe4-912a35cc5669",
-      "security": "auto"
+      "type": "shadowsocks",
+      "tag": "🇰🇭 柬埔寨 01",
+      "server": "164.37.216.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01"
+        "🇰🇭 柬埔寨 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01"
+        "🇰🇭 柬埔寨 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

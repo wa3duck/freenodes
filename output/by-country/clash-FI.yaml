@@ -29,31 +29,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇮 芬兰 04
-  server: 95.216.27.15
-  port: 2054
-  udp: true
-  type: vless
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  tls: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: abc0f18b2c98bc7e
-  servername: www.google.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 05
-  server: 196.196.208.15
-  port: 443
-  udp: true
-  type: vless
-  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
-    short-id: e4df9a46ae4246b7
-  servername: f0d6a8t.fi11.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 06
   server: 107.149.35.16
   port: 52014
   udp: true
@@ -65,36 +40,46 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇫🇮 芬兰 07
-  server: 77.232.140.7
+  client-fingerprint: ''
+- name: 🇫🇮 芬兰 05
+  server: 45.15.165.61
   port: 443
   udp: true
   type: vless
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
-  tls: true
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/5a447647929ffp=chrome
-    headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
-- name: 🇫🇮 芬兰 08
-  server: 82.24.145.146
-  port: 25346
-  udp: true
-  type: vless
-  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+  uuid: fab71197-5598-4a76-bbae-2fa987aee399
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w
-    short-id: f4b172a5760c2a5a
-  servername: cdn-fi.floweb.club
+    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
+    short-id: 2d68a3ea032368b8
+  servername: fi.nepulsed.org
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 09
+- name: 🇫🇮 芬兰 06
+  server: 82.41.162.83
+  port: 443
+  udp: true
+  type: vless
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+  tls: true
+  reality-opts:
+    public-key: LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY
+    short-id: af4f3fb56565d3cd
+  servername: c53d64t.fi17.mirabelt.icu
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 07
+  server: 196.196.204.171
+  port: 443
+  udp: true
+  type: vless
+  uuid: 804a5943-d73a-4961-aebc-aa73c8d6515c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
+    short-id: e4df9a46ae4246b7
+  servername: f0d6a8t.fi11.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 08
   server: 77.83.247.149
   port: 443
   udp: true
@@ -106,9 +91,9 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 10
-  server: fi-pool-rw.hpdata.click
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 09
+  server: 85.234.84.227
   port: 443
   udp: true
   type: vless
@@ -134,7 +119,6 @@ proxy-groups:
   - 🇫🇮 芬兰 07
   - 🇫🇮 芬兰 08
   - 🇫🇮 芬兰 09
-  - 🇫🇮 芬兰 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -149,6 +133,5 @@ proxy-groups:
   - 🇫🇮 芬兰 07
   - 🇫🇮 芬兰 08
   - 🇫🇮 芬兰 09
-  - 🇫🇮 芬兰 10
 rules:
 - MATCH,PROXIES

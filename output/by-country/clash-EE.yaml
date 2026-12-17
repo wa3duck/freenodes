@@ -5,6 +5,37 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 01
+  server: 5.253.176.70
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇪 爱沙尼亚 02
+  server: 158.173.197.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 03
+  server: 144.31.172.12
+  port: 24443
+  udp: true
+  type: vless
+  uuid: 88bd71c3-78ec-41a4-b250-f8b8e6fe7071
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
+    short-id: 630ef6ed156efe69
+  servername: cdn.onecloudstream.com
+  client-fingerprint: chrome
+- name: 🇪🇪 爱沙尼亚 04
   server: 158.173.197.7
   port: 52014
   udp: true
@@ -16,18 +47,24 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 01
+  - 🇪🇪 爱沙尼亚 02
+  - 🇪🇪 爱沙尼亚 03
+  - 🇪🇪 爱沙尼亚 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 01
+  - 🇪🇪 爱沙尼亚 02
+  - 🇪🇪 爱沙尼亚 03
+  - 🇪🇪 爱沙尼亚 04
 rules:
 - MATCH,PROXIES
