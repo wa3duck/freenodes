@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -38,34 +38,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇱🇺 卢森堡 03",
-      "server": "85.234.84.227",
-      "server_port": 443,
-      "uuid": "12755d63-ea77-4c60-ad26-0d83ae7a2fed",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "wargaming.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc",
-          "short_id": "c28fef206ef396db"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇱🇺 卢森堡 01",
-        "🇱🇺 卢森堡 02",
-        "🇱🇺 卢森堡 03"
+        "🇱🇺 卢森堡 02"
       ]
     },
     {
@@ -73,8 +51,7 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇺 卢森堡 01",
-        "🇱🇺 卢森堡 02",
-        "🇱🇺 卢森堡 03"
+        "🇱🇺 卢森堡 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
