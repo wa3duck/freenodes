@@ -15,7 +15,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -33,12 +33,25 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "hysteria2",
+      "tag": "🇮🇱 以色列 03",
+      "server": "129.159.156.109",
+      "server_port": 50160,
+      "password": "f25f19f29ce3fb53a35bf1b35b452a43",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇮🇱 以色列 01",
-        "🇮🇱 以色列 02"
+        "🇮🇱 以色列 02",
+        "🇮🇱 以色列 03"
       ]
     },
     {
@@ -46,7 +59,8 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇱 以色列 01",
-        "🇮🇱 以色列 02"
+        "🇮🇱 以色列 02",
+        "🇮🇱 以色列 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
