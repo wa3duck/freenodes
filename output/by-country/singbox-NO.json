@@ -14,6 +14,27 @@
     {
       "type": "vless",
       "tag": "🇳🇴 挪威 02",
+      "server": "84.75.165.25",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇴 挪威 03",
       "server": "82.40.51.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -34,7 +55,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇳🇴 挪威 03",
+      "tag": "🇳🇴 挪威 04",
       "server": "82.40.51.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -47,7 +68,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇳🇴 挪威 04",
+      "tag": "🇳🇴 挪威 05",
       "server": "82.40.51.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -59,6 +80,27 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇳🇴 挪威 06",
+      "server": "82.40.51.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -66,7 +108,9 @@
         "🇳🇴 挪威 01",
         "🇳🇴 挪威 02",
         "🇳🇴 挪威 03",
-        "🇳🇴 挪威 04"
+        "🇳🇴 挪威 04",
+        "🇳🇴 挪威 05",
+        "🇳🇴 挪威 06"
       ]
     },
     {
@@ -76,7 +120,9 @@
         "🇳🇴 挪威 01",
         "🇳🇴 挪威 02",
         "🇳🇴 挪威 03",
-        "🇳🇴 挪威 04"
+        "🇳🇴 挪威 04",
+        "🇳🇴 挪威 05",
+        "🇳🇴 挪威 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

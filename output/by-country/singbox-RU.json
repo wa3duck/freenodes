@@ -4,8 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 01",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 02",
       "server": "178.130.46.77",
       "server_port": 443,
       "uuid": "f4e6c89d-42e8-4a96-9a29-99645f97f755",
@@ -26,7 +34,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 02",
+      "tag": "🇷🇺 俄罗斯 03",
       "server": "159.194.229.179",
       "server_port": 443,
       "uuid": "110bbb92-bdb1-4970-8989-7b2c6e5a1762",
@@ -47,8 +55,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 03",
-      "server": "185.86.145.118",
+      "tag": "🇷🇺 俄罗斯 04",
+      "server": "smallyak.com",
       "server_port": 2053,
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
@@ -69,36 +77,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 04",
-      "server": "212.109.218.189",
-      "server_port": 443,
-      "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.lenovo.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
-          "short_id": "0c203e78519eb899"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 05",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I="
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 06",
       "server": "cdn.dobrotogether.fun",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -111,7 +90,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -124,38 +103,23 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 07",
-      "server": "smallyak.com",
+      "tag": "🇷🇺 俄罗斯 06",
+      "server": "185.86.145.118",
       "server_port": 2053,
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
         "enabled": true,
         "server_name": "smallyak.com",
-        "insecure": false
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
       },
       "transport": {
         "type": "ws",
-        "path": "/api/v2/events"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 08",
-      "server": "188.130.139.13",
-      "server_port": 8506,
-      "uuid": "878df5a3-3743-433b-b8cf-8120fc62000b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "figuno.karzino-connected.com",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+        "path": "/api/v2/events",
+        "headers": {
+          "Host": "smallyak.com"
         }
       }
     },
@@ -169,9 +133,7 @@
         "🇷🇺 俄罗斯 03",
         "🇷🇺 俄罗斯 04",
         "🇷🇺 俄罗斯 05",
-        "🇷🇺 俄罗斯 06",
-        "🇷🇺 俄罗斯 07",
-        "🇷🇺 俄罗斯 08"
+        "🇷🇺 俄罗斯 06"
       ]
     },
     {
@@ -183,9 +145,7 @@
         "🇷🇺 俄罗斯 03",
         "🇷🇺 俄罗斯 04",
         "🇷🇺 俄罗斯 05",
-        "🇷🇺 俄罗斯 06",
-        "🇷🇺 俄罗斯 07",
-        "🇷🇺 俄罗斯 08"
+        "🇷🇺 俄罗斯 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

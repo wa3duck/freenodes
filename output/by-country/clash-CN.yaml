@@ -15,27 +15,17 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇨🇳 CN 02
-  server: 27.42.148.3
-  port: 22222
-  udp: true
-  type: vmess
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-  alterId: 0
-  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇳 CN 01
-  - 🇨🇳 CN 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇳 CN 01
-  - 🇨🇳 CN 02
 rules:
 - MATCH,PROXIES

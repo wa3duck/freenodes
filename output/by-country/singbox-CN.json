@@ -11,33 +11,22 @@
       "uuid": "c2739007-0b45-4799-8c8f-63265965d926",
       "security": "auto",
       "transport": {
-        "type": "ws",
-        "path": "/"
+        "type": "ws"
       }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 02",
-      "server": "27.42.148.3",
-      "server_port": 22222,
-      "uuid": "eaaef743-5189-4ccb-bbe4-912a35cc5669",
-      "security": "auto"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01",
-        "🇨🇳 CN 02"
+        "🇨🇳 CN 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01",
-        "🇨🇳 CN 02"
+        "🇨🇳 CN 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
