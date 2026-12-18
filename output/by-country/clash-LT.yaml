@@ -13,18 +13,18 @@ proxies:
   password: y9VURyNzJWNRYEGQ
 - name: 🇱🇹 立陶宛 02
   server: 195.238.126.20
-  port: 9012
+  port: 9011
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: xaupMUvhptwxdDUg
+  password: M3t2ZEQcMGRWBjRa
 - name: 🇱🇹 立陶宛 03
-  server: 195.238.126.84
-  port: 9039
+  server: 195.238.126.20
+  port: 9086
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: qYEN5HX4JKeVCdEC
+  password: 37Z4TFCYhfxcpc9Q
 - name: 🇱🇹 立陶宛 04
   server: 195.238.126.20
   port: 9068
@@ -34,12 +34,26 @@ proxies:
   password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇹 立陶宛 05
   server: 195.238.126.20
-  port: 9011
+  port: 9078
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
+  password: JCJpbRbQZNw9XFZG
 - name: 🇱🇹 立陶宛 06
+  server: 195.238.126.20
+  port: 9002
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: b8KkNDjEd5QqFyRm
+- name: 🇱🇹 立陶宛 07
+  server: 195.238.126.20
+  port: 9045
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: Lp27rqyJq72bZsqX
+- name: 🇱🇹 立陶宛 08
   server: 87.86.208.16
   port: 52014
   udp: true
@@ -51,8 +65,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇱🇹 立陶宛 07
+  client-fingerprint: random
+- name: 🇱🇹 立陶宛 09
   server: 87.86.208.15
   port: 11371
   udp: true
@@ -63,14 +77,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇹 立陶宛 08
-  server: 195.238.126.20
-  port: 9045
+- name: 🇱🇹 立陶宛 10
+  server: 87.86.208.7
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
-- name: 🇱🇹 立陶宛 09
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇱🇹 立陶宛 11
   server: 82.24.145.123
   port: 443
   udp: true
@@ -81,8 +101,21 @@ proxies:
     public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
     short-id: 392a64e80208ccbf
   servername: ac41bet.lt1.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇱🇹 立陶宛 10
+  client-fingerprint: random
+- name: 🇱🇹 立陶宛 12
+  server: 157.22.192.234
+  port: 443
+  udp: true
+  type: vless
+  uuid: d96d4e3a-a2ff-4f63-979e-632b79d16fcb
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg
+    short-id: 14b06766e0c1d3b2
+  servername: www.lamoda.ru
+  client-fingerprint: firefox
+- name: 🇱🇹 立陶宛 13
   server: bdc5a0t.lt4.h1clayd.click
   port: 443
   udp: true
@@ -93,7 +126,7 @@ proxies:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
   servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -109,6 +142,9 @@ proxy-groups:
   - 🇱🇹 立陶宛 08
   - 🇱🇹 立陶宛 09
   - 🇱🇹 立陶宛 10
+  - 🇱🇹 立陶宛 11
+  - 🇱🇹 立陶宛 12
+  - 🇱🇹 立陶宛 13
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -124,5 +160,8 @@ proxy-groups:
   - 🇱🇹 立陶宛 08
   - 🇱🇹 立陶宛 09
   - 🇱🇹 立陶宛 10
+  - 🇱🇹 立陶宛 11
+  - 🇱🇹 立陶宛 12
+  - 🇱🇹 立陶宛 13
 rules:
 - MATCH,PROXIES

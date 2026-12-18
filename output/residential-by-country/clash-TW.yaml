@@ -5,6 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 01
+  server: pqhinet.lajichang.xyz
+  port: 2053
+  udp: true
+  type: trojan
+  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 02
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -12,19 +20,6 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 02
-  server: 61.228.115.2
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: XCL389t6_Jiabw6hTUDYumXpL_pXlQyuFAb9STMBOnc
-    short-id: ea132acc
-  servername: v1-dy.ixigua.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

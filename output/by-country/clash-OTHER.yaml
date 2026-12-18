@@ -5,60 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 01
-  server: 104.17.0.1
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 02
-  server: 172.67.118.45
-  port: 2052
-  udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🌐 其他地区 03
-  server: 172.64.229.21
+  server: lay-prairie-corporation-lines.trycloudflare.com
   port: 443
   udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   tls: true
-  servername: vmess.lbw666.dpdns.org
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
+    path: /AXiiovrXQp
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🌐 其他地区 01
-  - 🌐 其他地区 02
-  - 🌐 其他地区 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🌐 其他地区 01
-  - 🌐 其他地区 02
-  - 🌐 其他地区 03
 rules:
 - MATCH,PROXIES

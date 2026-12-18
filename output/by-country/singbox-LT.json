@@ -15,17 +15,17 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 02",
       "server": "195.238.126.20",
-      "server_port": 9012,
+      "server_port": 9011,
       "method": "aes-256-cfb",
-      "password": "xaupMUvhptwxdDUg"
+      "password": "M3t2ZEQcMGRWBjRa"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 03",
-      "server": "195.238.126.84",
-      "server_port": 9039,
+      "server": "195.238.126.20",
+      "server_port": 9086,
       "method": "aes-256-cfb",
-      "password": "qYEN5HX4JKeVCdEC"
+      "password": "37Z4TFCYhfxcpc9Q"
     },
     {
       "type": "shadowsocks",
@@ -39,14 +39,64 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 05",
       "server": "195.238.126.20",
-      "server_port": 9011,
+      "server_port": 9078,
       "method": "aes-256-cfb",
-      "password": "M3t2ZEQcMGRWBjRa"
+      "password": "JCJpbRbQZNw9XFZG"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 06",
+      "server": "195.238.126.20",
+      "server_port": 9002,
+      "method": "aes-256-cfb",
+      "password": "b8KkNDjEd5QqFyRm"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 07",
+      "server": "195.238.126.20",
+      "server_port": 9045,
+      "method": "aes-256-cfb",
+      "password": "Lp27rqyJq72bZsqX"
     },
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 06",
+      "tag": "🇱🇹 立陶宛 08",
       "server": "87.86.208.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇹 立陶宛 09",
+      "server": "87.86.208.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 10",
+      "server": "87.86.208.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -65,29 +115,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇱🇹 立陶宛 07",
-      "server": "87.86.208.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 08",
-      "server": "195.238.126.20",
-      "server_port": 9045,
-      "method": "aes-256-cfb",
-      "password": "Lp27rqyJq72bZsqX"
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 09",
+      "tag": "🇱🇹 立陶宛 11",
       "server": "82.24.145.123",
       "server_port": 443,
       "uuid": "98ee4378-7ea1-4578-ba6d-c3bbe1d615bb",
@@ -96,7 +125,7 @@
         "server_name": "ac41bet.lt1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -107,7 +136,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 10",
+      "tag": "🇱🇹 立陶宛 12",
+      "server": "157.22.192.234",
+      "server_port": 443,
+      "uuid": "d96d4e3a-a2ff-4f63-979e-632b79d16fcb",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.lamoda.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg",
+          "short_id": "14b06766e0c1d3b2"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 13",
       "server": "bdc5a0t.lt4.h1clayd.click",
       "server_port": 443,
       "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
@@ -116,7 +166,7 @@
         "server_name": "bdc5a0t.lt4.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -139,7 +189,10 @@
         "🇱🇹 立陶宛 07",
         "🇱🇹 立陶宛 08",
         "🇱🇹 立陶宛 09",
-        "🇱🇹 立陶宛 10"
+        "🇱🇹 立陶宛 10",
+        "🇱🇹 立陶宛 11",
+        "🇱🇹 立陶宛 12",
+        "🇱🇹 立陶宛 13"
       ]
     },
     {
@@ -155,7 +208,10 @@
         "🇱🇹 立陶宛 07",
         "🇱🇹 立陶宛 08",
         "🇱🇹 立陶宛 09",
-        "🇱🇹 立陶宛 10"
+        "🇱🇹 立陶宛 10",
+        "🇱🇹 立陶宛 11",
+        "🇱🇹 立陶宛 12",
+        "🇱🇹 立陶宛 13"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
