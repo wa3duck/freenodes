@@ -15,7 +15,7 @@
         "server_name": "www.netlify.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -27,6 +27,53 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 02",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "xinnusvpn.duckdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsnl",
+        "headers": {
+          "Host": "xinnusvpn.duckdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 03",
+      "server": "82.24.145.129",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "tls": {
+        "enabled": true,
+        "server_name": "ffde8dg.es21.yarrowly.pics",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Yqs9edYPQf-n9aL3XUk89Bi-1LmOb12n_xEKds6WXUY",
+          "short_id": "88c86fe6c5ac2b31"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "f281e9617e16"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 04",
       "server": "159.194.229.179",
       "server_port": 443,
       "uuid": "110bbb92-bdb1-4970-8989-7b2c6e5a1762",
@@ -36,7 +83,7 @@
         "server_name": "static.rutube.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -47,27 +94,67 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 03",
-      "server": "95.81.123.150",
-      "server_port": 8443,
-      "uuid": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
+      "tag": "🇷🇺 俄罗斯 05",
+      "server": "185.86.145.118",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
         "enabled": true,
-        "server_name": "make-academy.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
-          "short_id": "11fabcaec9235f38"
+        "server_name": "smallyak.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/events",
+        "headers": {
+          "Host": "smallyak.com"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 04",
+      "tag": "🇷🇺 俄罗斯 06",
+      "server": "smallyak.com",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "smallyak.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/events",
+        "headers": {
+          "Host": "smallyak.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 07",
+      "server": "smallyak.com",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "smallyak.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/events"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 08",
       "server": "cdn.dobrotogether.fun",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -92,25 +179,27 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 09",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
+    },
+    {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 05",
-      "server": "xinnusvpn.duckdns.org",
-      "server_port": 8443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tag": "🇷🇺 俄罗斯 10",
+      "server": "188.130.139.13",
+      "server_port": 8506,
+      "uuid": "878df5a3-3743-433b-b8cf-8120fc62000b",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xinnusvpn.duckdns.org",
+        "server_name": "figuno.karzino-connected.com",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsnl",
-        "headers": {
-          "Host": "xinnusvpn.duckdns.org"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -123,7 +212,12 @@
         "🇷🇺 俄罗斯 02",
         "🇷🇺 俄罗斯 03",
         "🇷🇺 俄罗斯 04",
-        "🇷🇺 俄罗斯 05"
+        "🇷🇺 俄罗斯 05",
+        "🇷🇺 俄罗斯 06",
+        "🇷🇺 俄罗斯 07",
+        "🇷🇺 俄罗斯 08",
+        "🇷🇺 俄罗斯 09",
+        "🇷🇺 俄罗斯 10"
       ]
     },
     {
@@ -134,7 +228,12 @@
         "🇷🇺 俄罗斯 02",
         "🇷🇺 俄罗斯 03",
         "🇷🇺 俄罗斯 04",
-        "🇷🇺 俄罗斯 05"
+        "🇷🇺 俄罗斯 05",
+        "🇷🇺 俄罗斯 06",
+        "🇷🇺 俄罗斯 07",
+        "🇷🇺 俄罗斯 08",
+        "🇷🇺 俄罗斯 09",
+        "🇷🇺 俄罗斯 10"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

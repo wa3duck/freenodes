@@ -23,7 +23,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇮🇳 印度 03
   server: 155.117.141.16
   port: 52014
@@ -36,7 +36,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇮🇳 印度 04
   server: 155.117.141.8
   port: 1270
@@ -49,6 +49,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇳 印度 05
+  server: 155.117.141.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇳 印度 06
   server: 178.212.35.198
   port: 443
   udp: true
@@ -59,8 +70,8 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 06
+  client-fingerprint: random
+- name: 🇮🇳 印度 07
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -69,9 +80,7 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 13.140.56.100
-- name: 🇮🇳 印度 07
+- name: 🇮🇳 印度 08
   server: 152.67.8.205
   port: 80
   udp: true
@@ -94,6 +103,7 @@ proxy-groups:
   - 🇮🇳 印度 05
   - 🇮🇳 印度 06
   - 🇮🇳 印度 07
+  - 🇮🇳 印度 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -106,5 +116,6 @@ proxy-groups:
   - 🇮🇳 印度 05
   - 🇮🇳 印度 06
   - 🇮🇳 印度 07
+  - 🇮🇳 印度 08
 rules:
 - MATCH,PROXIES

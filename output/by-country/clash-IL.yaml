@@ -25,6 +25,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇱 以色列 03
+  server: 79.176.255.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇱 以色列 04
   server: 79.176.255.7
   port: 52014
   udp: true
@@ -45,6 +52,7 @@ proxy-groups:
   - 🇮🇱 以色列 01
   - 🇮🇱 以色列 02
   - 🇮🇱 以色列 03
+  - 🇮🇱 以色列 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -53,5 +61,6 @@ proxy-groups:
   - 🇮🇱 以色列 01
   - 🇮🇱 以色列 02
   - 🇮🇱 以色列 03
+  - 🇮🇱 以色列 04
 rules:
 - MATCH,PROXIES

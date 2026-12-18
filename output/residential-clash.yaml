@@ -4,28 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 01
-  server: 66.132.239.9
-  port: 1443
+- name: 🇻🇳 越南 01
+  server: 123.31.38.177
+  port: 19999
   udp: true
-  type: vless
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
-    short-id: c0056ef5
-  servername: v1-dy.ixigua.com
-  client-fingerprint: firefox
-- name: 🇹🇼 中国台湾 02
-  server: pqhinet.lajichang.xyz
-  port: 2053
-  udp: true
-  type: trojan
-  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
-  sni: bing.com
-  skip-cert-verify: true
-- name: 🇬🇧 英国 03
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 02
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -38,7 +24,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇼 中国台湾 04
+- name: 🇹🇼 中国台湾 03
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -46,47 +32,31 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇬🇧 英国 05
-  server: 46.202.82.139
-  port: 8443
+- name: 🇹🇼 中国台湾 04
+  server: pqhinet.lajichang.xyz
+  port: 2053
   udp: true
-  type: vless
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM
-    short-id: c9aeca4f
-  servername: v1-dy.ixigua.com
-  client-fingerprint: safari
-- name: 🇻🇳 越南 06
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: trojan
+  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
+  sni: bing.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 01
-  - 🇹🇼 中国台湾 02
-  - 🇬🇧 英国 03
+  - 🇻🇳 越南 01
+  - 🇬🇧 英国 02
+  - 🇹🇼 中国台湾 03
   - 🇹🇼 中国台湾 04
-  - 🇬🇧 英国 05
-  - 🇻🇳 越南 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 01
-  - 🇹🇼 中国台湾 02
-  - 🇬🇧 英国 03
+  - 🇻🇳 越南 01
+  - 🇬🇧 英国 02
+  - 🇹🇼 中国台湾 03
   - 🇹🇼 中国台湾 04
-  - 🇬🇧 英国 05
-  - 🇻🇳 越南 06
 rules:
 - MATCH,PROXIES
