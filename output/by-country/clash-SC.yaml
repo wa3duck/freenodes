@@ -13,7 +13,6 @@ proxies:
   tls: true
   servername: 45.145.56.78
   skip-cert-verify: false
-  client-fingerprint: edge
   network: grpc
   grpc-opts:
     grpc-service-name: ''
@@ -29,7 +28,20 @@ proxies:
     public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
     short-id: d5ecb7f638c7d229
   servername: 35752dr.es1.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: random
+- name: 🇸🇨 塞舌尔 03
+  server: da1c91t.es2.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+  servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +49,7 @@ proxy-groups:
   - AUTO
   - 🇸🇨 塞舌尔 01
   - 🇸🇨 塞舌尔 02
+  - 🇸🇨 塞舌尔 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +57,6 @@ proxy-groups:
   proxies:
   - 🇸🇨 塞舌尔 01
   - 🇸🇨 塞舌尔 02
+  - 🇸🇨 塞舌尔 03
 rules:
 - MATCH,PROXIES

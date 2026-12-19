@@ -4,28 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇫 AF 01
-  server: irvn1-af.pingyab.ir
-  port: 443
+- name: 🇬🇧 英国 01
+  server: 87.82.61.106
+  port: 52014
   udp: true
   type: vless
-  uuid: 011c99c3-b5f3-5558-bc88-59fc761a0431
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
-  servername: irvn1-af.pingyab.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇫 AF 01
+  - 🇬🇧 英国 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇫 AF 01
+  - 🇬🇧 英国 01
 rules:
 - MATCH,PROXIES

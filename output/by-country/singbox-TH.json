@@ -12,36 +12,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇭 泰国 02",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "32fd1872-8ab2-44b8-ea16-183924347c12",
-      "transport": {
-        "type": "ws",
-        "path": "/hag",
-        "headers": {
-          "Host": "dqui7e5fwurxg.cloudfront.net"
-        }
+      "server": "158.173.247.130",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 03",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
-      "transport": {
-        "type": "ws",
-        "path": "/yay",
-        "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 04",
       "server": "13.249.74.88",
       "server_port": 80,
       "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
@@ -50,6 +35,20 @@
         "path": "/put",
         "headers": {
           "Host": "ds6fb3q8fg3nh.cloudfront.net"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 04",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+      "transport": {
+        "type": "ws",
+        "path": "/yay",
+        "headers": {
+          "Host": "d37bawnvqx75hf.cloudfront.net"
         }
       }
     },
@@ -68,6 +67,20 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 06",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "32fd1872-8ab2-44b8-ea16-183924347c12",
+      "transport": {
+        "type": "ws",
+        "path": "/hag",
+        "headers": {
+          "Host": "dqui7e5fwurxg.cloudfront.net"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -76,7 +89,8 @@
         "🇹🇭 泰国 02",
         "🇹🇭 泰国 03",
         "🇹🇭 泰国 04",
-        "🇹🇭 泰国 05"
+        "🇹🇭 泰国 05",
+        "🇹🇭 泰国 06"
       ]
     },
     {
@@ -87,7 +101,8 @@
         "🇹🇭 泰国 02",
         "🇹🇭 泰国 03",
         "🇹🇭 泰国 04",
-        "🇹🇭 泰国 05"
+        "🇹🇭 泰国 05",
+        "🇹🇭 泰国 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
