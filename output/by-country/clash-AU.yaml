@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 01
-  server: 158.173.18.209
+  server: 158.173.18.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇺 澳大利亚 02
-  server: 158.173.18.9
+  server: 158.173.18.209
   port: 19999
   udp: true
   type: ss
@@ -25,16 +25,24 @@ proxies:
   type: trojan
   password: UX82473651
   sni: liked-doe.otter826.click
-  skip-cert-verify: true
+  skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 04
+  server: 87.121.33.113
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: glad-mallard.otter826.click
+  skip-cert-verify: false
+- name: 🇦🇺 澳大利亚 05
   server: 87.121.33.206
   port: 443
   udp: true
   type: trojan
   password: UX82473651
   sni: inviting-serval.otter826.click
-  skip-cert-verify: false
-- name: 🇦🇺 澳大利亚 05
+  skip-cert-verify: true
+- name: 🇦🇺 澳大利亚 06
   server: 158.173.18.208
   port: 1270
   udp: true
@@ -44,14 +52,6 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇦🇺 澳大利亚 06
-  server: glad-mallard.otter826.click
-  port: 443
-  udp: true
-  type: trojan
-  password: UX82473651
-  sni: glad-mallard.otter826.click
   skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 07
   server: 159.13.55.48

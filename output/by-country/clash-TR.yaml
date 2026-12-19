@@ -23,30 +23,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇷 土耳其 03
-  server: 168.222.66.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇷 土耳其 04
-  server: 168.222.66.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 05
   server: 38.17.64.196
   port: 443
   udp: true
@@ -59,20 +35,30 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: random
-- name: 🇹🇷 土耳其 06
-  server: 89.47.201.125
-  port: 6464
+- name: 🇹🇷 土耳其 04
+  server: 168.222.66.16
+  port: 52014
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
-- name: 🇹🇷 土耳其 07
-  server: 206.1.103.76
-  port: 1080
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇹🇷 土耳其 05
+  server: 168.222.66.17
+  port: 1270
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: wApgECv9idx-VpJcR6PbcQ
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,8 +69,6 @@ proxy-groups:
   - 🇹🇷 土耳其 03
   - 🇹🇷 土耳其 04
   - 🇹🇷 土耳其 05
-  - 🇹🇷 土耳其 06
-  - 🇹🇷 土耳其 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -95,7 +79,5 @@ proxy-groups:
   - 🇹🇷 土耳其 03
   - 🇹🇷 土耳其 04
   - 🇹🇷 土耳其 05
-  - 🇹🇷 土耳其 06
-  - 🇹🇷 土耳其 07
 rules:
 - MATCH,PROXIES

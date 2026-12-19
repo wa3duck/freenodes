@@ -4,20 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 01
-  server: 87.82.61.106
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇼 中国台湾 02
+- name: 🇹🇼 中国台湾 01
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -25,7 +12,7 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇻🇳 越南 03
+- name: 🇻🇳 越南 02
   server: 123.31.38.177
   port: 19999
   udp: true
@@ -37,16 +24,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 01
-  - 🇹🇼 中国台湾 02
-  - 🇻🇳 越南 03
+  - 🇹🇼 中国台湾 01
+  - 🇻🇳 越南 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 01
-  - 🇹🇼 中国台湾 02
-  - 🇻🇳 越南 03
+  - 🇹🇼 中国台湾 01
+  - 🇻🇳 越南 02
 rules:
 - MATCH,PROXIES

@@ -5,19 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 01
-  server: 87.82.206.7
-  port: 52014
+  server: 87.82.206.18
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: ''
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇻 拉脱维亚 02
+  server: 87.82.206.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇻 拉脱维亚 03
   server: 87.82.206.16
   port: 52014
   udp: true
@@ -29,18 +34,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇱🇻 拉脱维亚 03
-  server: 87.82.206.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: chrome
 - name: 🇱🇻 拉脱维亚 04
   server: 87.82.206.8
   port: 1270
@@ -53,19 +47,21 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 05
+  server: 87.82.206.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 06
   server: 87.82.206.6
   port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 06
-  server: 87.82.206.17
-  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -83,23 +79,18 @@ proxies:
   password: hbtvgUz5uNYyB3Rf
 - name: 🇱🇻 拉脱维亚 08
   server: 185.135.86.175
-  port: 9094
+  port: 9034
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: rpgbNnU9rDDU4aWZ
+  password: Yg4MbdXFQ9HFFVY6
 - name: 🇱🇻 拉脱维亚 09
-  server: 82.24.145.222
-  port: 443
+  server: 185.135.86.175
+  port: 9068
   udp: true
-  type: vless
-  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
-  tls: true
-  reality-opts:
-    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
-    short-id: 0b33dbeefa773325
-  servername: e842det.lv1.hopnode.icu
-  client-fingerprint: firefox
+  type: ss
+  cipher: aes-256-cfb
+  password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇻 拉脱维亚 10
   server: 104.165.205.42
   port: 8443
@@ -107,7 +98,7 @@ proxies:
   type: hysteria2
   password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
   sni: speedtestmark.com
-  skip-cert-verify: true
+  skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 11
   server: 45.38.143.210
   port: 30584
@@ -119,14 +110,7 @@ proxies:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
     short-id: 67ece882d65d0f1a
   servername: m.vk.com
-  client-fingerprint: random
-- name: 🇱🇻 拉脱维亚 12
-  server: 185.135.86.175
-  port: 9033
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: UTJA57ypk2XKQpnm
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -143,7 +127,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 09
   - 🇱🇻 拉脱维亚 10
   - 🇱🇻 拉脱维亚 11
-  - 🇱🇻 拉脱维亚 12
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -160,6 +143,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 09
   - 🇱🇻 拉脱维亚 10
   - 🇱🇻 拉脱维亚 11
-  - 🇱🇻 拉脱维亚 12
 rules:
 - MATCH,PROXIES

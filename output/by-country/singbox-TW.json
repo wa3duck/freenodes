@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇼 中国台湾 01",
-      "server": "136.176.200.18",
+      "server": "136.176.200.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇼 中国台湾 02",
-      "server": "136.176.200.9",
+      "server": "136.176.200.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,7 +22,7 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 03",
-      "server": "136.176.200.15",
+      "server": "136.176.200.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -35,7 +35,7 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 04",
-      "server": "136.176.200.6",
+      "server": "136.176.200.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -48,25 +48,40 @@
     {
       "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 05",
-      "server": "160.187.100.109",
+      "server": "vpn-tw-002.fastervpn.world",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "160.187.100.109",
+        "server_name": "127.0.0.1",
         "insecure": true
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vmess",
       "tag": "🇹🇼 中国台湾 06",
-      "server": "103.115.109.49",
+      "server": "dog-tw.kunlun01dns.com",
+      "server_port": 21037,
+      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
+      "security": "auto"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 07",
+      "server": "1.165.9.27",
       "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "password": "ba2fc863-a792-4163-b2e6-d8b529fec1e7",
       "tls": {
         "enabled": true,
-        "server_name": "https://t.me/oneclickvpnkeys",
-        "insecure": true
+        "server_name": "zephyr-tw2.bpca2026.top",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/images",
+        "headers": {
+          "Host": "zephyr-tw2.bpca2026.top"
+        }
       }
     },
     {
@@ -79,7 +94,8 @@
         "🇹🇼 中国台湾 03",
         "🇹🇼 中国台湾 04",
         "🇹🇼 中国台湾 05",
-        "🇹🇼 中国台湾 06"
+        "🇹🇼 中国台湾 06",
+        "🇹🇼 中国台湾 07"
       ]
     },
     {
@@ -91,7 +107,8 @@
         "🇹🇼 中国台湾 03",
         "🇹🇼 中国台湾 04",
         "🇹🇼 中国台湾 05",
-        "🇹🇼 中国台湾 06"
+        "🇹🇼 中国台湾 06",
+        "🇹🇼 中国台湾 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
