@@ -27,20 +27,6 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 03",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
-      "transport": {
-        "type": "ws",
-        "path": "/yay",
-        "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 04",
       "server": "13.249.74.88",
       "server_port": 80,
       "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
@@ -49,6 +35,20 @@
         "path": "/put",
         "headers": {
           "Host": "ds6fb3q8fg3nh.cloudfront.net"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 04",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "32fd1872-8ab2-44b8-ea16-183924347c12",
+      "transport": {
+        "type": "ws",
+        "path": "/hag",
+        "headers": {
+          "Host": "dqui7e5fwurxg.cloudfront.net"
         }
       }
     },
@@ -71,13 +71,25 @@
       "tag": "🇹🇭 泰国 06",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
-      "uuid": "32fd1872-8ab2-44b8-ea16-183924347c12",
+      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
       "transport": {
         "type": "ws",
-        "path": "/hag",
+        "path": "/yay",
         "headers": {
-          "Host": "dqui7e5fwurxg.cloudfront.net"
+          "Host": "d37bawnvqx75hf.cloudfront.net"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 07",
+      "server": "8.213.215.69",
+      "server_port": 53612,
+      "uuid": "7128f6c8-785b-4b6e-ea19-c54334e36341",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/111"
       }
     },
     {
@@ -90,7 +102,8 @@
         "🇹🇭 泰国 03",
         "🇹🇭 泰国 04",
         "🇹🇭 泰国 05",
-        "🇹🇭 泰国 06"
+        "🇹🇭 泰国 06",
+        "🇹🇭 泰国 07"
       ]
     },
     {
@@ -102,7 +115,8 @@
         "🇹🇭 泰国 03",
         "🇹🇭 泰国 04",
         "🇹🇭 泰国 05",
-        "🇹🇭 泰国 06"
+        "🇹🇭 泰国 06",
+        "🇹🇭 泰国 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

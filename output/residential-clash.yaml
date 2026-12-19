@@ -4,14 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇻🇳 越南 01
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 02
+- name: 🇬🇧 英国 01
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -24,15 +17,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇼 中国台湾 03
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 04
+- name: 🇹🇼 中国台湾 02
   server: pqhinet.lajichang.xyz
   port: 2053
   udp: true
@@ -40,23 +25,43 @@ proxies:
   password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
   sni: bing.com
   skip-cert-verify: true
+- name: 🇹🇼 中国台湾 03
+  server: 154.9.247.40
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇻🇳 越南 04
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇻🇳 越南 01
-  - 🇬🇧 英国 02
+  - 🇬🇧 英国 01
+  - 🇹🇼 中国台湾 02
   - 🇹🇼 中国台湾 03
-  - 🇹🇼 中国台湾 04
+  - 🇻🇳 越南 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇻🇳 越南 01
-  - 🇬🇧 英国 02
+  - 🇬🇧 英国 01
+  - 🇹🇼 中国台湾 02
   - 🇹🇼 中国台湾 03
-  - 🇹🇼 中国台湾 04
+  - 🇻🇳 越南 04
 rules:
 - MATCH,PROXIES

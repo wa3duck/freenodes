@@ -12,6 +12,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇴 罗马尼亚 02
+  server: 185.156.44.99
+  port: 443
+  udp: true
+  type: hysteria2
+  password: gf1:gfhysteria2024
+  sni: 185.156.44.99
+  skip-cert-verify: true
+- name: 🇷🇴 罗马尼亚 03
   server: 46.28.67.55
   port: 443
   udp: true
@@ -23,15 +31,7 @@ proxies:
     public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇷🇴 罗马尼亚 03
-  server: 185.156.44.99
-  port: 443
-  udp: true
-  type: hysteria2
-  password: gf1:gfhysteria2024
-  sni: 185.156.44.99
-  skip-cert-verify: true
+  client-fingerprint: random
 - name: 🇷🇴 罗马尼亚 04
   server: 172.111.130.8
   port: 1270
@@ -43,6 +43,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇷🇴 罗马尼亚 05
+  server: 79.108.166.145
+  port: 443
+  udp: true
+  type: vless
+  uuid: a11fcb74-7ad3-5f29-acb0-d8d86e927572
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4UVIdEjl3Ci7XpCcdaBn3MErnTD3-8Jp5_d-dGlLZ2Y
+    short-id: 09eec59cd6cf3fd1
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,6 +65,7 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 02
   - 🇷🇴 罗马尼亚 03
   - 🇷🇴 罗马尼亚 04
+  - 🇷🇴 罗马尼亚 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,5 +75,6 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 02
   - 🇷🇴 罗马尼亚 03
   - 🇷🇴 罗马尼亚 04
+  - 🇷🇴 罗马尼亚 05
 rules:
 - MATCH,PROXIES

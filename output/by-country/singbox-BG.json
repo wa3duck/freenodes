@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 01",
-      "server": "82.22.99.9",
+      "server": "82.22.99.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,10 +22,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 03",
-      "server": "213.183.63.60",
-      "server_port": 9030,
-      "method": "aes-256-cfb",
-      "password": "GeregetR8cvQHzYr"
+      "server": "82.22.99.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
@@ -47,14 +47,14 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 06",
       "server": "213.183.63.60",
-      "server_port": 9061,
+      "server_port": 9030,
       "method": "aes-256-cfb",
-      "password": "4R3hUfZ2FHhDmNcP"
+      "password": "GeregetR8cvQHzYr"
     },
     {
       "type": "vmess",
       "tag": "🇧🇬 保加利亚 07",
-      "server": "82.22.99.15",
+      "server": "82.22.99.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -65,16 +65,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 08",
-      "server": "213.183.63.60",
-      "server_port": 9066,
-      "method": "aes-256-cfb",
-      "password": "2KUaE2a8NWTvuCZ3"
-    },
-    {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 09",
+      "tag": "🇧🇬 保加利亚 08",
       "server": "195.123.226.21",
       "server_port": 443,
       "uuid": "6589c320-db68-43cd-a273-b46299bab355",
@@ -94,6 +86,51 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇧🇬 保加利亚 09",
+      "server": "82.22.99.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 10",
+      "server": "213.183.63.60",
+      "server_port": 9066,
+      "method": "aes-256-cfb",
+      "password": "2KUaE2a8NWTvuCZ3"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 11",
+      "server": "213.183.63.60",
+      "server_port": 9064,
+      "method": "aes-256-cfb",
+      "password": "cp8pRSUAyLhTfVWH"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 12",
+      "server": "213.183.63.60",
+      "server_port": 9064,
+      "method": "aes-256-cfb",
+      "password": "cp8pRSUAyLhTfVWH"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 13",
+      "server": "213.183.63.60",
+      "server_port": 9064,
+      "method": "aes-256-cfb",
+      "password": "cp8pRSUAyLhTfVWH"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -106,7 +143,11 @@
         "🇧🇬 保加利亚 06",
         "🇧🇬 保加利亚 07",
         "🇧🇬 保加利亚 08",
-        "🇧🇬 保加利亚 09"
+        "🇧🇬 保加利亚 09",
+        "🇧🇬 保加利亚 10",
+        "🇧🇬 保加利亚 11",
+        "🇧🇬 保加利亚 12",
+        "🇧🇬 保加利亚 13"
       ]
     },
     {
@@ -121,7 +162,11 @@
         "🇧🇬 保加利亚 06",
         "🇧🇬 保加利亚 07",
         "🇧🇬 保加利亚 08",
-        "🇧🇬 保加利亚 09"
+        "🇧🇬 保加利亚 09",
+        "🇧🇬 保加利亚 10",
+        "🇧🇬 保加利亚 11",
+        "🇧🇬 保加利亚 12",
+        "🇧🇬 保加利亚 13"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

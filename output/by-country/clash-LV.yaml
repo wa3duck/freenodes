@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 01
-  server: 87.82.206.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 02
   server: 87.82.206.7
   port: 52014
   udp: true
@@ -27,8 +16,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇱🇻 拉脱维亚 03
+  client-fingerprint: ''
+- name: 🇱🇻 拉脱维亚 02
   server: 87.82.206.16
   port: 52014
   udp: true
@@ -41,8 +30,30 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 03
+  server: 87.82.206.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 04
-  server: 82.24.145.46
+  server: 87.82.206.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇻 拉脱维亚 05
+  server: 82.24.145.222
   port: 443
   udp: true
   type: vless
@@ -52,15 +63,15 @@ proxies:
     public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
     short-id: 0b33dbeefa773325
   servername: e842det.lv1.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇱🇻 拉脱维亚 05
+  client-fingerprint: firefox
+- name: 🇱🇻 拉脱维亚 06
   server: 104.165.205.42
   port: 8443
   udp: true
   type: hysteria2
   password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
   sni: speedtestmark.com
-  skip-cert-verify: true
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -71,6 +82,7 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 03
   - 🇱🇻 拉脱维亚 04
   - 🇱🇻 拉脱维亚 05
+  - 🇱🇻 拉脱维亚 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -81,5 +93,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 03
   - 🇱🇻 拉脱维亚 04
   - 🇱🇻 拉脱维亚 05
+  - 🇱🇻 拉脱维亚 06
 rules:
 - MATCH,PROXIES

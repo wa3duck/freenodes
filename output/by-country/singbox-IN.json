@@ -14,7 +14,7 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 02",
-      "server": "155.117.141.7",
+      "server": "155.117.141.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -23,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -35,7 +35,7 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 03",
-      "server": "155.117.141.16",
+      "server": "155.117.141.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -56,8 +56,8 @@
     {
       "type": "vmess",
       "tag": "🇮🇳 印度 04",
-      "server": "155.117.141.8",
-      "server_port": 1270,
+      "server": "155.117.141.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -69,8 +69,8 @@
     {
       "type": "vmess",
       "tag": "🇮🇳 印度 05",
-      "server": "155.117.141.15",
-      "server_port": 11371,
+      "server": "155.117.141.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -107,19 +107,10 @@
       "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
       "transport": {
         "type": "ws",
-        "path": "/vless"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 08",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/"
+        "path": "/vless",
+        "headers": {
+          "Host": "13.140.56.100"
+        }
       }
     },
     {
@@ -133,8 +124,7 @@
         "🇮🇳 印度 04",
         "🇮🇳 印度 05",
         "🇮🇳 印度 06",
-        "🇮🇳 印度 07",
-        "🇮🇳 印度 08"
+        "🇮🇳 印度 07"
       ]
     },
     {
@@ -147,8 +137,7 @@
         "🇮🇳 印度 04",
         "🇮🇳 印度 05",
         "🇮🇳 印度 06",
-        "🇮🇳 印度 07",
-        "🇮🇳 印度 08"
+        "🇮🇳 印度 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

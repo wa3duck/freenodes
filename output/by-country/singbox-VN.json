@@ -4,8 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇻🇳 越南 01",
+      "server": "150.95.109.109",
+      "server_port": 2086,
+      "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 越南 02",
       "server": "171.244.3.121",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -13,10 +20,23 @@
     },
     {
       "type": "vless",
-      "tag": "🇻🇳 越南 02",
-      "server": "150.95.109.109",
-      "server_port": 2086,
-      "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+      "tag": "🇻🇳 越南 03",
+      "server": "kir3.crackerbinam.org",
+      "server_port": 56026,
+      "uuid": "a1f0cbb8-c74a-4c27-b881-7b14d96aece1",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls",
+          "short_id": "99676967e6867063"
+        }
+      }
     },
     {
       "type": "selector",
@@ -24,7 +44,8 @@
       "outbounds": [
         "auto",
         "🇻🇳 越南 01",
-        "🇻🇳 越南 02"
+        "🇻🇳 越南 02",
+        "🇻🇳 越南 03"
       ]
     },
     {
@@ -32,7 +53,8 @@
       "tag": "auto",
       "outbounds": [
         "🇻🇳 越南 01",
-        "🇻🇳 越南 02"
+        "🇻🇳 越南 02",
+        "🇻🇳 越南 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
