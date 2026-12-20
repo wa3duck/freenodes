@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇭🇷 克罗地亚 01",
-      "server": "79.127.144.65",
+      "server": "82.47.142.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇭🇷 克罗地亚 02",
-      "server": "82.47.142.9",
+      "server": "79.127.144.65",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,7 +22,7 @@
     {
       "type": "vless",
       "tag": "🇭🇷 克罗地亚 03",
-      "server": "82.47.142.7",
+      "server": "82.47.142.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -43,7 +43,7 @@
     {
       "type": "vless",
       "tag": "🇭🇷 克罗地亚 04",
-      "server": "82.47.142.16",
+      "server": "82.47.142.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -62,19 +62,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇭🇷 克罗地亚 05",
-      "server": "82.47.142.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -82,8 +69,7 @@
         "🇭🇷 克罗地亚 01",
         "🇭🇷 克罗地亚 02",
         "🇭🇷 克罗地亚 03",
-        "🇭🇷 克罗地亚 04",
-        "🇭🇷 克罗地亚 05"
+        "🇭🇷 克罗地亚 04"
       ]
     },
     {
@@ -93,8 +79,7 @@
         "🇭🇷 克罗地亚 01",
         "🇭🇷 克罗地亚 02",
         "🇭🇷 克罗地亚 03",
-        "🇭🇷 克罗地亚 04",
-        "🇭🇷 克罗地亚 05"
+        "🇭🇷 克罗地亚 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

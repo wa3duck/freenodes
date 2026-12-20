@@ -5,20 +5,40 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 南非 01
+  server: 187.55.160.9
+  port: 443
+  udp: true
+  type: vless
+  uuid: 25b55b5a-e100-4b46-a77d-7ce4af6fb721
+  tls: true
+  servername: alder-fen.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: lqf494l6wg00q71y
+- name: 🇿🇦 南非 02
   server: 102.37.156.224
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
-- name: 🇿🇦 南非 02
+- name: 🇿🇦 南非 03
   server: 102.133.165.160
   port: 16233
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: Xsy8Ox4yOV3xLlpxtjzs3X
-- name: 🇿🇦 南非 03
+- name: 🇿🇦 南非 04
+  server: 217.217.207.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇿🇦 南非 05
   server: 217.217.207.8
   port: 1270
   udp: true
@@ -29,7 +49,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇿🇦 南非 04
+- name: 🇿🇦 南非 06
   server: 217.217.207.17
   port: 1270
   udp: true
@@ -49,6 +69,8 @@ proxy-groups:
   - 🇿🇦 南非 02
   - 🇿🇦 南非 03
   - 🇿🇦 南非 04
+  - 🇿🇦 南非 05
+  - 🇿🇦 南非 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -58,5 +80,7 @@ proxy-groups:
   - 🇿🇦 南非 02
   - 🇿🇦 南非 03
   - 🇿🇦 南非 04
+  - 🇿🇦 南非 05
+  - 🇿🇦 南非 06
 rules:
 - MATCH,PROXIES

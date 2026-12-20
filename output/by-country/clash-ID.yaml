@@ -5,25 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 印尼 01
+  server: 104.21.9.150
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  tls: true
+  servername: kozel.cc.cd
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /118.151.222.66=17317fp=chrome
+    headers:
+      Host: kozel.cc.cd
+- name: 🇮🇩 印尼 02
   server: 87.229.48.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇩 印尼 02
-  server: 87.229.48.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
 - name: 🇮🇩 印尼 03
   server: 87.229.48.8
   port: 1270
@@ -36,6 +38,19 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇩 印尼 04
+  server: 87.229.48.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇩 印尼 05
   server: 87.229.48.6
   port: 11371
   udp: true
@@ -55,6 +70,7 @@ proxy-groups:
   - 🇮🇩 印尼 02
   - 🇮🇩 印尼 03
   - 🇮🇩 印尼 04
+  - 🇮🇩 印尼 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +80,6 @@ proxy-groups:
   - 🇮🇩 印尼 02
   - 🇮🇩 印尼 03
   - 🇮🇩 印尼 04
+  - 🇮🇩 印尼 05
 rules:
 - MATCH,PROXIES
