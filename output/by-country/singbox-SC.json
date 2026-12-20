@@ -15,11 +15,7 @@
         "insecure": false,
         "alpn": [
           "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
+        ]
       },
       "transport": {
         "type": "grpc"
@@ -37,7 +33,7 @@
         "server_name": "35752dr.es1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -49,25 +45,22 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 03",
-      "server": "ec5a2bg.es2.hopnode.icu",
+      "server": "199.19.77.70",
       "server_port": 443,
       "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ec5a2bg.es2.hopnode.icu",
+        "server_name": "da1c91t.es2.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8",
-          "short_id": "5bdc33e6167b1475"
+          "public_key": "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ",
+          "short_id": "495b02e4ce9bacd3"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "fbff9296e4c2"
       }
     },
     {

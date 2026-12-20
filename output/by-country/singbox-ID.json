@@ -4,31 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇮🇩 印尼 01",
-      "server": "104.21.9.150",
-      "server_port": 443,
-      "uuid": "3b01a777-55e7-49f6-8637-d94ee69607c6",
-      "tls": {
-        "enabled": true,
-        "server_name": "kozel.cc.cd",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/118.151.222.66=17317fp=chrome",
-        "headers": {
-          "Host": "kozel.cc.cd"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇮🇩 印尼 02",
+      "tag": "🇮🇩 印尼 01",
       "server": "87.229.48.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -36,7 +13,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇩 印尼 03",
+      "tag": "🇮🇩 印尼 02",
       "server": "87.229.48.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -49,7 +26,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇩 印尼 04",
+      "tag": "🇮🇩 印尼 03",
       "server": "87.229.48.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -59,7 +36,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -70,7 +47,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇩 印尼 05",
+      "tag": "🇮🇩 印尼 04",
       "server": "87.229.48.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -89,8 +66,7 @@
         "🇮🇩 印尼 01",
         "🇮🇩 印尼 02",
         "🇮🇩 印尼 03",
-        "🇮🇩 印尼 04",
-        "🇮🇩 印尼 05"
+        "🇮🇩 印尼 04"
       ]
     },
     {
@@ -100,8 +76,7 @@
         "🇮🇩 印尼 01",
         "🇮🇩 印尼 02",
         "🇮🇩 印尼 03",
-        "🇮🇩 印尼 04",
-        "🇮🇩 印尼 05"
+        "🇮🇩 印尼 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

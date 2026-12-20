@@ -14,6 +14,26 @@
     {
       "type": "trojan",
       "tag": "🇹🇼 中国台湾 02",
+      "server": "zhilegelian2.bpca2026.top",
+      "server_port": 443,
+      "password": "426c7116-e852-419a-96da-2a431e965134",
+      "tls": {
+        "enabled": true,
+        "server_name": "zhilegelian2.bpca2026.top",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/images"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 03",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -24,34 +44,13 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇬🇧 英国 03",
-      "server": "87.82.61.106",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇻🇳 越南 01",
         "🇹🇼 中国台湾 02",
-        "🇬🇧 英国 03"
+        "🇹🇼 中国台湾 03"
       ]
     },
     {
@@ -60,7 +59,7 @@
       "outbounds": [
         "🇻🇳 越南 01",
         "🇹🇼 中国台湾 02",
-        "🇬🇧 英国 03"
+        "🇹🇼 中国台湾 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

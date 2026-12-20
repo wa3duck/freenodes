@@ -4,29 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇬🇷 希腊 01",
-      "server": "85.90.197.220",
-      "server_port": 443,
-      "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4",
-          "short_id": "94acb54627612d43"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇬🇷 希腊 02",
+      "tag": "🇬🇷 希腊 01",
       "server": "82.47.179.24",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -39,7 +18,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇷 希腊 03",
+      "tag": "🇬🇷 希腊 02",
       "server": "82.47.179.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -49,7 +28,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -60,7 +39,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇷 希腊 04",
+      "tag": "🇬🇷 希腊 03",
       "server": "82.47.179.25",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -86,8 +65,7 @@
         "auto",
         "🇬🇷 希腊 01",
         "🇬🇷 希腊 02",
-        "🇬🇷 希腊 03",
-        "🇬🇷 希腊 04"
+        "🇬🇷 希腊 03"
       ]
     },
     {
@@ -96,8 +74,7 @@
       "outbounds": [
         "🇬🇷 希腊 01",
         "🇬🇷 希腊 02",
-        "🇬🇷 希腊 03",
-        "🇬🇷 希腊 04"
+        "🇬🇷 希腊 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
