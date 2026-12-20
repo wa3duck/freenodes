@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 01
-  server: zhilegelian2.bpca2026.top
-  port: 443
-  udp: true
-  type: trojan
-  password: 426c7116-e852-419a-96da-2a431e965134
-  sni: zhilegelian2.bpca2026.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-- name: 🇹🇼 中国台湾 02
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -29,13 +18,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 01
-  - 🇹🇼 中国台湾 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 01
-  - 🇹🇼 中国台湾 02
 rules:
 - MATCH,PROXIES

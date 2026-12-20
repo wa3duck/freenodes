@@ -12,6 +12,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇿 捷克 02
+  server: 152.233.16.130
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇿 捷克 03
   server: 91.146.124.16
   port: 52014
   udp: true
@@ -24,7 +31,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇿 捷克 03
+- name: 🇨🇿 捷克 04
   server: 91.146.124.8
   port: 1270
   udp: true
@@ -43,6 +50,7 @@ proxy-groups:
   - 🇨🇿 捷克 01
   - 🇨🇿 捷克 02
   - 🇨🇿 捷克 03
+  - 🇨🇿 捷克 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -51,5 +59,6 @@ proxy-groups:
   - 🇨🇿 捷克 01
   - 🇨🇿 捷克 02
   - 🇨🇿 捷克 03
+  - 🇨🇿 捷克 04
 rules:
 - MATCH,PROXIES

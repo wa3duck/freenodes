@@ -12,6 +12,24 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇮 芬兰 02
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇫🇮 芬兰 03
+  server: 107.149.35.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 04
   server: 107.149.35.16
   port: 52014
   udp: true
@@ -23,8 +41,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 03
+  client-fingerprint: random
+- name: 🇫🇮 芬兰 05
   server: 107.149.35.6
   port: 11371
   udp: true
@@ -35,7 +53,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 04
+- name: 🇫🇮 芬兰 06
   server: 95.216.27.15
   port: 8444
   udp: true
@@ -45,18 +63,29 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: RdUhzis2KPCYxV3y
-- name: 🇫🇮 芬兰 05
-  server: 107.149.35.15
-  port: 11371
+- name: 🇫🇮 芬兰 07
+  server: fnq1.sublinkplas.ir
+  port: 53731
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 7KZyPD2pAjc6PYuPMViX9gppLqJIWLZU
+- name: 🇫🇮 芬兰 08
+  server: 185.178.208.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
   tls: true
-  servername: xmfhlpy.com
+  servername: trx.tools
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 06
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/v2/partner-ddg/
+    headers:
+      Host: s677777.autokupol.ru
+- name: 🇫🇮 芬兰 09
   server: 77.83.247.149
   port: 443
   udp: true
@@ -69,21 +98,6 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 07
-  server: 188.114.98.0
-  port: 443
-  udp: true
-  type: vless
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  tls: true
-  servername: ws.holograms.media
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ws.holograms.media
 proxy-groups:
 - name: PROXIES
   type: select
@@ -96,6 +110,8 @@ proxy-groups:
   - 🇫🇮 芬兰 05
   - 🇫🇮 芬兰 06
   - 🇫🇮 芬兰 07
+  - 🇫🇮 芬兰 08
+  - 🇫🇮 芬兰 09
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -108,5 +124,7 @@ proxy-groups:
   - 🇫🇮 芬兰 05
   - 🇫🇮 芬兰 06
   - 🇫🇮 芬兰 07
+  - 🇫🇮 芬兰 08
+  - 🇫🇮 芬兰 09
 rules:
 - MATCH,PROXIES

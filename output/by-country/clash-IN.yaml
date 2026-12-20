@@ -30,32 +30,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇳 印度 04
-  server: 155.117.141.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇳 印度 05
-  server: 155.117.141.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇳 印度 06
+- name: 🇮🇳 印度 04
   server: 155.117.141.15
   port: 11371
   udp: true
@@ -66,6 +42,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇳 印度 05
+  server: 155.117.141.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇳 印度 06
+  server: 194.61.31.126
+  port: 2053
+  udp: true
+  type: vless
+  uuid: b0935e1d-241b-403f-a571-d56ff3ecfb54
+  tls: true
+  reality-opts:
+    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
+    short-id: 83877c9bc8b1934e
+  servername: www.apple.com
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 07
   server: 155.117.141.17
   port: 1270
@@ -78,18 +77,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇳 印度 08
-  server: 194.61.31.126
-  port: 2053
-  udp: true
-  type: vless
-  uuid: b0935e1d-241b-403f-a571-d56ff3ecfb54
-  tls: true
-  reality-opts:
-    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
-    short-id: 83877c9bc8b1934e
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 09
   server: in.smrtai.top
   port: 443
   udp: true
@@ -101,7 +88,7 @@ proxies:
     short-id: 6bdc8320
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇮🇳 印度 10
+- name: 🇮🇳 印度 09
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -124,7 +111,6 @@ proxy-groups:
   - 🇮🇳 印度 07
   - 🇮🇳 印度 08
   - 🇮🇳 印度 09
-  - 🇮🇳 印度 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -139,6 +125,5 @@ proxy-groups:
   - 🇮🇳 印度 07
   - 🇮🇳 印度 08
   - 🇮🇳 印度 09
-  - 🇮🇳 印度 10
 rules:
 - MATCH,PROXIES
