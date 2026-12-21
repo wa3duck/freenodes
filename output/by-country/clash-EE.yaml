@@ -19,17 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇪 爱沙尼亚 03
-  server: 158.173.197.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 04
   server: 158.173.197.7
   port: 52014
   udp: true
@@ -42,7 +31,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇪🇪 爱沙尼亚 05
+- name: 🇪🇪 爱沙尼亚 04
   server: 158.173.197.16
   port: 52014
   udp: true
@@ -55,6 +44,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇪🇪 爱沙尼亚 05
+  server: 158.173.197.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 06
   server: 158.173.197.15
   port: 11371
@@ -75,7 +75,7 @@ proxies:
   tls: true
   servername: germanyhetz.onlineblog.ir
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: httpupgrade
   httpupgrade-opts:
     path: /

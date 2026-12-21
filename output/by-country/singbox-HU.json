@@ -59,13 +59,27 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇭🇺 匈牙利 04",
+      "server": "212.11.29.35",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇭🇺 匈牙利 01",
         "🇭🇺 匈牙利 02",
-        "🇭🇺 匈牙利 03"
+        "🇭🇺 匈牙利 03",
+        "🇭🇺 匈牙利 04"
       ]
     },
     {
@@ -74,7 +88,8 @@
       "outbounds": [
         "🇭🇺 匈牙利 01",
         "🇭🇺 匈牙利 02",
-        "🇭🇺 匈牙利 03"
+        "🇭🇺 匈牙利 03",
+        "🇭🇺 匈牙利 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,15 +4,28 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 01",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "type": "vless",
+      "tag": "🇩🇪 德国 01",
+      "server": "vi.amiranvip.sbs",
+      "server_port": 8880,
+      "uuid": "8110f4c1-9f71-464c-bb3e-8f573fdd82f0",
       "tls": {
         "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
+        "server_name": "vi.amiranvip.sbs",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/app/v1/configuration",
+        "host": "vi.amiranvip.sbs"
       }
     },
     {
@@ -24,8 +37,20 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 03",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇬🇧 英国 03",
+      "tag": "🇬🇧 英国 04",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -35,7 +60,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -45,22 +70,48 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 05",
+      "server": "f01.fzvip1.com",
+      "server_port": 27120,
+      "password": "5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4",
+      "tls": {
+        "enabled": true,
+        "server_name": "f01.fzvip1.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 06",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 01",
+        "🇩🇪 德国 01",
         "🇻🇳 越南 02",
-        "🇬🇧 英国 03"
+        "🇹🇼 中国台湾 03",
+        "🇬🇧 英国 04",
+        "🇭🇰 中国香港 05",
+        "🇹🇷 土耳其 06"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 01",
+        "🇩🇪 德国 01",
         "🇻🇳 越南 02",
-        "🇬🇧 英国 03"
+        "🇹🇼 中国台湾 03",
+        "🇬🇧 英国 04",
+        "🇭🇰 中国香港 05",
+        "🇹🇷 土耳其 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

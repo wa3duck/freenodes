@@ -22,27 +22,6 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 03",
-      "server": "31.59.169.9",
-      "server_port": 8443,
-      "uuid": "5b422ca3-79c1-489e-bf54-f9cfa937749d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "de1.seliora.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8",
-          "short_id": "7f3a9c1e5b8d2460"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 04",
       "server": "151.245.74.121",
       "server_port": 443,
       "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
@@ -63,17 +42,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 05",
-      "server": "uae.unixzone.us",
-      "server_port": 22573,
-      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
-      "transport": {
-        "type": "ws"
+      "tag": "🇦🇪 阿联酋 04",
+      "server": "31.59.169.9",
+      "server_port": 8443,
+      "uuid": "5b422ca3-79c1-489e-bf54-f9cfa937749d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "de1.seliora.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8",
+          "short_id": "7f3a9c1e5b8d2460"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 06",
+      "tag": "🇦🇪 阿联酋 05",
       "server": "31.58.191.140",
       "server_port": 8443,
       "uuid": "ddba5bcc-f901-4188-bdb1-a1e725463763",
@@ -92,6 +82,34 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 06",
+      "server": "84.235.244.108",
+      "server_port": 22573,
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "uae.unixzone.us"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 07",
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -101,7 +119,8 @@
         "🇦🇪 阿联酋 03",
         "🇦🇪 阿联酋 04",
         "🇦🇪 阿联酋 05",
-        "🇦🇪 阿联酋 06"
+        "🇦🇪 阿联酋 06",
+        "🇦🇪 阿联酋 07"
       ]
     },
     {
@@ -113,7 +132,8 @@
         "🇦🇪 阿联酋 03",
         "🇦🇪 阿联酋 04",
         "🇦🇪 阿联酋 05",
-        "🇦🇪 阿联酋 06"
+        "🇦🇪 阿联酋 06",
+        "🇦🇪 阿联酋 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

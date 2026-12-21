@@ -1,0 +1,35 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇩🇪 德国 01
+  server: vi.amiranvip.sbs
+  port: 8880
+  udp: true
+  type: vless
+  uuid: 8110f4c1-9f71-464c-bb3e-8f573fdd82f0
+  tls: true
+  servername: vi.amiranvip.sbs
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /app/v1/configuration
+    headers:
+      Host: vi.amiranvip.sbs
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇩🇪 德国 01
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇩🇪 德国 01
+rules:
+- MATCH,PROXIES
