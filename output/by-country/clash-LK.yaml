@@ -5,7 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇰 斯里兰卡 01
-  server: 158.173.246.98
+  server: 95.134.118.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇱🇰 斯里兰卡 02
+  server: 95.134.118.15
   port: 11371
   udp: true
   type: vmess
@@ -15,17 +22,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇰 斯里兰卡 02
-  server: 172.64.155.209
-  port: 8080
-  udp: true
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
 proxy-groups:
 - name: PROXIES
   type: select

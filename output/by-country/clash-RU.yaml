@@ -10,8 +10,51 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
 - name: 🇷🇺 俄罗斯 02
+  server: 159.194.229.179
+  port: 443
+  udp: true
+  type: vless
+  uuid: 110bbb92-bdb1-4970-8989-7b2c6e5a1762
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
+    short-id: '00000000'
+  servername: static.rutube.ru
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 03
+  server: cdn.dobrotogether.fun
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: cdn.dobrotogether.fun
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
+- name: 🇷🇺 俄罗斯 04
+  server: 185.86.145.118
+  port: 2053
+  udp: true
+  type: vless
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  tls: true
+  servername: smallyak.com
+  skip-cert-verify: false
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: 🇷🇺 俄罗斯 05
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -26,71 +69,6 @@ proxies:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 03
-  server: 168.113.187.116
-  port: 443
-  udp: true
-  type: vless
-  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
-  flow: xtls-rprx-vision
-  tls: true
-  servername: files.vpvi.store
-  skip-cert-verify: false
-  client-fingerprint: edge
-- name: 🇷🇺 俄罗斯 04
-  server: 159.194.229.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: 110bbb92-bdb1-4970-8989-7b2c6e5a1762
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-    short-id: '00000000'
-  servername: static.rutube.ru
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 05
-  server: 185.86.145.118
-  port: 2053
-  udp: true
-  type: vless
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  tls: true
-  servername: smallyak.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-    headers:
-      Host: smallyak.com
-- name: 🇷🇺 俄罗斯 06
-  server: 95.81.123.150
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
-  tls: true
-  reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-    short-id: 11fabcaec9235f38
-  servername: make-academy.ru
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 07
-  server: cdn.dobrotogether.fun
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: cdn.dobrotogether.fun
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
 proxy-groups:
 - name: PROXIES
   type: select
@@ -101,8 +79,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 03
   - 🇷🇺 俄罗斯 04
   - 🇷🇺 俄罗斯 05
-  - 🇷🇺 俄罗斯 06
-  - 🇷🇺 俄罗斯 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -113,7 +89,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 03
   - 🇷🇺 俄罗斯 04
   - 🇷🇺 俄罗斯 05
-  - 🇷🇺 俄罗斯 06
-  - 🇷🇺 俄罗斯 07
 rules:
 - MATCH,PROXIES

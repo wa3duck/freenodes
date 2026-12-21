@@ -12,31 +12,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 02
-  server: 151.245.115.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 03
   server: 103.14.27.185
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 04
-  server: 103.14.27.207
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 05
+- name: 🇧🇷 巴西 03
   server: 151.245.115.7
   port: 52014
   udp: true
@@ -49,7 +31,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇧🇷 巴西 06
+- name: 🇧🇷 巴西 04
   server: 151.245.115.8
   port: 1270
   udp: true
@@ -60,7 +42,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇷 巴西 07
+- name: 🇧🇷 巴西 05
   server: 103.88.232.55
   port: 1270
   udp: true
@@ -81,8 +63,6 @@ proxy-groups:
   - 🇧🇷 巴西 03
   - 🇧🇷 巴西 04
   - 🇧🇷 巴西 05
-  - 🇧🇷 巴西 06
-  - 🇧🇷 巴西 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -93,7 +73,5 @@ proxy-groups:
   - 🇧🇷 巴西 03
   - 🇧🇷 巴西 04
   - 🇧🇷 巴西 05
-  - 🇧🇷 巴西 06
-  - 🇧🇷 巴西 07
 rules:
 - MATCH,PROXIES
