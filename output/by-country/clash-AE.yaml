@@ -12,6 +12,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 02
+  server: 151.241.19.29
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 03
   server: 31.59.169.9
   port: 8443
   udp: true
@@ -24,22 +31,25 @@ proxies:
     short-id: 7f3a9c1e5b8d2460
   servername: de1.seliora.ru
   client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 03
-  server: uae.unixzone.us
-  port: 22573
+- name: 🇦🇪 阿联酋 04
+  server: 95.174.68.188
+  port: 14430
   udp: true
   type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
   network: ws
   ws-opts:
-    path: /
-- name: 🇦🇪 阿联酋 04
-  server: 151.241.19.29
-  port: 19999
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 05
+  server: 152.175.12.244
+  port: 55619
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: trojan
+  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
+  sni: www.biliimg.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +59,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 02
   - 🇦🇪 阿联酋 03
   - 🇦🇪 阿联酋 04
+  - 🇦🇪 阿联酋 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -58,5 +69,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 02
   - 🇦🇪 阿联酋 03
   - 🇦🇪 阿联酋 04
+  - 🇦🇪 阿联酋 05
 rules:
 - MATCH,PROXIES

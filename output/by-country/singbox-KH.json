@@ -41,13 +41,27 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇰🇭 柬埔寨 04",
+      "server": "164.37.216.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇰🇭 柬埔寨 01",
         "🇰🇭 柬埔寨 02",
-        "🇰🇭 柬埔寨 03"
+        "🇰🇭 柬埔寨 03",
+        "🇰🇭 柬埔寨 04"
       ]
     },
     {
@@ -56,7 +70,8 @@
       "outbounds": [
         "🇰🇭 柬埔寨 01",
         "🇰🇭 柬埔寨 02",
-        "🇰🇭 柬埔寨 03"
+        "🇰🇭 柬埔寨 03",
+        "🇰🇭 柬埔寨 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

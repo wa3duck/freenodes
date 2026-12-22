@@ -5,20 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇷 克罗地亚 01
-  server: 82.47.142.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇷 克罗地亚 02
   server: 79.127.144.65
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇷 克罗地亚 02
+  server: 82.47.142.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇷 克罗地亚 03
+  server: 82.47.142.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇷 克罗地亚 04
   server: 82.47.142.6
   port: 11371
   udp: true
@@ -29,7 +40,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇷 克罗地亚 04
+- name: 🇭🇷 克罗地亚 05
   server: 82.47.142.7
   port: 52014
   udp: true
@@ -42,7 +53,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇭🇷 克罗地亚 05
+- name: 🇭🇷 克罗地亚 06
   server: 82.47.142.16
   port: 52014
   udp: true
@@ -55,6 +66,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇭🇷 克罗地亚 07
+  server: 82.47.142.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,6 +87,8 @@ proxy-groups:
   - 🇭🇷 克罗地亚 03
   - 🇭🇷 克罗地亚 04
   - 🇭🇷 克罗地亚 05
+  - 🇭🇷 克罗地亚 06
+  - 🇭🇷 克罗地亚 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -75,5 +99,7 @@ proxy-groups:
   - 🇭🇷 克罗地亚 03
   - 🇭🇷 克罗地亚 04
   - 🇭🇷 克罗地亚 05
+  - 🇭🇷 克罗地亚 06
+  - 🇭🇷 克罗地亚 07
 rules:
 - MATCH,PROXIES
