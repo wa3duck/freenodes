@@ -4,8 +4,20 @@
   },
   "outbounds": [
     {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 01",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇻🇳 越南 01",
+      "tag": "🇻🇳 越南 02",
       "server": "123.31.38.177",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -13,7 +25,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 02",
+      "tag": "🇬🇧 英国 03",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -37,16 +49,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 越南 01",
-        "🇬🇧 英国 02"
+        "🇹🇼 中国台湾 01",
+        "🇻🇳 越南 02",
+        "🇬🇧 英国 03"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 越南 01",
-        "🇬🇧 英国 02"
+        "🇹🇼 中国台湾 01",
+        "🇻🇳 越南 02",
+        "🇬🇧 英国 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

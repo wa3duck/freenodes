@@ -5,21 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 01
-  server: 155.117.141.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇳 印度 02
   server: 155.117.141.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇳 印度 02
+  server: 155.117.141.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇳 印度 03
-  server: 155.117.141.7
+  server: 155.117.141.16
   port: 52014
   udp: true
   type: vless
@@ -32,7 +32,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇮🇳 印度 04
-  server: 155.117.141.16
+  server: 155.117.141.7
   port: 52014
   udp: true
   type: vless
@@ -43,9 +43,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇮🇳 印度 05
-  server: 155.117.141.6
+  server: 155.117.141.15
   port: 11371
   udp: true
   type: vmess
@@ -56,7 +56,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇳 印度 06
-  server: 155.117.141.15
+  server: 155.117.141.6
   port: 11371
   udp: true
   type: vmess
@@ -99,7 +99,18 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 10
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -114,6 +125,7 @@ proxy-groups:
   - 🇮🇳 印度 07
   - 🇮🇳 印度 08
   - 🇮🇳 印度 09
+  - 🇮🇳 印度 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -128,5 +140,6 @@ proxy-groups:
   - 🇮🇳 印度 07
   - 🇮🇳 印度 08
   - 🇮🇳 印度 09
+  - 🇮🇳 印度 10
 rules:
 - MATCH,PROXIES

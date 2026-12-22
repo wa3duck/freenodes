@@ -23,8 +23,19 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇮🇩 印尼 03
+  server: 87.229.48.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 04
   server: 87.229.48.8
   port: 1270
   udp: true
@@ -43,6 +54,7 @@ proxy-groups:
   - 🇮🇩 印尼 01
   - 🇮🇩 印尼 02
   - 🇮🇩 印尼 03
+  - 🇮🇩 印尼 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -51,5 +63,6 @@ proxy-groups:
   - 🇮🇩 印尼 01
   - 🇮🇩 印尼 02
   - 🇮🇩 印尼 03
+  - 🇮🇩 印尼 04
 rules:
 - MATCH,PROXIES

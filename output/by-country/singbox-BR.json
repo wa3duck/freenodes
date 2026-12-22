@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 01",
-      "server": "103.14.27.77",
+      "server": "151.245.115.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 02",
-      "server": "103.14.27.185",
+      "server": "103.14.27.77",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -56,6 +56,19 @@
     {
       "type": "vmess",
       "tag": "🇧🇷 巴西 05",
+      "server": "103.14.27.207",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 06",
       "server": "103.88.232.55",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -67,6 +80,14 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 07",
+      "server": "103.14.27.185",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -75,7 +96,9 @@
         "🇧🇷 巴西 02",
         "🇧🇷 巴西 03",
         "🇧🇷 巴西 04",
-        "🇧🇷 巴西 05"
+        "🇧🇷 巴西 05",
+        "🇧🇷 巴西 06",
+        "🇧🇷 巴西 07"
       ]
     },
     {
@@ -86,7 +109,9 @@
         "🇧🇷 巴西 02",
         "🇧🇷 巴西 03",
         "🇧🇷 巴西 04",
-        "🇧🇷 巴西 05"
+        "🇧🇷 巴西 05",
+        "🇧🇷 巴西 06",
+        "🇧🇷 巴西 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

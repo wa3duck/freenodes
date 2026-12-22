@@ -23,18 +23,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
+  client-fingerprint: chrome
 - name: 🇱🇻 拉脱维亚 03
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.16
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
 - name: 🇱🇻 拉脱维亚 04
   server: 87.82.206.6
   port: 11371
@@ -47,19 +49,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 05
-  server: 87.82.206.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇱🇻 拉脱维亚 06
   server: 87.82.206.8
   port: 1270
   udp: true
@@ -70,20 +59,16 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 07
-  server: 185.135.86.175
-  port: 9033
+- name: 🇱🇻 拉脱维亚 06
+  server: 87.82.206.17
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: UTJA57ypk2XKQpnm
-- name: 🇱🇻 拉脱维亚 08
-  server: 104.165.205.42
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
-  sni: speedtestmark.com
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
@@ -96,8 +81,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 04
   - 🇱🇻 拉脱维亚 05
   - 🇱🇻 拉脱维亚 06
-  - 🇱🇻 拉脱维亚 07
-  - 🇱🇻 拉脱维亚 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -109,7 +92,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 04
   - 🇱🇻 拉脱维亚 05
   - 🇱🇻 拉脱维亚 06
-  - 🇱🇻 拉脱维亚 07
-  - 🇱🇻 拉脱维亚 08
 rules:
 - MATCH,PROXIES
