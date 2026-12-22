@@ -22,18 +22,22 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 03",
-      "server": "47.81.145.184",
+      "server": "47.250.231.20",
       "server_port": 443,
       "method": "aes-256-cfb",
       "password": "amazonskr05"
     },
     {
-      "type": "shadowsocks",
+      "type": "trojan",
       "tag": "🇲🇾 马来西亚 04",
-      "server": "47.250.112.63",
+      "server": "47.250.84.25",
       "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
+      "password": "5931134d1cde66bf83a54acdfebe7ab2",
+      "tls": {
+        "enabled": true,
+        "server_name": "47.250.84.25",
+        "insecure": true
+      }
     },
     {
       "type": "vmess",
@@ -49,28 +53,32 @@
       }
     },
     {
-      "type": "trojan",
+      "type": "vmess",
       "tag": "🇲🇾 马来西亚 06",
-      "server": "47.250.84.25",
-      "server_port": 443,
-      "password": "5931134d1cde66bf83a54acdfebe7ab2",
-      "tls": {
-        "enabled": true,
-        "server_name": "moltbot.doctoroyy.net",
-        "insecure": true
-      }
+      "server": "47.250.135.244",
+      "server_port": 10000,
+      "uuid": "aedc66b8-99d7-4a21-8310-61870e7f870d",
+      "security": "auto"
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇲🇾 马来西亚 07",
-      "server": "47.250.231.20",
-      "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
+      "server": "47.250.135.244",
+      "server_port": 10000,
+      "uuid": "aedc66b8-99d7-4a21-8310-61870e7f870d",
+      "security": "auto"
     },
     {
       "type": "vmess",
       "tag": "🇲🇾 马来西亚 08",
+      "server": "47.250.135.244",
+      "server_port": 10000,
+      "uuid": "aedc66b8-99d7-4a21-8310-61870e7f870d",
+      "security": "auto"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 09",
       "server": "47.250.135.244",
       "server_port": 10000,
       "uuid": "aedc66b8-99d7-4a21-8310-61870e7f870d",
@@ -88,7 +96,8 @@
         "🇲🇾 马来西亚 05",
         "🇲🇾 马来西亚 06",
         "🇲🇾 马来西亚 07",
-        "🇲🇾 马来西亚 08"
+        "🇲🇾 马来西亚 08",
+        "🇲🇾 马来西亚 09"
       ]
     },
     {
@@ -102,7 +111,8 @@
         "🇲🇾 马来西亚 05",
         "🇲🇾 马来西亚 06",
         "🇲🇾 马来西亚 07",
-        "🇲🇾 马来西亚 08"
+        "🇲🇾 马来西亚 08",
+        "🇲🇾 马来西亚 09"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

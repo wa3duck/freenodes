@@ -5,81 +5,79 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇬 保加利亚 01
-  server: 213.183.63.60
-  port: 9029
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: dU3DSNS8wYPXzEKw
-- name: 🇧🇬 保加利亚 02
   server: 82.22.99.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇬 保加利亚 03
-  server: 213.183.63.60
-  port: 9061
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 4R3hUfZ2FHhDmNcP
-- name: 🇧🇬 保加利亚 04
-  server: 213.183.63.60
-  port: 9066
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 2KUaE2a8NWTvuCZ3
-- name: 🇧🇬 保加利亚 05
-  server: 213.183.63.60
-  port: 9064
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: cp8pRSUAyLhTfVWH
-- name: 🇧🇬 保加利亚 06
-  server: 213.183.63.60
-  port: 9054
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
-- name: 🇧🇬 保加利亚 07
+- name: 🇧🇬 保加利亚 02
   server: 213.183.63.60
   port: 9085
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 9ej82EKe2gq7gLAM
-- name: 🇧🇬 保加利亚 08
+- name: 🇧🇬 保加利亚 03
   server: 213.183.63.60
-  port: 9028
+  port: 9029
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 9eeJ2fwnZA5Fxgz8
-- name: 🇧🇬 保加利亚 09
+  password: dU3DSNS8wYPXzEKw
+- name: 🇧🇬 保加利亚 04
   server: 213.183.63.60
   port: 9030
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: GeregetR8cvQHzYr
-- name: 🇧🇬 保加利亚 10
-  server: 82.22.99.7
-  port: 52014
+- name: 🇧🇬 保加利亚 05
+  server: 213.183.63.60
+  port: 9028
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: ss
+  cipher: aes-256-cfb
+  password: 9eeJ2fwnZA5Fxgz8
+- name: 🇧🇬 保加利亚 06
+  server: 213.183.63.60
+  port: 9064
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: cp8pRSUAyLhTfVWH
+- name: 🇧🇬 保加利亚 07
+  server: 213.183.63.60
+  port: 9049
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: PRBf4BS2HvJqtWxY
+- name: 🇧🇬 保加利亚 08
+  server: 213.183.63.60
+  port: 9061
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 4R3hUfZ2FHhDmNcP
+- name: 🇧🇬 保加利亚 09
+  server: 213.183.63.60
+  port: 9066
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 2KUaE2a8NWTvuCZ3
+- name: 🇧🇬 保加利亚 10
+  server: 82.22.99.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇧🇬 保加利亚 11
   server: 82.22.99.6
   port: 11371
@@ -92,7 +90,20 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇬 保加利亚 12
-  server: 82.22.99.15
+  server: 82.22.99.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇧🇬 保加利亚 13
+  server: leviko-bg2234.shopingggg.ir
   port: 11371
   udp: true
   type: vmess
@@ -102,7 +113,31 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇬 保加利亚 13
+- name: 🇧🇬 保加利亚 14
+  server: 82.22.99.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇬 保加利亚 15
+  server: 195.123.226.21
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+    short-id: 77bb0d07bddbc832
+  servername: gateway.icloud.com
+  client-fingerprint: random
+- name: 🇧🇬 保加利亚 16
   server: 195.123.227.30
   port: 4443
   udp: true
@@ -115,18 +150,18 @@ proxies:
     short-id: c12684306c7cd4ec
   servername: www.chatgpt.com
   client-fingerprint: chrome
-- name: 🇧🇬 保加利亚 14
-  server: 195.123.226.21
+- name: 🇧🇬 保加利亚 17
+  server: 185.215.247.166
   port: 443
   udp: true
   type: vless
-  uuid: 6589c320-db68-43cd-a273-b46299bab355
+  uuid: fa84ac51-da15-41d3-846f-7a89b92332e9
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
-    short-id: 77bb0d07bddbc832
-  servername: gateway.icloud.com
+    public-key: YmHjZINwVCcN7d_OmNrppS_zK3s_VF25XwcEml-z6Fs
+    short-id: 6a8b59d74c19a6bf
+  servername: www.yahoo.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -147,6 +182,9 @@ proxy-groups:
   - 🇧🇬 保加利亚 12
   - 🇧🇬 保加利亚 13
   - 🇧🇬 保加利亚 14
+  - 🇧🇬 保加利亚 15
+  - 🇧🇬 保加利亚 16
+  - 🇧🇬 保加利亚 17
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -166,5 +204,8 @@ proxy-groups:
   - 🇧🇬 保加利亚 12
   - 🇧🇬 保加利亚 13
   - 🇧🇬 保加利亚 14
+  - 🇧🇬 保加利亚 15
+  - 🇧🇬 保加利亚 16
+  - 🇧🇬 保加利亚 17
 rules:
 - MATCH,PROXIES

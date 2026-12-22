@@ -5,34 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 巴西 01
-  server: 151.245.115.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 02
   server: 103.14.27.77
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 03
-  server: 151.245.115.7
-  port: 52014
+- name: 🇧🇷 巴西 02
+  server: 151.245.115.18
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 03
+  server: 103.14.27.185
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 04
-  server: 151.245.115.8
+  server: 103.88.232.55
   port: 1270
   udp: true
   type: vmess
@@ -54,7 +48,20 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 06
-  server: 103.88.232.55
+  server: 151.245.115.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇧🇷 巴西 07
+  server: 151.245.115.8
   port: 1270
   udp: true
   type: vmess
@@ -64,13 +71,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇷 巴西 07
-  server: 103.14.27.185
-  port: 19999
+- name: 🇧🇷 巴西 08
+  server: 152.175.12.244
+  port: 55619
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: trojan
+  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
+  sni: www.biliimg.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,6 +91,7 @@ proxy-groups:
   - 🇧🇷 巴西 05
   - 🇧🇷 巴西 06
   - 🇧🇷 巴西 07
+  - 🇧🇷 巴西 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -95,5 +104,6 @@ proxy-groups:
   - 🇧🇷 巴西 05
   - 🇧🇷 巴西 06
   - 🇧🇷 巴西 07
+  - 🇧🇷 巴西 08
 rules:
 - MATCH,PROXIES
