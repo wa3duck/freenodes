@@ -6,6 +6,14 @@
     {
       "type": "shadowsocks",
       "tag": "🇵🇭 菲律宾 01",
+      "server": "217.119.143.11",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇭 菲律宾 02",
       "server": "217.119.143.20",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -13,7 +21,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇭 菲律宾 02",
+      "tag": "🇵🇭 菲律宾 03",
       "server": "217.119.143.9",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -34,9 +42,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇵🇭 菲律宾 03",
-      "server": "217.119.143.8",
-      "server_port": 11371,
+      "tag": "🇵🇭 菲律宾 04",
+      "server": "217.119.143.10",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -47,7 +55,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇭 菲律宾 04",
+      "tag": "🇵🇭 菲律宾 05",
       "server": "217.119.143.18",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -67,6 +75,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇵🇭 菲律宾 06",
+      "server": "217.119.143.8",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -74,7 +95,9 @@
         "🇵🇭 菲律宾 01",
         "🇵🇭 菲律宾 02",
         "🇵🇭 菲律宾 03",
-        "🇵🇭 菲律宾 04"
+        "🇵🇭 菲律宾 04",
+        "🇵🇭 菲律宾 05",
+        "🇵🇭 菲律宾 06"
       ]
     },
     {
@@ -84,7 +107,9 @@
         "🇵🇭 菲律宾 01",
         "🇵🇭 菲律宾 02",
         "🇵🇭 菲律宾 03",
-        "🇵🇭 菲律宾 04"
+        "🇵🇭 菲律宾 04",
+        "🇵🇭 菲律宾 05",
+        "🇵🇭 菲律宾 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

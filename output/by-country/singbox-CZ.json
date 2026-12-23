@@ -20,8 +20,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇨🇿 捷克 03",
+      "server": "91.146.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 04",
       "server": "91.146.124.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -41,39 +54,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇨🇿 捷克 04",
-      "server": "91.146.124.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇿 捷克 05",
-      "server": "189.74.118.19",
-      "server_port": 443,
-      "uuid": "7b874035-5cb5-4942-9998-5789ff17462e",
-      "tls": {
-        "enabled": true,
-        "server_name": "api.visteno.site",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "r7Kp4mN9tQ2v"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -81,8 +61,7 @@
         "🇨🇿 捷克 01",
         "🇨🇿 捷克 02",
         "🇨🇿 捷克 03",
-        "🇨🇿 捷克 04",
-        "🇨🇿 捷克 05"
+        "🇨🇿 捷克 04"
       ]
     },
     {
@@ -92,8 +71,7 @@
         "🇨🇿 捷克 01",
         "🇨🇿 捷克 02",
         "🇨🇿 捷克 03",
-        "🇨🇿 捷克 04",
-        "🇨🇿 捷克 05"
+        "🇨🇿 捷克 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

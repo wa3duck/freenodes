@@ -12,26 +12,32 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 02
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇦🇪 阿联酋 03
+  server: uae.unixzone.us
+  port: 22573
+  udp: true
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 04
   server: 151.241.19.29
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 03
-  server: 151.245.213.121
-  port: 443
-  udp: true
-  type: vless
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  servername: anytype.io
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 04
+- name: 🇦🇪 阿联酋 05
   server: 31.59.169.9
   port: 8443
   udp: true
@@ -44,25 +50,6 @@ proxies:
     short-id: 7f3a9c1e5b8d2460
   servername: de1.seliora.ru
   client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 05
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  type: trojan
-  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇦🇪 阿联酋 06
-  server: 84.235.244.108
-  port: 22573
-  udp: true
-  type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,7 +60,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 03
   - 🇦🇪 阿联酋 04
   - 🇦🇪 阿联酋 05
-  - 🇦🇪 阿联酋 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -84,6 +70,5 @@ proxy-groups:
   - 🇦🇪 阿联酋 03
   - 🇦🇪 阿联酋 04
   - 🇦🇪 阿联酋 05
-  - 🇦🇪 阿联酋 06
 rules:
 - MATCH,PROXIES

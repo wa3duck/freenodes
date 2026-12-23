@@ -14,7 +14,7 @@
     {
       "type": "vless",
       "tag": "🇨🇴 哥伦比亚 02",
-      "server": "78.105.114.16",
+      "server": "78.105.114.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -48,7 +48,7 @@
     {
       "type": "vless",
       "tag": "🇨🇴 哥伦比亚 04",
-      "server": "78.105.114.7",
+      "server": "78.105.114.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -67,6 +67,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇨🇴 哥伦比亚 05",
+      "server": "78.105.114.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -74,7 +87,8 @@
         "🇨🇴 哥伦比亚 01",
         "🇨🇴 哥伦比亚 02",
         "🇨🇴 哥伦比亚 03",
-        "🇨🇴 哥伦比亚 04"
+        "🇨🇴 哥伦比亚 04",
+        "🇨🇴 哥伦比亚 05"
       ]
     },
     {
@@ -84,7 +98,8 @@
         "🇨🇴 哥伦比亚 01",
         "🇨🇴 哥伦比亚 02",
         "🇨🇴 哥伦比亚 03",
-        "🇨🇴 哥伦比亚 04"
+        "🇨🇴 哥伦比亚 04",
+        "🇨🇴 哥伦比亚 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

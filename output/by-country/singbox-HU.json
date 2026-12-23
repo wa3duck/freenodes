@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -25,8 +25,21 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇭🇺 匈牙利 02",
+      "server": "87.229.35.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇺 匈牙利 03",
       "server": "87.229.35.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -47,8 +60,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇭🇺 匈牙利 03",
-      "server": "87.229.35.17",
+      "tag": "🇭🇺 匈牙利 04",
+      "server": "87.229.35.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -60,8 +73,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇭🇺 匈牙利 04",
-      "server": "87.229.35.8",
+      "tag": "🇭🇺 匈牙利 05",
+      "server": "212.11.29.35",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -79,7 +92,8 @@
         "🇭🇺 匈牙利 01",
         "🇭🇺 匈牙利 02",
         "🇭🇺 匈牙利 03",
-        "🇭🇺 匈牙利 04"
+        "🇭🇺 匈牙利 04",
+        "🇭🇺 匈牙利 05"
       ]
     },
     {
@@ -89,7 +103,8 @@
         "🇭🇺 匈牙利 01",
         "🇭🇺 匈牙利 02",
         "🇭🇺 匈牙利 03",
-        "🇭🇺 匈牙利 04"
+        "🇭🇺 匈牙利 04",
+        "🇭🇺 匈牙利 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

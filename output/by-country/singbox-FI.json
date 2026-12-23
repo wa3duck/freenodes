@@ -12,16 +12,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇫🇮 芬兰 02",
-      "server": "213.176.92.148",
-      "server_port": 40647,
-      "method": "aes-256-gcm",
-      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
-    },
-    {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 03",
+      "tag": "🇫🇮 芬兰 02",
       "server": "107.149.35.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -42,6 +34,19 @@
     },
     {
       "type": "vmess",
+      "tag": "🇫🇮 芬兰 03",
+      "server": "107.149.35.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "🇫🇮 芬兰 04",
       "server": "107.149.35.17",
       "server_port": 1270,
@@ -54,21 +59,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇫🇮 芬兰 05",
-      "server": "107.149.35.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 06",
+      "tag": "🇫🇮 芬兰 05",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -89,7 +81,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇫🇮 芬兰 07",
+      "tag": "🇫🇮 芬兰 06",
       "server": "107.149.35.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -98,6 +90,18 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇮 芬兰 07",
+      "server": "6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir",
+      "server_port": 4075,
+      "password": "mI7wiFfe88IJluAcsjrTeA",
+      "tls": {
+        "enabled": true,
+        "server_name": "6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir",
+        "insecure": true
       }
     },
     {
