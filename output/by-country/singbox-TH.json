@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 01",
-      "server": "82.110.49.7",
+      "server": "82.110.49.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -27,7 +27,7 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 02",
-      "server": "82.110.49.16",
+      "server": "82.110.49.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -48,8 +48,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇭 泰国 03",
-      "server": "82.110.49.17",
-      "server_port": 1270,
+      "server": "82.110.49.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -61,8 +61,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇭 泰国 04",
-      "server": "82.110.49.15",
-      "server_port": 11371,
+      "server": "82.110.49.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -90,34 +90,6 @@
       "tag": "🇹🇭 泰国 06",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
-      "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
-      "transport": {
-        "type": "ws",
-        "path": "/ggf",
-        "headers": {
-          "Host": "dz1wsoabehhmc.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 07",
-      "server": "13.249.74.88",
-      "server_port": 80,
-      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
-      "transport": {
-        "type": "ws",
-        "path": "/put",
-        "headers": {
-          "Host": "ds6fb3q8fg3nh.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 08",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
       "uuid": "32fd1872-8ab2-44b8-ea16-183924347c12",
       "transport": {
         "type": "ws",
@@ -128,8 +100,22 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 07",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
+      "transport": {
+        "type": "ws",
+        "path": "/ggf",
+        "headers": {
+          "Host": "dz1wsoabehhmc.cloudfront.net"
+        }
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇹🇭 泰国 09",
+      "tag": "🇹🇭 泰国 08",
       "server": "8.213.195.38",
       "server_port": 31674,
       "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
@@ -151,8 +137,7 @@
         "🇹🇭 泰国 05",
         "🇹🇭 泰国 06",
         "🇹🇭 泰国 07",
-        "🇹🇭 泰国 08",
-        "🇹🇭 泰国 09"
+        "🇹🇭 泰国 08"
       ]
     },
     {
@@ -166,8 +151,7 @@
         "🇹🇭 泰国 05",
         "🇹🇭 泰国 06",
         "🇹🇭 泰国 07",
-        "🇹🇭 泰国 08",
-        "🇹🇭 泰国 09"
+        "🇹🇭 泰国 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

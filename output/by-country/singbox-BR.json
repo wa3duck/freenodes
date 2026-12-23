@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 01",
-      "server": "103.14.27.185",
+      "server": "103.14.27.77",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 02",
-      "server": "151.245.115.18",
+      "server": "103.14.27.185",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,23 +22,18 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 03",
-      "server": "103.14.27.77",
+      "server": "151.245.115.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇧🇷 巴西 04",
-      "server": "151.245.115.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "103.14.27.239",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
@@ -88,6 +83,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 08",
+      "server": "151.245.115.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -98,7 +106,8 @@
         "🇧🇷 巴西 04",
         "🇧🇷 巴西 05",
         "🇧🇷 巴西 06",
-        "🇧🇷 巴西 07"
+        "🇧🇷 巴西 07",
+        "🇧🇷 巴西 08"
       ]
     },
     {
@@ -111,7 +120,8 @@
         "🇧🇷 巴西 04",
         "🇧🇷 巴西 05",
         "🇧🇷 巴西 06",
-        "🇧🇷 巴西 07"
+        "🇧🇷 巴西 07",
+        "🇧🇷 巴西 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
