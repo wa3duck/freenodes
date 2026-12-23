@@ -19,17 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇮 芬兰 03
-  server: 107.149.35.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 04
   server: 107.149.35.16
   port: 52014
   udp: true
@@ -41,7 +30,18 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 04
+  server: 107.149.35.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇮 芬兰 05
   server: 107.149.35.6
   port: 11371
@@ -54,25 +54,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇮 芬兰 06
-  server: 92.42.102.225
-  port: 443
-  udp: true
-  type: hysteria2
-  password: f6808c61-2b23-4285-aec6-9bb2f74dc6dd
-  sni: fn.acekai.ru
-  skip-cert-verify: true
-- name: 🇫🇮 芬兰 07
-  server: 107.149.35.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 08
   server: 79.182.72.118
   port: 443
   udp: true
@@ -84,7 +65,7 @@ proxies:
     short-id: 145200d3c7a89bb8
   servername: 52ca57t.fi25.corvelin.icu
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 09
+- name: 🇫🇮 芬兰 07
   server: 77.83.247.149
   port: 443
   udp: true
@@ -97,6 +78,25 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇫🇮 芬兰 08
+  server: 107.149.35.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 09
+  server: 92.42.102.225
+  port: 443
+  udp: true
+  type: hysteria2
+  password: f6808c61-2b23-4285-aec6-9bb2f74dc6dd
+  sni: fn.acekai.ru
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select

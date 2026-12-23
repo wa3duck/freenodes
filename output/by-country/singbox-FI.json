@@ -20,21 +20,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
-      "tag": "🇫🇮 芬兰 03",
-      "server": "107.149.35.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 04",
+      "tag": "🇫🇮 芬兰 03",
       "server": "107.149.35.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -44,13 +31,26 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇮 芬兰 04",
+      "server": "107.149.35.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -67,36 +67,8 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇫🇮 芬兰 06",
-      "server": "92.42.102.225",
-      "server_port": 443,
-      "password": "f6808c61-2b23-4285-aec6-9bb2f74dc6dd",
-      "tls": {
-        "enabled": true,
-        "server_name": "fn.acekai.ru",
-        "insecure": true,
-        "alpn": [
-          "h3"
-        ]
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇮 芬兰 07",
-      "server": "107.149.35.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 08",
+      "tag": "🇫🇮 芬兰 06",
       "server": "79.182.72.118",
       "server_port": 443,
       "uuid": "5a193882-3672-41cc-aef9-bb69bf6fa353",
@@ -116,7 +88,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 09",
+      "tag": "🇫🇮 芬兰 07",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -133,6 +105,31 @@
           "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
           "short_id": "1b430b2d"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇮 芬兰 08",
+      "server": "107.149.35.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇫🇮 芬兰 09",
+      "server": "92.42.102.225",
+      "server_port": 443,
+      "password": "f6808c61-2b23-4285-aec6-9bb2f74dc6dd",
+      "tls": {
+        "enabled": true,
+        "server_name": "fn.acekai.ru",
+        "insecure": true
       }
     },
     {

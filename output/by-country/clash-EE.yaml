@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 01
-  server: 158.173.197.18
+  server: 158.173.197.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇪 爱沙尼亚 02
-  server: 158.173.197.9
+  server: 158.173.197.18
   port: 19999
   udp: true
   type: ss
@@ -45,17 +45,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 05
-  server: 158.173.197.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 06
   server: 158.173.197.15
   port: 11371
   udp: true
@@ -66,7 +55,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 06
+  server: 158.173.197.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 07
+  server: 158.173.197.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 08
   server: 2.27.243.120
   port: 443
   udp: true
@@ -81,17 +92,6 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: 🇪🇪 爱沙尼亚 08
-  server: 158.173.197.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 09
   server: 5.253.176.70
   port: 19999

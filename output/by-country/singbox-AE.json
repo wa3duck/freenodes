@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 01",
-      "server": "151.241.19.36",
+      "server": "151.241.19.29",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 02",
-      "server": "151.241.19.29",
+      "server": "151.241.19.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,6 +22,83 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 03",
+      "server": "151.245.213.121",
+      "server_port": 443,
+      "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "anytype.io",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
+          "short_id": "eb3f70d5c2adb308"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 04",
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 05",
+      "server": "uae.unixzone.us",
+      "server_port": 22573,
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇦🇪 阿联酋 06",
+      "server": "152.175.12.244",
+      "server_port": 55619,
+      "password": "0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 07",
+      "server": "31.58.191.140",
+      "server_port": 8443,
+      "uuid": "ddba5bcc-f901-4188-bdb1-a1e725463763",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws.amazon.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc",
+          "short_id": "75add29ad308a69f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 08",
       "server": "31.59.169.9",
       "server_port": 8443,
       "uuid": "5b422ca3-79c1-489e-bf54-f9cfa937749d",
@@ -41,32 +118,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 04",
-      "server": "95.174.68.188",
-      "server_port": 14430,
-      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "95.174.68.188"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇦🇪 阿联酋 05",
-      "server": "152.175.12.244",
-      "server_port": 55619,
-      "password": "0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -75,7 +126,10 @@
         "🇦🇪 阿联酋 02",
         "🇦🇪 阿联酋 03",
         "🇦🇪 阿联酋 04",
-        "🇦🇪 阿联酋 05"
+        "🇦🇪 阿联酋 05",
+        "🇦🇪 阿联酋 06",
+        "🇦🇪 阿联酋 07",
+        "🇦🇪 阿联酋 08"
       ]
     },
     {
@@ -86,7 +140,10 @@
         "🇦🇪 阿联酋 02",
         "🇦🇪 阿联酋 03",
         "🇦🇪 阿联酋 04",
-        "🇦🇪 阿联酋 05"
+        "🇦🇪 阿联酋 05",
+        "🇦🇪 阿联酋 06",
+        "🇦🇪 阿联酋 07",
+        "🇦🇪 阿联酋 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

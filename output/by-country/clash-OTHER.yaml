@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 01
-  server: 104.19.250.20
+  server: 104.25.0.1
   port: 8443
   udp: true
   type: vmess
@@ -21,21 +21,19 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 02
-  server: 104.19.250.20
-  port: 8443
+  server: 172.67.159.162
+  port: 443
   udp: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
   tls: true
-  servername: v2ray1.dozapp.xyz
+  servername: abibas.nl.eu.org
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /l33tLhx0SFASG4l9FERJ1g
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: abibas.nl.eu.org
 proxy-groups:
 - name: PROXIES
   type: select

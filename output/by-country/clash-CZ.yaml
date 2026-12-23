@@ -5,20 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 01
-  server: 91.146.124.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇿 捷克 02
   server: 152.233.16.130
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇿 捷克 02
+  server: 91.146.124.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇿 捷克 03
+  server: 91.146.124.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇿 捷克 04
   server: 91.146.124.16
   port: 52014
   udp: true
@@ -31,17 +42,14 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇿 捷克 04
-  server: 91.146.124.8
-  port: 1270
+- name: 🇨🇿 捷克 05
+  server: dad711b3142c029c8dafed1a.excloud.fun
+  port: 25002
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: hysteria2
+  password: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+  sni: dad711b3142c029c8dafed1a.excloud.fun
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,6 +59,7 @@ proxy-groups:
   - 🇨🇿 捷克 02
   - 🇨🇿 捷克 03
   - 🇨🇿 捷克 04
+  - 🇨🇿 捷克 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,5 +69,6 @@ proxy-groups:
   - 🇨🇿 捷克 02
   - 🇨🇿 捷克 03
   - 🇨🇿 捷克 04
+  - 🇨🇿 捷克 05
 rules:
 - MATCH,PROXIES
