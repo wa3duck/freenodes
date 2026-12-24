@@ -12,14 +12,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇹 葡萄牙 02
-  server: 185.222.203.9
+  server: 185.222.203.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇹 葡萄牙 03
-  server: 185.222.203.17
+  server: 185.222.203.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇹 葡萄牙 04
+  server: 185.222.203.8
   port: 1270
   udp: true
   type: vmess
@@ -29,7 +36,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇹 葡萄牙 04
+- name: 🇵🇹 葡萄牙 05
   server: 185.222.203.16
   port: 52014
   udp: true
@@ -42,7 +49,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇵🇹 葡萄牙 05
+- name: 🇵🇹 葡萄牙 06
   server: 185.222.203.6
   port: 11371
   udp: true
@@ -53,8 +60,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇹 葡萄牙 06
-  server: 185.222.203.8
+- name: 🇵🇹 葡萄牙 07
+  server: 185.222.203.17
   port: 1270
   udp: true
   type: vmess
@@ -64,13 +71,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇹 葡萄牙 07
-  server: 185.222.203.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select

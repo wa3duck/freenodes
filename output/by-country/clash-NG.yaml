@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇬 尼日利亚 01
-  server: 31.57.98.18
+  server: 31.57.98.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇬 尼日利亚 02
-  server: 31.57.98.9
+  server: 31.57.98.18
   port: 19999
   udp: true
   type: ss
@@ -29,22 +29,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇬 尼日利亚 04
-  server: sclass-01.catcat321.com
-  port: 20103
-  udp: true
-  type: trojan
-  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
-  sni: sclass-01.catcat321.com
-  skip-cert-verify: true
-- name: 🇳🇬 尼日利亚 05
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  type: trojan
-  password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
-  sni: www.biliimg.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,8 +37,6 @@ proxy-groups:
   - 🇳🇬 尼日利亚 01
   - 🇳🇬 尼日利亚 02
   - 🇳🇬 尼日利亚 03
-  - 🇳🇬 尼日利亚 04
-  - 🇳🇬 尼日利亚 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -63,7 +45,5 @@ proxy-groups:
   - 🇳🇬 尼日利亚 01
   - 🇳🇬 尼日利亚 02
   - 🇳🇬 尼日利亚 03
-  - 🇳🇬 尼日利亚 04
-  - 🇳🇬 尼日利亚 05
 rules:
 - MATCH,PROXIES
