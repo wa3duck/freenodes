@@ -5,18 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 01
-  server: 82.110.49.7
-  port: 52014
+  server: 82.110.49.17
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇹🇭 泰国 02
   server: 82.110.49.16
   port: 52014
@@ -42,27 +40,29 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 04
-  server: 82.110.49.17
-  port: 1270
+  server: 8.213.195.38
+  port: 31674
   udp: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
   alterId: 0
   cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇭 泰国 05
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   network: ws
   ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
+    path: /111
+- name: 🇹🇭 泰国 05
+  server: 82.110.49.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇹🇭 泰国 06
   server: aisplay.ais.co.th
   port: 80
@@ -79,23 +79,12 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   network: ws
   ws-opts:
-    path: /yay
+    path: /ggf
     headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 08
-  server: 8.213.195.38
-  port: 31674
-  udp: true
-  type: vmess
-  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /111
+      Host: dz1wsoabehhmc.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -108,7 +97,6 @@ proxy-groups:
   - 🇹🇭 泰国 05
   - 🇹🇭 泰国 06
   - 🇹🇭 泰国 07
-  - 🇹🇭 泰国 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -121,6 +109,5 @@ proxy-groups:
   - 🇹🇭 泰国 05
   - 🇹🇭 泰国 06
   - 🇹🇭 泰国 07
-  - 🇹🇭 泰国 08
 rules:
 - MATCH,PROXIES

@@ -51,7 +51,7 @@
     {
       "type": "vless",
       "tag": "🇮🇱 以色列 05",
-      "server": "79.176.255.7",
+      "server": "79.176.255.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -96,6 +96,40 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇮🇱 以色列 08",
+      "server": "79.176.255.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇱 以色列 09",
+      "server": "79.176.255.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -106,7 +140,9 @@
         "🇮🇱 以色列 04",
         "🇮🇱 以色列 05",
         "🇮🇱 以色列 06",
-        "🇮🇱 以色列 07"
+        "🇮🇱 以色列 07",
+        "🇮🇱 以色列 08",
+        "🇮🇱 以色列 09"
       ]
     },
     {
@@ -119,7 +155,9 @@
         "🇮🇱 以色列 04",
         "🇮🇱 以色列 05",
         "🇮🇱 以色列 06",
-        "🇮🇱 以色列 07"
+        "🇮🇱 以色列 07",
+        "🇮🇱 以色列 08",
+        "🇮🇱 以色列 09"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

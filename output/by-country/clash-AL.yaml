@@ -1,0 +1,47 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇦🇱 AL 01
+  server: 177.202.118.142
+  port: 3385
+  udp: true
+  type: vless
+  uuid: fbd09cea-2ca6-43cf-86dd-34ccc647df62
+  tls: true
+  servername: al1-vk5.wcloud.su
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇦🇱 AL 02
+  server: 151.123.187.193
+  port: 443
+  udp: true
+  type: vless
+  uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
+  servername: al03.importmsk.org
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇦🇱 AL 01
+  - 🇦🇱 AL 02
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇦🇱 AL 01
+  - 🇦🇱 AL 02
+rules:
+- MATCH,PROXIES
