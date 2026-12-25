@@ -5,21 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 01
-  server: 151.245.149.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇪 爱尔兰 02
   server: 151.245.149.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇪 爱尔兰 02
+  server: 151.245.149.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇪 爱尔兰 03
-  server: 151.245.149.16
+  server: 151.245.149.7
   port: 52014
   udp: true
   type: vless
@@ -32,28 +32,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇮🇪 爱尔兰 04
-  server: 151.245.149.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 05
-  server: 151.245.149.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 06
   server: 3.248.159.87
   port: 443
   udp: true
@@ -66,83 +44,20 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=y9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji
-- name: 🇮🇪 爱尔兰 07
-  server: aws50-3e74.ir-learn.com
-  port: 443
+- name: 🇮🇪 爱尔兰 05
+  server: 151.245.149.16
+  port: 52014
   udp: true
   type: vless
-  uuid: 23edfcca-b804-4fbf-a284-f54ca645192c
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: aws50-3e74.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai
-- name: 🇮🇪 爱尔兰 08
-  server: aws4873-91dd.ir-learn.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 50dbb011-4bed-4354-b657-eb464aea0a05
-  tls: true
-  servername: aws4873-91dd.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=qsjvsuzh7tr36o8vl73a4fd8s5el137j6j78n5e04ii7rkfuzq68npefs7w12gzx
-- name: 🇮🇪 爱尔兰 09
-  server: 18.171.108.153
-  port: 443
-  udp: true
-  type: vless
-  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
-  tls: true
-  servername: aws13-e282.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
-- name: 🇮🇪 爱尔兰 10
-  server: 149.34.243.244
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 11
-  server: 40.180.36.153
-  port: 443
-  udp: true
-  type: vless
-  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
-  tls: true
-  servername: aws32-6220.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
-- name: 🇮🇪 爱尔兰 12
-  server: 51.24.71.12
-  port: 443
-  udp: true
-  type: vless
-  uuid: 576e7234-470e-4fef-b094-6d1ddad49d35
-  tls: true
-  servername: aws49-1d3e.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo
-- name: 🇮🇪 爱尔兰 13
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇪 爱尔兰 06
   server: 63.33.112.153
   port: 443
   udp: true
@@ -155,33 +70,7 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
-- name: 🇮🇪 爱尔兰 14
-  server: 51.24.252.205
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
-  tls: true
-  servername: aws94-bffb.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
-- name: 🇮🇪 爱尔兰 15
-  server: aws5.ir-learn.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
-  tls: true
-  servername: aws5.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=65sef1es23f4ef1s6ef4se3f1se5f4s569663639526
-- name: 🇮🇪 爱尔兰 16
+- name: 🇮🇪 爱尔兰 07
   server: 151.245.149.8
   port: 1270
   udp: true
@@ -192,20 +81,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 17
-  server: 13.43.127.179
+- name: 🇮🇪 爱尔兰 08
+  server: 40.180.36.153
   port: 443
   udp: true
   type: vless
-  uuid: 3485b061-a6ce-4e8a-b5ed-f272a69abc9e
+  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
   tls: true
-  servername: aws85-91fd.ir-learn.com
+  servername: aws32-6220.ir-learn.com
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /Cpanel/Api/Logs/key=0u4tugjd01vutcd952229qqsf1wjg5silmgg1nkwt7mntb487h07lffgd9dflrbn
-- name: 🇮🇪 爱尔兰 18
+    path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
+- name: 🇮🇪 爱尔兰 09
   server: 52.210.159.34
   port: 443
   udp: true
@@ -218,19 +107,106 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=s6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg
-- name: 🇮🇪 爱尔兰 19
-  server: 151.245.149.7
-  port: 52014
+- name: 🇮🇪 爱尔兰 10
+  server: 51.24.71.12
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  uuid: 576e7234-470e-4fef-b094-6d1ddad49d35
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
+  servername: aws49-1d3e.ir-learn.com
+  skip-cert-verify: false
   client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo
+- name: 🇮🇪 爱尔兰 11
+  server: 149.34.243.244
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 12
+  server: 54.77.118.105
+  port: 443
+  udp: true
+  type: vless
+  uuid: 23edfcca-b804-4fbf-a284-f54ca645192c
+  tls: true
+  servername: aws50-3e74.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai
+- name: 🇮🇪 爱尔兰 13
+  server: 151.245.149.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 14
+  server: 18.169.111.171
+  port: 443
+  udp: true
+  type: vless
+  uuid: 50dbb011-4bed-4354-b657-eb464aea0a05
+  tls: true
+  servername: aws4873-91dd.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=qsjvsuzh7tr36o8vl73a4fd8s5el137j6j78n5e04ii7rkfuzq68npefs7w12gzx
+- name: 🇮🇪 爱尔兰 15
+  server: aws23-5f99.ir-learn.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  tls: true
+  servername: aws23-5f99.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+- name: 🇮🇪 爱尔兰 16
+  server: aws13-e282.ir-learn.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+  tls: true
+  servername: aws13-e282.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
+- name: 🇮🇪 爱尔兰 17
+  server: 51.24.252.205
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
+  tls: true
+  servername: aws94-bffb.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
 proxy-groups:
 - name: PROXIES
   type: select
@@ -253,8 +229,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 15
   - 🇮🇪 爱尔兰 16
   - 🇮🇪 爱尔兰 17
-  - 🇮🇪 爱尔兰 18
-  - 🇮🇪 爱尔兰 19
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -277,7 +251,5 @@ proxy-groups:
   - 🇮🇪 爱尔兰 15
   - 🇮🇪 爱尔兰 16
   - 🇮🇪 爱尔兰 17
-  - 🇮🇪 爱尔兰 18
-  - 🇮🇪 爱尔兰 19
 rules:
 - MATCH,PROXIES

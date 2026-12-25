@@ -23,30 +23,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇱🇺 卢森堡 03
-  server: 158.173.198.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 04
-  server: 158.173.198.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 05
   server: 158.173.198.16
   port: 52014
   udp: true
@@ -58,10 +36,32 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇱🇺 卢森堡 06
+  client-fingerprint: ''
+- name: 🇱🇺 卢森堡 04
   server: 158.173.198.15
   port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 05
+  server: 158.173.198.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 06
+  server: 158.173.198.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -95,19 +95,6 @@ proxies:
     path: /l33tLhx0SFASG4l9FERJ1g
     headers:
       Host: abibas.nl.eu.org
-- name: 🇱🇺 卢森堡 09
-  server: 94.183.234.245
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-    short-id: 7f1e29593aa94ad1
-  servername: www.bing.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -121,7 +108,6 @@ proxy-groups:
   - 🇱🇺 卢森堡 06
   - 🇱🇺 卢森堡 07
   - 🇱🇺 卢森堡 08
-  - 🇱🇺 卢森堡 09
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -135,6 +121,5 @@ proxy-groups:
   - 🇱🇺 卢森堡 06
   - 🇱🇺 卢森堡 07
   - 🇱🇺 卢森堡 08
-  - 🇱🇺 卢森堡 09
 rules:
 - MATCH,PROXIES

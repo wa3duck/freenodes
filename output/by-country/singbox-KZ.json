@@ -4,24 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇿 哈萨克斯坦 01",
-      "server": "5.180.52.135",
-      "server_port": 443,
-      "uuid": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "kz1.yndx-game.com",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+      "server": "38.107.234.57",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/"
       }
     },
     {
@@ -46,12 +37,34 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 03",
+      "server": "5.180.52.135",
+      "server_port": 443,
+      "uuid": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "kz1.yndx-game.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇰🇿 哈萨克斯坦 01",
-        "🇰🇿 哈萨克斯坦 02"
+        "🇰🇿 哈萨克斯坦 02",
+        "🇰🇿 哈萨克斯坦 03"
       ]
     },
     {
@@ -59,7 +72,8 @@
       "tag": "auto",
       "outbounds": [
         "🇰🇿 哈萨克斯坦 01",
-        "🇰🇿 哈萨克斯坦 02"
+        "🇰🇿 哈萨克斯坦 02",
+        "🇰🇿 哈萨克斯坦 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -31,7 +31,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -43,32 +43,6 @@
     {
       "type": "vmess",
       "tag": "🇹🇲 TM 04",
-      "server": "212.60.154.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇲 TM 05",
-      "server": "212.60.154.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇲 TM 06",
       "server": "212.60.154.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -81,7 +55,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇲 TM 07",
+      "tag": "🇹🇲 TM 05",
       "server": "212.60.154.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -101,6 +75,45 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇹🇲 TM 06",
+      "server": "212.60.154.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇲 TM 07",
+      "server": "212.60.154.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇲 TM 08",
+      "server": "212.60.154.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -111,7 +124,8 @@
         "🇹🇲 TM 04",
         "🇹🇲 TM 05",
         "🇹🇲 TM 06",
-        "🇹🇲 TM 07"
+        "🇹🇲 TM 07",
+        "🇹🇲 TM 08"
       ]
     },
     {
@@ -124,7 +138,8 @@
         "🇹🇲 TM 04",
         "🇹🇲 TM 05",
         "🇹🇲 TM 06",
-        "🇹🇲 TM 07"
+        "🇹🇲 TM 07",
+        "🇹🇲 TM 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
