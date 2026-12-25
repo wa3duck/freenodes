@@ -5,31 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇬 尼日利亚 01
-  server: 31.57.98.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇬 尼日利亚 02
   server: 31.57.98.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇬 尼日利亚 03
-  server: 31.57.98.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇬 尼日利亚 04
+- name: 🇳🇬 尼日利亚 02
   server: 31.57.98.15
   port: 11371
   udp: true
@@ -40,7 +22,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇬 尼日利亚 05
+- name: 🇳🇬 尼日利亚 03
+  server: 31.57.98.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇬 尼日利亚 04
   server: 31.57.98.7
   port: 52014
   udp: true
@@ -62,7 +51,6 @@ proxy-groups:
   - 🇳🇬 尼日利亚 02
   - 🇳🇬 尼日利亚 03
   - 🇳🇬 尼日利亚 04
-  - 🇳🇬 尼日利亚 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -72,6 +60,5 @@ proxy-groups:
   - 🇳🇬 尼日利亚 02
   - 🇳🇬 尼日利亚 03
   - 🇳🇬 尼日利亚 04
-  - 🇳🇬 尼日利亚 05
 rules:
 - MATCH,PROXIES

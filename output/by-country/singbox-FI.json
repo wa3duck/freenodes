@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇫🇮 芬兰 01",
-      "server": "107.149.35.18",
+      "server": "107.149.35.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,22 +14,14 @@
     {
       "type": "shadowsocks",
       "tag": "🇫🇮 芬兰 02",
-      "server": "65.109.214.14",
-      "server_port": 3036,
-      "method": "chacha20-ietf-poly1305",
-      "password": "oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇮 芬兰 03",
-      "server": "213.176.92.148",
-      "server_port": 40647,
+      "server": "107.149.35.18",
+      "server_port": 19999,
       "method": "aes-256-gcm",
-      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 04",
+      "tag": "🇫🇮 芬兰 03",
       "server": "107.149.35.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -39,7 +31,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -50,9 +42,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇫🇮 芬兰 05",
-      "server": "107.149.35.15",
-      "server_port": 11371,
+      "tag": "🇫🇮 芬兰 04",
+      "server": "107.149.35.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -63,7 +55,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 06",
+      "tag": "🇫🇮 芬兰 05",
       "server": "107.149.35.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -83,62 +75,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 07",
-      "server": "79.182.72.114",
-      "server_port": 443,
-      "uuid": "2fd63417-41cd-49a4-837f-19b897ac218f",
-      "tls": {
-        "enabled": true,
-        "server_name": "52ca57t.fi25.corvelin.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5hszw5Zq3YTt9rTkwP-5Qar08BHJvxukV_GwcgxLJm4",
-          "short_id": "145200d3c7a89bb8"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 08",
-      "server": "77.83.247.149",
-      "server_port": 443,
-      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
-          "short_id": "1b430b2d"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇫🇮 芬兰 09",
-      "server": "107.149.35.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇮 芬兰 10",
+      "tag": "🇫🇮 芬兰 06",
       "server": "107.149.35.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -151,7 +89,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 11",
+      "tag": "🇫🇮 芬兰 07",
+      "server": "77.83.247.149",
+      "server_port": 443,
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+          "short_id": "1b430b2d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 08",
       "server": "82.41.162.246",
       "server_port": 443,
       "uuid": "6ef0be70-f97a-449e-8172-3e7b81b65747",
@@ -160,7 +119,7 @@
         "server_name": "de09b2g.fi-p2.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
@@ -174,46 +133,55 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 12",
-      "server": "152.234.218.131",
-      "server_port": 8443,
-      "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
+      "type": "vmess",
+      "tag": "🇫🇮 芬兰 09",
+      "server": "107.149.35.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "zerovpnn.duckdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/connect-fi-vps",
-        "headers": {
-          "Host": "zerovpnn.duckdns.org"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 13",
-      "server": "fl.toppane.xyz",
+      "tag": "🇫🇮 芬兰 10",
+      "server": "66.151.34.234",
       "server_port": 443,
-      "uuid": "308a6b34-b29b-4511-b64f-518a74e31578",
-      "flow": "xtls-rprx-vision",
+      "uuid": "c5499b59-f1f5-4245-83b7-dcc057ca4971",
       "tls": {
         "enabled": true,
-        "server_name": "fl.toppane.xyz",
+        "server_name": "5post-gate.x5.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Gl9PqKGwKDcsvlLSshmP_0Y4bBN5-7ry2JEKKNdKjjg",
-          "short_id": "77319f6f7cad2383"
+          "public_key": "4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY",
+          "short_id": "92"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 11",
+      "server": "65.109.185.243",
+      "server_port": 443,
+      "uuid": "27fb8d25-a21d-4e15-98b9-63d2ca718255",
+      "tls": {
+        "enabled": true,
+        "server_name": "yahoo.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "s_L52Wkdpv-5Tig23qCF0_BMrpE5BGUA2k4MKljfBg8",
+          "short_id": "fba8"
         }
       }
     },
@@ -232,9 +200,7 @@
         "🇫🇮 芬兰 08",
         "🇫🇮 芬兰 09",
         "🇫🇮 芬兰 10",
-        "🇫🇮 芬兰 11",
-        "🇫🇮 芬兰 12",
-        "🇫🇮 芬兰 13"
+        "🇫🇮 芬兰 11"
       ]
     },
     {
@@ -251,9 +217,7 @@
         "🇫🇮 芬兰 08",
         "🇫🇮 芬兰 09",
         "🇫🇮 芬兰 10",
-        "🇫🇮 芬兰 11",
-        "🇫🇮 芬兰 12",
-        "🇫🇮 芬兰 13"
+        "🇫🇮 芬兰 11"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

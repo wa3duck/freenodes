@@ -4,61 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 01",
-      "server": "172.67.247.113",
-      "server_port": 443,
-      "uuid": "9921b176-e013-4b66-adc3-a6bc33c3ab7d",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn-edge-334a28-gw.build-svc-987d46.workers.dev",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/8a3c663fe6311479",
-        "headers": {
-          "Host": "cdn-edge-334a28-gw.build-svc-987d46.workers.dev"
-        }
-      }
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 02",
-      "server": "222.167.237.12",
-      "server_port": 443,
-      "uuid": "e4fbe023-396f-4a12-aee7-7ebe84d7dac8",
-      "tls": {
-        "enabled": true,
-        "server_name": "tansy-crest.cdn.cachefleet.com",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "3fa1cdac1830d911"
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 03",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 04",
       "server": "84.75.64.108",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -79,75 +34,21 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 05",
-      "server": "92.243.66.100",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "9a7c6ct.msk5.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
-          "short_id": "2c88f347d4db6b6c"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 06",
+      "tag": "🇷🇺 俄罗斯 03",
       "server": "194.26.229.207",
       "server_port": 2200,
       "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
       "transport": {
         "type": "ws",
-        "path": "/v1"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 07",
-      "server": "168.113.187.116",
-      "server_port": 443,
-      "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "files.vpvi.store",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
+        "path": "/v1",
+        "headers": {
+          "Host": "rzd.ru"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 08",
-      "server": "81.163.22.114",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "oecxdhvdfbmwptoldi.fcloudservices.lat",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 09",
+      "tag": "🇷🇺 俄罗斯 04",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
@@ -157,7 +58,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "edge"
         }
       },
       "transport": {
@@ -170,28 +71,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 10",
-      "server": "147.45.175.81",
-      "server_port": 443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-      "tls": {
-        "enabled": true,
-        "server_name": "xssite.webredirect.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-ru"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 11",
-      "server": "cdn.dobrotogether.fun",
+      "tag": "🇷🇺 俄罗斯 05",
+      "server": "91.215.42.128",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
@@ -223,13 +104,7 @@
         "🇷🇺 俄罗斯 02",
         "🇷🇺 俄罗斯 03",
         "🇷🇺 俄罗斯 04",
-        "🇷🇺 俄罗斯 05",
-        "🇷🇺 俄罗斯 06",
-        "🇷🇺 俄罗斯 07",
-        "🇷🇺 俄罗斯 08",
-        "🇷🇺 俄罗斯 09",
-        "🇷🇺 俄罗斯 10",
-        "🇷🇺 俄罗斯 11"
+        "🇷🇺 俄罗斯 05"
       ]
     },
     {
@@ -240,13 +115,7 @@
         "🇷🇺 俄罗斯 02",
         "🇷🇺 俄罗斯 03",
         "🇷🇺 俄罗斯 04",
-        "🇷🇺 俄罗斯 05",
-        "🇷🇺 俄罗斯 06",
-        "🇷🇺 俄罗斯 07",
-        "🇷🇺 俄罗斯 08",
-        "🇷🇺 俄罗斯 09",
-        "🇷🇺 俄罗斯 10",
-        "🇷🇺 俄罗斯 11"
+        "🇷🇺 俄罗斯 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -19,19 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇪 爱沙尼亚 03
-  server: 144.31.172.157
-  port: 443
-  udp: true
-  type: vless
-  uuid: f05abbe5-07a0-423b-b80f-a68bafda56e0
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA
-    short-id: d27809ab7c93561d
-  servername: git.wetkiss.ru
-  client-fingerprint: firefox
-- name: 🇪🇪 爱沙尼亚 04
   server: 158.173.197.7
   port: 52014
   udp: true
@@ -44,38 +31,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 05
-  server: 141.0.187.113
-  port: 443
-  udp: true
-  type: vless
-  uuid: f05abbe5-07a0-423b-b80f-a68bafda56e0
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tmzm3LLGT2PtgDh-mUrJxVSaUKWOHsFLR66U1I8DDEM
-    short-id: 1cc933544e5a3344
-  servername: auth.wetkiss.ru
-  client-fingerprint: firefox
-- name: 🇪🇪 爱沙尼亚 06
-  server: 5.253.176.70
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇪 爱沙尼亚 07
-  server: 158.173.197.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 08
+- name: 🇪🇪 爱沙尼亚 04
   server: 158.173.197.16
   port: 52014
   udp: true
@@ -88,18 +44,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 09
-  server: 158.173.197.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 10
+- name: 🇪🇪 爱沙尼亚 05
   server: 158.173.197.6
   port: 11371
   udp: true
@@ -110,7 +55,25 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 11
+- name: 🇪🇪 爱沙尼亚 06
+  server: 5.253.176.70
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇪 爱沙尼亚 07
+  server: 158.173.197.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 08
   server: 2.27.243.120
   port: 443
   udp: true
@@ -125,9 +88,9 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: 🇪🇪 爱沙尼亚 12
-  server: 158.173.197.17
-  port: 1270
+- name: 🇪🇪 爱沙尼亚 09
+  server: 158.173.197.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -136,8 +99,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 13
-  server: 84.75.64.121
+- name: 🇪🇪 爱沙尼亚 10
+  server: 84.75.64.193
   port: 443
   udp: true
   type: vless
@@ -149,21 +112,17 @@ proxies:
     short-id: 4d74686c4207cc92
   servername: 652d3et.ee5.h1clayd.shop
   client-fingerprint: firefox
-- name: 🇪🇪 爱沙尼亚 14
-  server: 109.120.155.155
-  port: 444
+- name: 🇪🇪 爱沙尼亚 11
+  server: 158.173.197.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: c325206e-0f0c-4472-9d76-43e9b9b2ef63
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -180,9 +139,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 09
   - 🇪🇪 爱沙尼亚 10
   - 🇪🇪 爱沙尼亚 11
-  - 🇪🇪 爱沙尼亚 12
-  - 🇪🇪 爱沙尼亚 13
-  - 🇪🇪 爱沙尼亚 14
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -199,8 +155,5 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 09
   - 🇪🇪 爱沙尼亚 10
   - 🇪🇪 爱沙尼亚 11
-  - 🇪🇪 爱沙尼亚 12
-  - 🇪🇪 爱沙尼亚 13
-  - 🇪🇪 爱沙尼亚 14
 rules:
 - MATCH,PROXIES
