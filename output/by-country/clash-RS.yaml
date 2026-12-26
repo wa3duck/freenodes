@@ -70,17 +70,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇷🇸 塞尔维亚 07
-  server: 87.86.210.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,7 +81,6 @@ proxy-groups:
   - 🇷🇸 塞尔维亚 04
   - 🇷🇸 塞尔维亚 05
   - 🇷🇸 塞尔维亚 06
-  - 🇷🇸 塞尔维亚 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -104,6 +92,5 @@ proxy-groups:
   - 🇷🇸 塞尔维亚 04
   - 🇷🇸 塞尔维亚 05
   - 🇷🇸 塞尔维亚 06
-  - 🇷🇸 塞尔维亚 07
 rules:
 - MATCH,PROXIES

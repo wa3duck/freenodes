@@ -5,23 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 01
-  server: cf.0sm.com
-  port: 443
+  server: 104.17.77.77
+  port: 8443
   udp: true
   type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   tls: true
-  servername: vmess.lbw666.dpdns.org
+  servername: v2ray1.dozapp.xyz
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /ws
+    path: /lMnsZUN4/
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 02
-  server: 104.26.0.1
+  server: 104.17.77.77
   port: 8443
   udp: true
   type: vmess
@@ -37,49 +37,23 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 03
-  server: 104.26.0.1
-  port: 8443
+  server: 104.27.0.1
+  port: 443
   udp: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   tls: true
-  servername: v2ray1.dozapp.xyz
+  servername: vmess.lbw666.dpdns.org
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 04
-  server: 104.18.37.116
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 05
-  server: 104.18.37.116
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 06
-  server: 104.24.0.1
+  server: 104.27.0.1
   port: 443
   udp: true
   type: vmess
@@ -103,8 +77,6 @@ proxy-groups:
   - 🌐 其他地区 02
   - 🌐 其他地区 03
   - 🌐 其他地区 04
-  - 🌐 其他地区 05
-  - 🌐 其他地区 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -114,7 +86,5 @@ proxy-groups:
   - 🌐 其他地区 02
   - 🌐 其他地区 03
   - 🌐 其他地区 04
-  - 🌐 其他地区 05
-  - 🌐 其他地区 06
 rules:
 - MATCH,PROXIES

@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇫🇮 芬兰 01",
-      "server": "107.149.35.9",
+      "server": "107.149.35.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,14 +14,27 @@
     {
       "type": "shadowsocks",
       "tag": "🇫🇮 芬兰 02",
-      "server": "107.149.35.18",
+      "server": "107.149.35.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇫🇮 芬兰 03",
+      "server": "107.149.35.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 04",
       "server": "107.149.35.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -31,26 +44,13 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
         }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇮 芬兰 04",
-      "server": "107.149.35.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
       }
     },
     {
@@ -99,7 +99,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -111,43 +111,27 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 08",
-      "server": "82.41.162.246",
+      "server": "177.3.214.49",
       "server_port": 443,
-      "uuid": "6ef0be70-f97a-449e-8172-3e7b81b65747",
+      "uuid": "eb61cd28-3131-412d-9948-68c79f178815",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "de09b2g.fi-p2.safetunn.shop",
+        "server_name": "idjb.pashalloh.org",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "McJlRg7CqztfclP5SO-VabRSImxBhLl7SqY6IBmlIHk",
-          "short_id": "0962c67e1369530c"
+          "public_key": "2LwLDscq3fVaACeFETnFOhK7sg8vt0LMOVWy17mw6VY",
+          "short_id": "da4d87fa"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "f2f5fad2c5c2"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇮 芬兰 09",
-      "server": "107.149.35.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 10",
+      "tag": "🇫🇮 芬兰 09",
       "server": "66.151.34.234",
       "server_port": 443,
       "uuid": "c5499b59-f1f5-4245-83b7-dcc057ca4971",
@@ -167,7 +151,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 11",
+      "tag": "🇫🇮 芬兰 10",
       "server": "65.109.185.243",
       "server_port": 443,
       "uuid": "27fb8d25-a21d-4e15-98b9-63d2ca718255",
@@ -199,8 +183,7 @@
         "🇫🇮 芬兰 07",
         "🇫🇮 芬兰 08",
         "🇫🇮 芬兰 09",
-        "🇫🇮 芬兰 10",
-        "🇫🇮 芬兰 11"
+        "🇫🇮 芬兰 10"
       ]
     },
     {
@@ -216,8 +199,7 @@
         "🇫🇮 芬兰 07",
         "🇫🇮 芬兰 08",
         "🇫🇮 芬兰 09",
-        "🇫🇮 芬兰 10",
-        "🇫🇮 芬兰 11"
+        "🇫🇮 芬兰 10"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,20 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 01
-  server: 107.149.35.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇮 芬兰 02
   server: 107.149.35.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇮 芬兰 02
+  server: 107.149.35.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇮 芬兰 03
+  server: 107.149.35.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 04
   server: 107.149.35.16
   port: 52014
   udp: true
@@ -30,18 +41,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 04
-  server: 107.149.35.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: chrome
 - name: 🇫🇮 芬兰 05
   server: 107.149.35.7
   port: 52014
@@ -78,34 +78,21 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇫🇮 芬兰 08
-  server: 82.41.162.246
+  server: 177.3.214.49
   port: 443
   udp: true
   type: vless
-  uuid: 6ef0be70-f97a-449e-8172-3e7b81b65747
+  uuid: eb61cd28-3131-412d-9948-68c79f178815
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: McJlRg7CqztfclP5SO-VabRSImxBhLl7SqY6IBmlIHk
-    short-id: 0962c67e1369530c
-  servername: de09b2g.fi-p2.safetunn.shop
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f2f5fad2c5c2
+    public-key: 2LwLDscq3fVaACeFETnFOhK7sg8vt0LMOVWy17mw6VY
+    short-id: da4d87fa
+  servername: idjb.pashalloh.org
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 09
-  server: 107.149.35.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 10
   server: 66.151.34.234
   port: 443
   udp: true
@@ -117,7 +104,7 @@ proxies:
     short-id: '92'
   servername: 5post-gate.x5.ru
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 11
+- name: 🇫🇮 芬兰 10
   server: 65.109.185.243
   port: 443
   udp: true
@@ -144,7 +131,6 @@ proxy-groups:
   - 🇫🇮 芬兰 08
   - 🇫🇮 芬兰 09
   - 🇫🇮 芬兰 10
-  - 🇫🇮 芬兰 11
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -160,6 +146,5 @@ proxy-groups:
   - 🇫🇮 芬兰 08
   - 🇫🇮 芬兰 09
   - 🇫🇮 芬兰 10
-  - 🇫🇮 芬兰 11
 rules:
 - MATCH,PROXIES
