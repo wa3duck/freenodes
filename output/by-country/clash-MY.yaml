@@ -45,17 +45,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇲🇾 马来西亚 06
-  server: 151.244.14.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇾 马来西亚 07
   server: 151.244.14.8
   port: 1270
   udp: true
@@ -66,6 +55,30 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇲🇾 马来西亚 07
+  server: 151.244.14.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇾 马来西亚 08
+  server: 209.92.170.222
+  port: 443
+  udp: true
+  type: vless
+  uuid: ed7aa612-07d5-42e6-b578-c229aac1585c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IgIq-0KkR6frFUiwmOdNtRO0lj-BcOmhk_TN2Cj9qVw
+    short-id: 5bd51b0f5942e2ed
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,6 +91,7 @@ proxy-groups:
   - 🇲🇾 马来西亚 05
   - 🇲🇾 马来西亚 06
   - 🇲🇾 马来西亚 07
+  - 🇲🇾 马来西亚 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -90,5 +104,6 @@ proxy-groups:
   - 🇲🇾 马来西亚 05
   - 🇲🇾 马来西亚 06
   - 🇲🇾 马来西亚 07
+  - 🇲🇾 马来西亚 08
 rules:
 - MATCH,PROXIES

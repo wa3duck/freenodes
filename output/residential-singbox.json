@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -33,10 +33,7 @@
       "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
+        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm"
       }
     },
     {
@@ -60,6 +57,14 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 05",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "0tOUnml_H3lHtCC4DUt6FQIt4V3aU452"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -67,7 +72,8 @@
         "🇬🇧 英国 01",
         "🇯🇵 日本 02",
         "🇹🇼 中国台湾 03",
-        "🇻🇳 越南 04"
+        "🇻🇳 越南 04",
+        "🇹🇷 土耳其 05"
       ]
     },
     {
@@ -77,7 +83,8 @@
         "🇬🇧 英国 01",
         "🇯🇵 日本 02",
         "🇹🇼 中国台湾 03",
-        "🇻🇳 越南 04"
+        "🇻🇳 越南 04",
+        "🇹🇷 土耳其 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -16,7 +16,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇯🇵 日本 02
   server: 126.25.69.241
   port: 2082
@@ -28,8 +28,6 @@ proxies:
   network: ws
   ws-opts:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-    headers:
-      Host: www.bing.com
 - name: 🇹🇼 中国台湾 03
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
@@ -45,6 +43,13 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇷 土耳其 05
+  server: trtn.fusetea.ir
+  port: 4050
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 0tOUnml_H3lHtCC4DUt6FQIt4V3aU452
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,6 +59,7 @@ proxy-groups:
   - 🇯🇵 日本 02
   - 🇹🇼 中国台湾 03
   - 🇻🇳 越南 04
+  - 🇹🇷 土耳其 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -63,5 +69,6 @@ proxy-groups:
   - 🇯🇵 日本 02
   - 🇹🇼 中国台湾 03
   - 🇻🇳 越南 04
+  - 🇹🇷 土耳其 05
 rules:
 - MATCH,PROXIES

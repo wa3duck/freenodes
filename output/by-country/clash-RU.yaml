@@ -30,7 +30,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
 - name: 🇷🇺 俄罗斯 04
   server: 84.75.64.108
   port: 443
@@ -43,21 +43,8 @@ proxies:
     public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
     short-id: 44c5c40fa91e2b97
   servername: bcd707t.es21.hopnode.icu
-  client-fingerprint: ''
-- name: 🇷🇺 俄罗斯 05
-  server: 92.243.66.100
-  port: 443
-  udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  servername: 9a7c6ct.msk5.hopnode.icu
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 06
+- name: 🇷🇺 俄罗斯 05
   server: 194.26.229.207
   port: 2200
   udp: true
@@ -66,18 +53,20 @@ proxies:
   network: ws
   ws-opts:
     path: /v1
-- name: 🇷🇺 俄罗斯 07
-  server: 92.246.136.77
-  port: 8449
+    headers:
+      Host: rzd.ru
+- name: 🇷🇺 俄罗斯 06
+  server: 168.113.187.116
+  port: 443
   udp: true
   type: vless
-  uuid: c3b671ab-3673-4ec9-9a98-e027401c8e08
+  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
   flow: xtls-rprx-vision
   tls: true
-  servername: ger.crovani.com
+  servername: files.vpvi.store
   skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 08
+  client-fingerprint: edge
+- name: 🇷🇺 俄罗斯 07
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -86,28 +75,14 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: ios
   network: ws
   ws-opts:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 09
-  server: 92.246.136.77
-  port: 8444
-  udp: true
-  type: vless
-  uuid: c3b671ab-3673-4ec9-9a98-e027401c8e08
-  tls: true
-  reality-opts:
-    public-key: 00OTJZ6FoqHVoluWjZHLDrD_BOcV-RVJd_KWfW98lmo
-  servername: ger.crovani.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpcsvc
-- name: 🇷🇺 俄罗斯 10
-  server: cdn.dobrotogether.fun
+- name: 🇷🇺 俄罗斯 08
+  server: 91.215.42.128
   port: 443
   udp: true
   type: vless
@@ -134,8 +109,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 06
   - 🇷🇺 俄罗斯 07
   - 🇷🇺 俄罗斯 08
-  - 🇷🇺 俄罗斯 09
-  - 🇷🇺 俄罗斯 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -149,7 +122,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 06
   - 🇷🇺 俄罗斯 07
   - 🇷🇺 俄罗斯 08
-  - 🇷🇺 俄罗斯 09
-  - 🇷🇺 俄罗斯 10
 rules:
 - MATCH,PROXIES
