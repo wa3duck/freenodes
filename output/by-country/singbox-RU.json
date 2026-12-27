@@ -4,8 +4,32 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 01",
+      "server": "88.218.44.9",
+      "server_port": 8443,
+      "uuid": "b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.epson.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8",
+          "short_id": ""
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "TunService"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 02",
       "server": "136.176.124.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -13,7 +37,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 02",
+      "tag": "🇷🇺 俄罗斯 03",
       "server": "136.176.124.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -23,7 +47,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -33,37 +57,29 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 03",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
-    },
-    {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇷🇺 俄罗斯 04",
-      "server": "84.75.64.108",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
+      "server": "136.176.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "bcd707t.es21.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY",
-          "short_id": "44c5c40fa91e2b97"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 05",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 06",
       "server": "194.26.229.207",
       "server_port": 2200,
       "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
@@ -72,26 +88,6 @@
         "path": "/v1",
         "headers": {
           "Host": "rzd.ru"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 06",
-      "server": "168.113.187.116",
-      "server_port": 443,
-      "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "files.vpvi.store",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
         }
       }
     },
@@ -107,7 +103,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "edge"
         }
       },
       "transport": {
@@ -121,7 +117,7 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 08",
-      "server": "91.215.42.128",
+      "server": "cdn.dobrotogether.fun",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
@@ -145,6 +141,48 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 09",
+      "server": "5.42.106.78",
+      "server_port": 10443,
+      "uuid": "8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mart.de-popular-cars.bar",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 10",
+      "server": "lists.soloramtin.cyou",
+      "server_port": 443,
+      "uuid": "67eb6b17-7797-4ded-bf52-423c4c5f6cbd",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.foxsports.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY",
+          "short_id": "91af08b1ce1f"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -156,7 +194,9 @@
         "🇷🇺 俄罗斯 05",
         "🇷🇺 俄罗斯 06",
         "🇷🇺 俄罗斯 07",
-        "🇷🇺 俄罗斯 08"
+        "🇷🇺 俄罗斯 08",
+        "🇷🇺 俄罗斯 09",
+        "🇷🇺 俄罗斯 10"
       ]
     },
     {
@@ -170,7 +210,9 @@
         "🇷🇺 俄罗斯 05",
         "🇷🇺 俄罗斯 06",
         "🇷🇺 俄罗斯 07",
-        "🇷🇺 俄罗斯 08"
+        "🇷🇺 俄罗斯 08",
+        "🇷🇺 俄罗斯 09",
+        "🇷🇺 俄罗斯 10"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

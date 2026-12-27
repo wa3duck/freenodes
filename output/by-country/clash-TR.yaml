@@ -30,30 +30,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇷 土耳其 04
-  server: 168.222.66.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 05
-  server: 168.222.66.7
-  port: 52014
+  server: 38.17.65.157
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 4be71a5d-e218-4eff-9c03-314744957519
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 06
+    public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
+  servername: tr01.importmsk.org
+  client-fingerprint: firefox
+- name: 🇹🇷 土耳其 05
   server: 168.222.66.16
   port: 52014
   udp: true
@@ -66,21 +54,19 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇷 土耳其 07
-  server: 104.17.148.22
-  port: 8443
+- name: 🇹🇷 土耳其 06
+  server: 168.222.66.7
+  port: 52014
   udp: true
   type: vless
-  uuid: 06f8e342-d637-490e-9cb4-f47e2a53563e
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: tr63.msi-tech.ir
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tr63.msi-tech.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,7 +78,6 @@ proxy-groups:
   - 🇹🇷 土耳其 04
   - 🇹🇷 土耳其 05
   - 🇹🇷 土耳其 06
-  - 🇹🇷 土耳其 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -104,6 +89,5 @@ proxy-groups:
   - 🇹🇷 土耳其 04
   - 🇹🇷 土耳其 05
   - 🇹🇷 土耳其 06
-  - 🇹🇷 土耳其 07
 rules:
 - MATCH,PROXIES
