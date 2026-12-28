@@ -23,29 +23,29 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇰🇿 哈萨克斯坦 03
-  server: 3h-kazakhstan1.09vpn.com
-  port: 80
+  server: 136.176.125.7
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇰🇿 哈萨克斯坦 04
-  server: 3h-kazakhstan1.09vpn.com
-  port: 80
+  server: 136.176.125.8
+  port: 1270
   udp: true
   type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇰🇿 哈萨克斯坦 05
   server: 3h-kazakhstan1.09vpn.com
   port: 80
@@ -60,7 +60,21 @@ proxies:
     headers:
       Host: 3h-kazakhstan1.09vpn.com
 - name: 🇰🇿 哈萨克斯坦 06
-  server: 3h-kazakhstan1.09vpn.com
+  server: 89.44.193.52
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: zhongya.glnyhlgc.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /7788/secret
+- name: 🇰🇿 哈萨克斯坦 07
+  server: 38.107.234.57
   port: 8443
   udp: true
   type: vless
@@ -74,7 +88,20 @@ proxies:
     path: /vless/
     headers:
       Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 哈萨克斯坦 07
+- name: 🇰🇿 哈萨克斯坦 08
+  server: 2.27.130.64
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
+    short-id: 86b80f1e713a33ad
+  servername: kz.pink-service.ru
+  client-fingerprint: chrome
+- name: 🇰🇿 哈萨克斯坦 09
   server: 5.180.52.135
   port: 443
   udp: true
@@ -84,20 +111,22 @@ proxies:
   tls: true
   servername: kz1.yndx-game.com
   skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 08
-  server: 38.107.234.57
-  port: 80
+  client-fingerprint: chrome
+- name: 🇰🇿 哈萨克斯坦 10
+  server: 3h-kazakhstan1.09vpn.com
+  port: 8443
   udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  tls: true
+  servername: 3h-kazakhstan1.09vpn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vmess/
+    path: /vless/
     headers:
-      Host: 38.107.234.57
+      Host: 3h-kazakhstan1.09vpn.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -111,6 +140,8 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 06
   - 🇰🇿 哈萨克斯坦 07
   - 🇰🇿 哈萨克斯坦 08
+  - 🇰🇿 哈萨克斯坦 09
+  - 🇰🇿 哈萨克斯坦 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -124,5 +155,7 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 06
   - 🇰🇿 哈萨克斯坦 07
   - 🇰🇿 哈萨克斯坦 08
+  - 🇰🇿 哈萨克斯坦 09
+  - 🇰🇿 哈萨克斯坦 10
 rules:
 - MATCH,PROXIES

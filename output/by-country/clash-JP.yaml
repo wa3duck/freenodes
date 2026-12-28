@@ -5,76 +5,83 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 01
-  server: 8.209.245.25
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 02
-  server: 47.91.2.13
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 03
-  server: 8.216.8.185
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 04
-  server: 47.91.16.50
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 05
-  server: 163.8.44.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 06
-  server: 104.105.137.70
-  port: 1081
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: rTAXUE1Txj2TDUAV6OCwWw
-- name: 🇯🇵 日本 07
   server: 149.88.103.207
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 08
-  server: 163.8.44.9
-  port: 19999
+- name: 🇯🇵 日本 02
+  server: 8.209.253.213
+  port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: '123456'
+- name: 🇯🇵 日本 03
+  server: 8.216.5.89
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 04
+  server: 8.216.18.167
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 05
+  server: 8.211.174.60
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 06
+  server: 8.216.5.230
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 07
+  server: 8.209.245.25
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 08
+  server: 8.216.4.158
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 09
-  server: 47.245.42.226
+  server: 8.211.131.30
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 10
-  server: 8.216.0.168
-  port: 5555
+  server: 163.8.44.9
+  port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: '123456'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇯🇵 日本 11
+  server: 163.8.44.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 12
   server: 172.111.146.64
   port: 80
   udp: true
@@ -83,20 +90,18 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇯🇵 日本 12
-  server: 38.207.136.179
-  port: 443
+    headers:
+      Host: join---i10vpn---join---i10vpn---join---i10vpn---join---i10vpn
+- name: 🇯🇵 日本 13
+  server: 140.245.91.236
+  port: 52923
   udp: true
   type: vless
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 13
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇯🇵 日本 14
   server: 161.33.20.255
   port: 8880
   udp: true
@@ -106,8 +111,8 @@ proxies:
   cipher: auto
   network: ws
   ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- name: 🇯🇵 日本 14
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+- name: 🇯🇵 日本 15
   server: 96.62.214.20
   port: 443
   udp: true
@@ -120,7 +125,7 @@ proxies:
     short-id: 4c9c63a5f4c30175
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 15
+- name: 🇯🇵 日本 16
   server: 163.8.44.8
   port: 1270
   udp: true
@@ -131,8 +136,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇯🇵 日本 16
-  server: 82.47.148.16
+- name: 🇯🇵 日本 17
+  server: 82.47.148.25
   port: 52014
   udp: true
   type: vless
@@ -144,8 +149,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 17
-  server: 82.47.148.17
+- name: 🇯🇵 日本 18
+  server: 82.47.148.35
   port: 1270
   udp: true
   type: vmess
@@ -155,30 +160,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇯🇵 日本 18
-  server: 103.204.174.80
-  port: 443
-  udp: true
-  type: vless
-  uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ
-    short-id: 9b1813e63f474741
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
 - name: 🇯🇵 日本 19
-  server: 185.184.223.135
-  port: 443
+  server: 82.47.148.26
+  port: 1270
   udp: true
-  type: hysteria2
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
-  sni: maps.google.com
-  skip-cert-verify: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇯🇵 日本 20
-  server: 82.47.148.15
-  port: 11371
+  server: 163.8.44.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -188,64 +183,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇯🇵 日本 21
-  server: 8.216.9.15
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 22
-  server: 104.18.40.199
+  server: 139.162.91.182
   port: 443
   udp: true
   type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇯🇵 日本 23
-  server: 82.41.50.104
-  port: 20057
-  udp: true
-  type: vless
-  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
   tls: true
   reality-opts:
-    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
-    short-id: 46e3b75cd192562a
-  servername: aws.amazon.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 24
-  server: 139.162.91.137
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  tls: true
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 日本 25
-  server: 45.76.100.165
-  port: 443
-  udp: true
-  type: vless
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  tls: true
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: 9dde1fdb
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -253,81 +199,22 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 26
-  server: 140.238.55.215
-  port: 46935
-  udp: true
-  type: vless
-  uuid: 7a87d516-058e-495a-bc09-e527178639b4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
-    short-id: e582410c5e3ccd68
-  servername: yahoo.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 27
-  server: 168.110.63.247
-  port: 8081
-  udp: true
-  type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vless
-- name: 🇯🇵 日本 28
-  server: x.jimobenpao.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇯🇵 日本 29
-  server: 172.66.214.132
-  port: 443
-  udp: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇯🇵 日本 30
-  server: www.shopify.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇯🇵 日本 31
-  server: 8.209.222.150
+- name: 🇯🇵 日本 22
+  server: 8.216.7.248
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
-- name: 🇯🇵 日本 32
-  server: 47.74.49.154
+- name: 🇯🇵 日本 23
+  server: 8.216.3.160
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 24
+  server: 8.216.8.185
   port: 5555
   udp: true
   type: ss
@@ -362,14 +249,6 @@ proxy-groups:
   - 🇯🇵 日本 22
   - 🇯🇵 日本 23
   - 🇯🇵 日本 24
-  - 🇯🇵 日本 25
-  - 🇯🇵 日本 26
-  - 🇯🇵 日本 27
-  - 🇯🇵 日本 28
-  - 🇯🇵 日本 29
-  - 🇯🇵 日本 30
-  - 🇯🇵 日本 31
-  - 🇯🇵 日本 32
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -399,13 +278,5 @@ proxy-groups:
   - 🇯🇵 日本 22
   - 🇯🇵 日本 23
   - 🇯🇵 日本 24
-  - 🇯🇵 日本 25
-  - 🇯🇵 日本 26
-  - 🇯🇵 日本 27
-  - 🇯🇵 日本 28
-  - 🇯🇵 日本 29
-  - 🇯🇵 日本 30
-  - 🇯🇵 日本 31
-  - 🇯🇵 日本 32
 rules:
 - MATCH,PROXIES
