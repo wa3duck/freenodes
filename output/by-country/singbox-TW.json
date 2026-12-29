@@ -14,6 +14,19 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 02",
+      "server": "136.176.200.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇼 中国台湾 03",
       "server": "136.176.200.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -26,23 +39,13 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 03",
-      "server": "130.94.36.68",
-      "server_port": 443,
-      "uuid": "1e95ba10-cae4-4ecc-b8c9-f170fb71e401",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs",
-          "short_id": "5d8f27f6f68c50ed"
-        }
+      "tag": "🇹🇼 中国台湾 04",
+      "server": "156.245.236.104",
+      "server_port": 59317,
+      "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
+      "transport": {
+        "type": "ws",
+        "path": "/adac6223"
       }
     },
     {
@@ -52,7 +55,8 @@
         "auto",
         "🇹🇼 中国台湾 01",
         "🇹🇼 中国台湾 02",
-        "🇹🇼 中国台湾 03"
+        "🇹🇼 中国台湾 03",
+        "🇹🇼 中国台湾 04"
       ]
     },
     {
@@ -61,7 +65,8 @@
       "outbounds": [
         "🇹🇼 中国台湾 01",
         "🇹🇼 中国台湾 02",
-        "🇹🇼 中国台湾 03"
+        "🇹🇼 中国台湾 03",
+        "🇹🇼 中国台湾 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
