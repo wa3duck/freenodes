@@ -12,7 +12,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇿 捷克 02
-  server: 91.146.124.16
+  server: 152.233.16.130
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇿 捷克 03
+  server: 91.146.124.7
   port: 52014
   udp: true
   type: vless
@@ -24,13 +31,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇿 捷克 03
-  server: 152.233.16.130
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇿 捷克 04
   server: 91.146.124.8
   port: 1270
@@ -52,6 +52,32 @@ proxies:
   servername: arubcheck2.footballfantasyforum.com
   skip-cert-verify: false
   client-fingerprint: chrome
+- name: 🇨🇿 捷克 06
+  server: 91.146.124.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇿 捷克 07
+  server: 46.28.70.173
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY
+    short-id: 2c15383bd35ced09
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -62,6 +88,8 @@ proxy-groups:
   - 🇨🇿 捷克 03
   - 🇨🇿 捷克 04
   - 🇨🇿 捷克 05
+  - 🇨🇿 捷克 06
+  - 🇨🇿 捷克 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -72,5 +100,7 @@ proxy-groups:
   - 🇨🇿 捷克 03
   - 🇨🇿 捷克 04
   - 🇨🇿 捷克 05
+  - 🇨🇿 捷克 06
+  - 🇨🇿 捷克 07
 rules:
 - MATCH,PROXIES

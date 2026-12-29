@@ -28,6 +28,31 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 03
+  server: 95.174.68.18
+  port: 443
+  udp: true
+  type: vless
+  uuid: 495b36e0-5743-4223-bf64-c910c5d41a45
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs
+    short-id: c074ddac9d44e25d
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 04
+  server: 31.58.191.140
+  port: 8443
+  udp: true
+  type: vless
+  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
+  tls: true
+  reality-opts:
+    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
+    short-id: 75add29ad308a69f
+  servername: aws.amazon.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +60,8 @@ proxy-groups:
   - AUTO
   - 🇦🇪 阿联酋 01
   - 🇦🇪 阿联酋 02
+  - 🇦🇪 阿联酋 03
+  - 🇦🇪 阿联酋 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +69,7 @@ proxy-groups:
   proxies:
   - 🇦🇪 阿联酋 01
   - 🇦🇪 阿联酋 02
+  - 🇦🇪 阿联酋 03
+  - 🇦🇪 阿联酋 04
 rules:
 - MATCH,PROXIES

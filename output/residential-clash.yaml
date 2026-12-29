@@ -22,14 +22,35 @@ proxies:
   network: ws
   ws-opts:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-- name: 🇻🇳 越南 03
-  server: 123.31.38.177
-  port: 19999
+    headers:
+      Host: www.bing.com
+- name: 🇩🇪 德国 03
+  server: 157.173.18.91
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 04
+  type: vless
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+  servername: rheinmode.rtxownerez.com
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 04
+  server: 91.108.249.147
+  port: 8080
+  udp: true
+  type: vless
+  uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
+    short-id: 4cc13b9ea2272f0e
+  servername: igra.njservice.ru
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 05
   server: 103.225.22.54
   port: 56780
   udp: true
@@ -42,7 +63,14 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: 🇹🇼 中国台湾 05
+- name: 🇻🇳 越南 06
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 中国台湾 07
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -57,9 +85,11 @@ proxy-groups:
   - AUTO
   - 🇬🇧 英国 01
   - 🇯🇵 日本 02
-  - 🇻🇳 越南 03
-  - 🇭🇰 中国香港 04
-  - 🇹🇼 中国台湾 05
+  - 🇩🇪 德国 03
+  - 🇵🇱 波兰 04
+  - 🇭🇰 中国香港 05
+  - 🇻🇳 越南 06
+  - 🇹🇼 中国台湾 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -67,8 +97,10 @@ proxy-groups:
   proxies:
   - 🇬🇧 英国 01
   - 🇯🇵 日本 02
-  - 🇻🇳 越南 03
-  - 🇭🇰 中国香港 04
-  - 🇹🇼 中国台湾 05
+  - 🇩🇪 德国 03
+  - 🇵🇱 波兰 04
+  - 🇭🇰 中国香港 05
+  - 🇻🇳 越南 06
+  - 🇹🇼 中国台湾 07
 rules:
 - MATCH,PROXIES

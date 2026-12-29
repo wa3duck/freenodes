@@ -5,24 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇸🇮 斯洛文尼亚 01",
-      "server": "157.90.163.56",
-      "server_port": 443,
-      "uuid": "fc66f21f-419c-41ff-8753-2c4c96a29dfd",
+      "tag": "🇵🇱 波兰 01",
+      "server": "91.108.249.147",
+      "server_port": 8080,
+      "uuid": "62042f4d-edda-48f7-9988-6e4e99c2ee2b",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nam.node-37.ir",
-        "insecure": false,
+        "server_name": "igra.njservice.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "nam.node-37.ir"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs",
+          "short_id": "4cc13b9ea2272f0e"
         }
       }
     },
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇮 斯洛文尼亚 01"
+        "🇵🇱 波兰 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇮 斯洛文尼亚 01"
+        "🇵🇱 波兰 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
