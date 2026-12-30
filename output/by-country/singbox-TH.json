@@ -12,55 +12,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇹🇭 泰国 02",
-      "server": "82.110.49.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 03",
-      "server": "82.110.49.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 04",
-      "server": "82.110.49.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 05",
       "server": "82.110.49.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -81,7 +34,20 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇭 泰国 06",
+      "tag": "🇹🇭 泰国 03",
+      "server": "82.110.49.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 04",
       "server": "82.110.49.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -90,6 +56,33 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 05",
+      "server": "82.110.49.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 06",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "4dad12f6-2e17-4578-90d0-2111db0f9404",
+      "transport": {
+        "type": "ws",
+        "path": "/pro",
+        "headers": {
+          "Host": "d3m1rd0rqz4xie.cloudfront.net"
+        }
       }
     },
     {
@@ -103,7 +96,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -113,36 +106,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 08",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
-      "transport": {
-        "type": "ws",
-        "path": "/yay",
-        "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 09",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "4dad12f6-2e17-4578-90d0-2111db0f9404",
-      "transport": {
-        "type": "ws",
-        "path": "/pro",
-        "headers": {
-          "Host": "d3m1rd0rqz4xie.cloudfront.net"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇹🇭 泰国 10",
+      "tag": "🇹🇭 泰国 08",
       "server": "8.213.195.38",
       "server_port": 31674,
       "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
@@ -164,9 +129,7 @@
         "🇹🇭 泰国 05",
         "🇹🇭 泰国 06",
         "🇹🇭 泰国 07",
-        "🇹🇭 泰国 08",
-        "🇹🇭 泰国 09",
-        "🇹🇭 泰国 10"
+        "🇹🇭 泰国 08"
       ]
     },
     {
@@ -180,9 +143,7 @@
         "🇹🇭 泰国 05",
         "🇹🇭 泰国 06",
         "🇹🇭 泰国 07",
-        "🇹🇭 泰国 08",
-        "🇹🇭 泰国 09",
-        "🇹🇭 泰国 10"
+        "🇹🇭 泰国 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

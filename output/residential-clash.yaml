@@ -4,7 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 01
+- name: 🇬🇧 英国 01
+  server: 87.82.61.108
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 02
   server: 126.25.69.241
   port: 2082
   udp: true
@@ -15,19 +22,8 @@ proxies:
   network: ws
   ws-opts:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-- name: 🇭🇰 中国香港 02
-  server: 42.200.230.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
-    short-id: f3d8f175622f37
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
+    headers:
+      Host: www.bing.com
 - name: 🇭🇰 中国香港 03
   server: 103.225.22.54
   port: 56780
@@ -41,19 +37,19 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: 🇬🇧 英国 04
-  server: 87.82.61.106
-  port: 52014
+- name: 🇭🇰 中国香港 04
+  server: 42.200.230.114
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
+    short-id: f3d8f175622f37
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
 - name: 🇻🇳 越南 05
   server: 123.31.38.177
   port: 19999
@@ -69,42 +65,27 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇵🇱 波兰 07
-  server: 91.108.249.147
-  port: 8080
-  udp: true
-  type: vless
-  uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
-    short-id: 4cc13b9ea2272f0e
-  servername: igra.njservice.ru
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 01
-  - 🇭🇰 中国香港 02
+  - 🇬🇧 英国 01
+  - 🇯🇵 日本 02
   - 🇭🇰 中国香港 03
-  - 🇬🇧 英国 04
+  - 🇭🇰 中国香港 04
   - 🇻🇳 越南 05
   - 🇹🇼 中国台湾 06
-  - 🇵🇱 波兰 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 01
-  - 🇭🇰 中国香港 02
+  - 🇬🇧 英国 01
+  - 🇯🇵 日本 02
   - 🇭🇰 中国香港 03
-  - 🇬🇧 英国 04
+  - 🇭🇰 中国香港 04
   - 🇻🇳 越南 05
   - 🇹🇼 中国台湾 06
-  - 🇵🇱 波兰 07
 rules:
 - MATCH,PROXIES
