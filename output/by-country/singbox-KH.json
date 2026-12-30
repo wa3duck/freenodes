@@ -20,10 +20,31 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇰🇭 柬埔寨 03",
-      "server": "164.37.216.17",
-      "server_port": 1270,
+      "server": "164.37.216.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇭 柬埔寨 04",
+      "server": "164.37.216.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -34,7 +55,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇰🇭 柬埔寨 04",
+      "tag": "🇰🇭 柬埔寨 05",
       "server": "164.37.216.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -47,7 +68,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇰🇭 柬埔寨 05",
+      "tag": "🇰🇭 柬埔寨 06",
       "server": "164.37.216.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -57,47 +78,13 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
         }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇭 柬埔寨 06",
-      "server": "164.37.216.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇭 柬埔寨 07",
-      "server": "164.37.216.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
       }
     },
     {
@@ -110,8 +97,7 @@
         "🇰🇭 柬埔寨 03",
         "🇰🇭 柬埔寨 04",
         "🇰🇭 柬埔寨 05",
-        "🇰🇭 柬埔寨 06",
-        "🇰🇭 柬埔寨 07"
+        "🇰🇭 柬埔寨 06"
       ]
     },
     {
@@ -123,8 +109,7 @@
         "🇰🇭 柬埔寨 03",
         "🇰🇭 柬埔寨 04",
         "🇰🇭 柬埔寨 05",
-        "🇰🇭 柬埔寨 06",
-        "🇰🇭 柬埔寨 07"
+        "🇰🇭 柬埔寨 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

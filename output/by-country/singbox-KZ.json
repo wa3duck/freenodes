@@ -35,6 +35,19 @@
     {
       "type": "vmess",
       "tag": "🇰🇿 哈萨克斯坦 03",
+      "server": "136.176.125.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿 哈萨克斯坦 04",
       "server": "136.176.125.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -47,37 +60,16 @@
     },
     {
       "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 04",
-      "server": "136.176.125.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 05",
       "server": "38.107.234.57",
-      "server_port": 8443,
-      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
-      "tls": {
-        "enabled": true,
-        "server_name": "3h-kazakhstan1.09vpn.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/vless/",
+        "path": "/vmess/",
         "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
+          "Host": "viber.com"
         }
       }
     },
@@ -92,6 +84,10 @@
         "enabled": true,
         "server_name": "kz1.yndx-game.com",
         "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -99,30 +95,23 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 07",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 08",
       "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
+      "server_port": 8443,
+      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
+      "tls": {
+        "enabled": true,
+        "server_name": "3h-kazakhstan1.09vpn.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
       "transport": {
         "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
-        }
+        "path": "/vless/"
       }
     },
     {
@@ -136,8 +125,7 @@
         "🇰🇿 哈萨克斯坦 04",
         "🇰🇿 哈萨克斯坦 05",
         "🇰🇿 哈萨克斯坦 06",
-        "🇰🇿 哈萨克斯坦 07",
-        "🇰🇿 哈萨克斯坦 08"
+        "🇰🇿 哈萨克斯坦 07"
       ]
     },
     {
@@ -150,8 +138,7 @@
         "🇰🇿 哈萨克斯坦 04",
         "🇰🇿 哈萨克斯坦 05",
         "🇰🇿 哈萨克斯坦 06",
-        "🇰🇿 哈萨克斯坦 07",
-        "🇰🇿 哈萨克斯坦 08"
+        "🇰🇿 哈萨克斯坦 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

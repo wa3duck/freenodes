@@ -33,15 +33,24 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇳🇬 尼日利亚 04",
-      "server": "103.97.91.17",
-      "server_port": 2443,
-      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+      "server": "31.57.98.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "la.freeguard.org",
-        "insecure": false
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
@@ -58,8 +67,20 @@
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇳🇬 尼日利亚 06",
+      "server": "103.97.91.17",
+      "server_port": 2443,
+      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+      "tls": {
+        "enabled": true,
+        "server_name": "la.freeguard.org",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇬 尼日利亚 07",
       "server": "31.57.98.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -88,7 +109,8 @@
         "🇳🇬 尼日利亚 03",
         "🇳🇬 尼日利亚 04",
         "🇳🇬 尼日利亚 05",
-        "🇳🇬 尼日利亚 06"
+        "🇳🇬 尼日利亚 06",
+        "🇳🇬 尼日利亚 07"
       ]
     },
     {
@@ -100,7 +122,8 @@
         "🇳🇬 尼日利亚 03",
         "🇳🇬 尼日利亚 04",
         "🇳🇬 尼日利亚 05",
-        "🇳🇬 尼日利亚 06"
+        "🇳🇬 尼日利亚 06",
+        "🇳🇬 尼日利亚 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

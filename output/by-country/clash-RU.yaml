@@ -25,6 +25,13 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 03
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+- name: 🇷🇺 俄罗斯 04
   server: 136.176.124.8
   port: 1270
   udp: true
@@ -35,13 +42,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 04
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
 - name: 🇷🇺 俄罗斯 05
   server: 84.75.64.108
   port: 443
@@ -57,66 +57,14 @@ proxies:
   client-fingerprint: ''
 - name: 🇷🇺 俄罗斯 06
   server: 194.26.229.207
-  port: 4100
+  port: 2200
   udp: true
   type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
+  uuid: f2d2907c-1d74-43eb-8fd2-fc55dfd92427
   network: ws
   ws-opts:
     path: /v1
-    headers:
-      Host: live.ok.ru
 - name: 🇷🇺 俄罗斯 07
-  server: 185.130.115.122
-  port: 443
-  udp: true
-  type: vless
-  uuid: cacf23fd-33ba-47f7-ad31-15dfd6d64ae7
-  tls: true
-  servername: ru.reddotcorp.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 08
-  server: 81.163.22.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 09
-  server: 185.223.57.104
-  port: 443
-  udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  reality-opts:
-    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
-    short-id: 36042356472229fd
-  servername: 3ac64dg.msk5.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: df15f9ab7ee1
-- name: 🇷🇺 俄罗斯 10
-  server: cdn.dobrotogether.fun
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: cdn.dobrotogether.fun
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 11
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -131,6 +79,21 @@ proxies:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
+- name: 🇷🇺 俄罗斯 08
+  server: 91.215.42.128
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: cdn.dobrotogether.fun
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
 proxy-groups:
 - name: PROXIES
   type: select
@@ -144,9 +107,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 06
   - 🇷🇺 俄罗斯 07
   - 🇷🇺 俄罗斯 08
-  - 🇷🇺 俄罗斯 09
-  - 🇷🇺 俄罗斯 10
-  - 🇷🇺 俄罗斯 11
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -160,8 +120,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 06
   - 🇷🇺 俄罗斯 07
   - 🇷🇺 俄罗斯 08
-  - 🇷🇺 俄罗斯 09
-  - 🇷🇺 俄罗斯 10
-  - 🇷🇺 俄罗斯 11
 rules:
 - MATCH,PROXIES

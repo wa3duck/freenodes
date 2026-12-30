@@ -25,17 +25,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇿 哈萨克斯坦 03
-  server: 136.176.125.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇿 哈萨克斯坦 04
   server: 136.176.125.8
   port: 1270
   udp: true
@@ -46,21 +35,30 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇰🇿 哈萨克斯坦 04
+  server: 136.176.125.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇰🇿 哈萨克斯坦 05
   server: 38.107.234.57
-  port: 8443
+  port: 80
   udp: true
-  type: vless
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
-  tls: true
-  servername: 3h-kazakhstan1.09vpn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
-    path: /vless/
+    path: /vmess/
     headers:
-      Host: 3h-kazakhstan1.09vpn.com
+      Host: viber.com
 - name: 🇰🇿 哈萨克斯坦 06
   server: 5.180.52.135
   port: 443
@@ -73,29 +71,18 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: chrome
 - name: 🇰🇿 哈萨克斯坦 07
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-- name: 🇰🇿 哈萨克斯坦 08
   server: 3h-kazakhstan1.09vpn.com
-  port: 80
+  port: 8443
   udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  tls: true
+  servername: 3h-kazakhstan1.09vpn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vmess/
-    headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+    path: /vless/
 proxy-groups:
 - name: PROXIES
   type: select
@@ -108,7 +95,6 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 05
   - 🇰🇿 哈萨克斯坦 06
   - 🇰🇿 哈萨克斯坦 07
-  - 🇰🇿 哈萨克斯坦 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -121,6 +107,5 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 05
   - 🇰🇿 哈萨克斯坦 06
   - 🇰🇿 哈萨克斯坦 07
-  - 🇰🇿 哈萨克斯坦 08
 rules:
 - MATCH,PROXIES

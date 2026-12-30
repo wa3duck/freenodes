@@ -27,27 +27,6 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 03",
-      "server": "82.110.49.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 04",
       "server": "82.110.49.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -68,7 +47,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇭 泰国 05",
+      "tag": "🇹🇭 泰国 04",
       "server": "82.110.49.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -77,6 +56,27 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 05",
+      "server": "82.110.49.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
@@ -103,7 +103,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -117,20 +117,6 @@
       "tag": "🇹🇭 泰国 08",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
-      "uuid": "4dad12f6-2e17-4578-90d0-2111db0f9404",
-      "transport": {
-        "type": "ws",
-        "path": "/pro",
-        "headers": {
-          "Host": "d3m1rd0rqz4xie.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 09",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
       "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
       "transport": {
         "type": "ws",
@@ -142,28 +128,21 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 10",
-      "server": "103.27.202.82",
-      "server_port": 443,
-      "uuid": "b44f9be6-c8e0-4cc9-8d5e-b63976d16e22",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw",
-          "short_id": "4cb9141a44121f49"
+      "tag": "🇹🇭 泰国 09",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "4dad12f6-2e17-4578-90d0-2111db0f9404",
+      "transport": {
+        "type": "ws",
+        "path": "/pro",
+        "headers": {
+          "Host": "d3m1rd0rqz4xie.cloudfront.net"
         }
       }
     },
     {
       "type": "vmess",
-      "tag": "🇹🇭 泰国 11",
+      "tag": "🇹🇭 泰国 10",
       "server": "8.213.195.38",
       "server_port": 31674,
       "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
@@ -187,8 +166,7 @@
         "🇹🇭 泰国 07",
         "🇹🇭 泰国 08",
         "🇹🇭 泰国 09",
-        "🇹🇭 泰国 10",
-        "🇹🇭 泰国 11"
+        "🇹🇭 泰国 10"
       ]
     },
     {
@@ -204,8 +182,7 @@
         "🇹🇭 泰国 07",
         "🇹🇭 泰国 08",
         "🇹🇭 泰国 09",
-        "🇹🇭 泰国 10",
-        "🇹🇭 泰国 11"
+        "🇹🇭 泰国 10"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
