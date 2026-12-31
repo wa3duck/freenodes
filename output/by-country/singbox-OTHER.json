@@ -4,25 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
+      "type": "vless",
       "tag": "🌐 其他地区 01",
-      "server": "104.16.63.45",
-      "server_port": 2053,
-      "password": "c08498df-c401-4371-b517-159ccd497137",
+      "server": "lay-prairie-corporation-lines.trycloudflare.com",
+      "server_port": 443,
+      "uuid": "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050",
       "tls": {
         "enabled": true,
-        "server_name": "vota-hp92.kabe-j644wz.workers.dev",
+        "server_name": "lay-prairie-corporation-lines.trycloudflare.com",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/stream/DEVCOP/159ccd497137/loc-3?ed=2048",
+        "path": "/AXiiovrXQp",
         "headers": {
-          "Host": "vota-hp92.kabe-j644wz.workers.dev"
+          "Host": "lay-prairie-corporation-lines.trycloudflare.com"
         }
       }
     },

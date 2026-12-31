@@ -4,12 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇬🇧 英国 01",
-      "server": "87.82.61.108",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "87.82.61.106",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
     },
     {
       "type": "vmess",
@@ -39,8 +52,37 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 越南 04",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 04",
+      "tag": "🇭🇰 中国香港 05",
+      "server": "42.200.230.114",
+      "server_port": 443,
+      "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fastcdn.hoyoverse.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA",
+          "short_id": "f3d8f175622f37"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 06",
       "server": "ercefigyhlynzpzaax.ffssslsonline.buzz",
       "server_port": 443,
       "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
@@ -60,26 +102,6 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 05",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 06",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -87,8 +109,8 @@
         "🇬🇧 英国 01",
         "🇯🇵 日本 02",
         "🇭🇰 中国香港 03",
-        "🇹🇼 中国台湾 04",
-        "🇻🇳 越南 05",
+        "🇻🇳 越南 04",
+        "🇭🇰 中国香港 05",
         "🇹🇼 中国台湾 06"
       ]
     },
@@ -99,8 +121,8 @@
         "🇬🇧 英国 01",
         "🇯🇵 日本 02",
         "🇭🇰 中国香港 03",
-        "🇹🇼 中国台湾 04",
-        "🇻🇳 越南 05",
+        "🇻🇳 越南 04",
+        "🇭🇰 中国香港 05",
         "🇹🇼 中国台湾 06"
       ],
       "url": "https://www.gstatic.com/generate_204"

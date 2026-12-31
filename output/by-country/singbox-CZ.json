@@ -22,7 +22,7 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 03",
-      "server": "91.146.124.16",
+      "server": "91.146.124.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -43,7 +43,7 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 04",
-      "server": "91.146.124.7",
+      "server": "91.146.124.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -75,27 +75,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇨🇿 捷克 06",
-      "server": "46.28.70.173",
-      "server_port": 443,
-      "uuid": "2a32bb23-ba3c-4c61-a6ae-0a13bea2e347",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY",
-          "short_id": "2c15383bd35ced09"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -104,8 +83,7 @@
         "🇨🇿 捷克 02",
         "🇨🇿 捷克 03",
         "🇨🇿 捷克 04",
-        "🇨🇿 捷克 05",
-        "🇨🇿 捷克 06"
+        "🇨🇿 捷克 05"
       ]
     },
     {
@@ -116,8 +94,7 @@
         "🇨🇿 捷克 02",
         "🇨🇿 捷克 03",
         "🇨🇿 捷克 04",
-        "🇨🇿 捷克 05",
-        "🇨🇿 捷克 06"
+        "🇨🇿 捷克 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

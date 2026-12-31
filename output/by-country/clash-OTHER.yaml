@@ -5,16 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 01
-  server: 104.16.63.45
-  port: 2053
+  server: lay-prairie-corporation-lines.trycloudflare.com
+  port: 443
   udp: true
-  type: trojan
-  password: c08498df-c401-4371-b517-159ccd497137
-  sni: vota-hp92.kabe-j644wz.workers.dev
+  type: vless
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  tls: true
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /stream/DEVCOP/159ccd497137/loc-3?ed=2048
+    path: /AXiiovrXQp
+    headers:
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select

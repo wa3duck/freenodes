@@ -12,6 +12,17 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇿 哈萨克斯坦 02
+  server: 136.176.125.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇿 哈萨克斯坦 03
   server: 136.176.125.7
   port: 52014
   udp: true
@@ -24,20 +35,9 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇰🇿 哈萨克斯坦 03
+- name: 🇰🇿 哈萨克斯坦 04
   server: 136.176.125.8
   port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇿 哈萨克斯坦 04
-  server: 136.176.125.6
-  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -55,22 +55,8 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: kz1.yndx-game.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 06
-  server: 3h-kazakhstan1.09vpn.com
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
-  tls: true
-  servername: 3h-kazakhstan1.09vpn.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,7 +67,6 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 03
   - 🇰🇿 哈萨克斯坦 04
   - 🇰🇿 哈萨克斯坦 05
-  - 🇰🇿 哈萨克斯坦 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -92,6 +77,5 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 03
   - 🇰🇿 哈萨克斯坦 04
   - 🇰🇿 哈萨克斯坦 05
-  - 🇰🇿 哈萨克斯坦 06
 rules:
 - MATCH,PROXIES

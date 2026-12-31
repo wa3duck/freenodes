@@ -4,8 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇵🇹 葡萄牙 01",
+      "server": "185.231.233.146",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇹 葡萄牙 02",
       "server": "188.241.16.211",
       "server_port": 443,
       "uuid": "9e5ca10a-8a82-4479-80de-c4f6045ff888",
@@ -26,15 +34,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇹 葡萄牙 02",
-      "server": "185.231.233.146",
+      "tag": "🇵🇹 葡萄牙 03",
+      "server": "185.222.203.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇹 葡萄牙 04",
+      "server": "185.222.203.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇵🇹 葡萄牙 03",
+      "tag": "🇵🇹 葡萄牙 05",
       "server": "185.231.233.146",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -46,25 +62,9 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇵🇹 葡萄牙 04",
-      "server": "185.222.203.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇹 葡萄牙 05",
-      "server": "185.222.203.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
       "tag": "🇵🇹 葡萄牙 06",
-      "server": "185.222.203.16",
+      "server": "185.222.203.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -73,7 +73,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -85,7 +85,7 @@
     {
       "type": "vless",
       "tag": "🇵🇹 葡萄牙 07",
-      "server": "185.222.203.7",
+      "server": "185.222.203.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -94,7 +94,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
