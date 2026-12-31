@@ -5,12 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 01
-  server: 107.149.35.18
-  port: 19999
+  server: 213.176.92.148
+  port: 40647
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
 - name: 🇫🇮 芬兰 02
   server: 107.149.35.9
   port: 19999
@@ -45,17 +45,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 05
-  server: 107.149.35.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 06
   server: 107.149.35.17
   port: 1270
   udp: true
@@ -66,19 +55,28 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 07
-  server: 65.109.219.49
-  port: 443
+- name: 🇫🇮 芬兰 06
+  server: 107.149.35.6
+  port: 11371
   udp: true
-  type: vless
-  uuid: fc27b8cf-e2d4-4e72-a6bb-b87c73476257
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: 5jZHFhjZlqvsukF_WDvL5JRukrPOyqQb144NbPJdjV4
-    short-id: e0a9a29791b649a4
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 07
+  server: 107.149.35.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇮 芬兰 08
   server: 77.83.247.149
   port: 443
@@ -93,6 +91,19 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 09
+  server: 144.31.150.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  servername: fi-outgress.cdn.msemse.ru
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 10
   server: 66.151.34.234
   port: 443
   udp: true
@@ -104,19 +115,16 @@ proxies:
     short-id: '92'
   servername: 5post-gate.x5.ru
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 10
-  server: fi-outgress.cdn.msemse.ru
-  port: 443
+- name: 🇫🇮 芬兰 11
+  server: s.vnexjet.ir
+  port: 9443
   udp: true
   type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
+  uuid: VnexVpn
   tls: true
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-  servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: firefox
+  servername: s.vnexjet.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -132,6 +140,7 @@ proxy-groups:
   - 🇫🇮 芬兰 08
   - 🇫🇮 芬兰 09
   - 🇫🇮 芬兰 10
+  - 🇫🇮 芬兰 11
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -147,5 +156,6 @@ proxy-groups:
   - 🇫🇮 芬兰 08
   - 🇫🇮 芬兰 09
   - 🇫🇮 芬兰 10
+  - 🇫🇮 芬兰 11
 rules:
 - MATCH,PROXIES

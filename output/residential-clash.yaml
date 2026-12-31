@@ -22,8 +22,6 @@ proxies:
   network: ws
   ws-opts:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-    headers:
-      Host: www.bing.com
 - name: 🇭🇰 中国香港 03
   server: 103.225.22.54
   port: 56780
@@ -37,8 +35,8 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: 🇭🇰 中国香港 04
-  server: 42.200.230.114
+- name: 🇹🇼 中国台湾 04
+  server: ercefigyhlynzpzaax.ffssslsonline.buzz
   port: 443
   udp: true
   type: vless
@@ -46,8 +44,8 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
-    short-id: f3d8f175622f37
+    public-key: zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg
+    short-id: 586d97f1697041
   servername: fastcdn.hoyoverse.com
   client-fingerprint: ios
 - name: 🇻🇳 越南 05
@@ -73,7 +71,7 @@ proxy-groups:
   - 🇬🇧 英国 01
   - 🇯🇵 日本 02
   - 🇭🇰 中国香港 03
-  - 🇭🇰 中国香港 04
+  - 🇹🇼 中国台湾 04
   - 🇻🇳 越南 05
   - 🇹🇼 中国台湾 06
 - name: AUTO
@@ -84,7 +82,7 @@ proxy-groups:
   - 🇬🇧 英国 01
   - 🇯🇵 日本 02
   - 🇭🇰 中国香港 03
-  - 🇭🇰 中国香港 04
+  - 🇹🇼 中国台湾 04
   - 🇻🇳 越南 05
   - 🇹🇼 中国台湾 06
 rules:
