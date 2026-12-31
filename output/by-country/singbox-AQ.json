@@ -5,24 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🌐 其他地区 01",
-      "server": "lay-prairie-corporation-lines.trycloudflare.com",
+      "tag": "🇦🇶 AQ 01",
+      "server": "2.27.26.150",
       "server_port": 443,
-      "uuid": "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050",
+      "uuid": "708ac540-7d10-4476-9cda-8c09535b937a",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "lay-prairie-corporation-lines.trycloudflare.com",
-        "insecure": false,
+        "server_name": "aq-1.global-cdn.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/AXiiovrXQp",
-        "headers": {
-          "Host": "lay-prairie-corporation-lines.trycloudflare.com"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8",
+          "short_id": "90f9d05bf95cb335"
         }
       }
     },
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 01"
+        "🇦🇶 AQ 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 01"
+        "🇦🇶 AQ 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,12 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 01
-  server: 185.199.71.118
-  port: 555
+  server: 87.83.171.18
+  port: 19999
   udp: true
   type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: MAYI9GDAAX7wRA8m3vAYrYsRQ5b5h6WBeh2lkEgzNFA=:rXzaiTc3E5Lxrm1R/BA/9zjfjY3ge5N8F/tJbA0SnRA=
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 中国香港 02
   server: 38.207.142.92
   port: 3443
@@ -19,34 +19,23 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
 - name: 🇭🇰 中国香港 03
-  server: 87.83.171.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 04
-  server: 151.247.44.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 05
-  server: 151.247.44.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 06
   server: 138.199.62.226
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 07
+- name: 🇭🇰 中国香港 04
+  server: 152.32.254.68
+  port: 5010
+  udp: true
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: 152.32.254.68
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇭🇰 中国香港 05
   server: 156.226.169.36
   port: 12753
   udp: true
@@ -59,52 +48,15 @@ proxies:
     path: /adfavvawd
     headers:
       Host: hk2.kkgezi.cloudns.be
-- name: 🇭🇰 中国香港 08
+- name: 🇭🇰 中国香港 06
   server: 202.146.222.89
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.89
+  sni: https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 09
-  server: 85.155.149.171
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9285b55d-ad50-4908-a1ad-9be28427c462
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0
-    short-id: 131762b75bb6de0e
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 10
-  server: 151.247.44.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 11
-  server: 151.247.44.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇭🇰 中国香港 12
+- name: 🇭🇰 中国香港 07
   server: 87.83.171.8
   port: 1270
   udp: true
@@ -115,47 +67,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 13
-  server: 152.32.254.68
-  port: 5010
-  udp: true
-  type: hysteria2
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  sni: 152.32.254.68
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-- name: 🇭🇰 中国香港 14
-  server: 151.247.44.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 15
-  server: 202.146.222.29
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%2525253a%2525252f%2525252ft.me%2525252fwangcai2%252525d1%25252580%252525d2%252525b9%252525d2%252525af
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 16
-  server: 151.247.44.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 17
+- name: 🇭🇰 中国香港 08
   server: 181.215.18.22
   port: 443
   udp: true
@@ -168,31 +80,7 @@ proxies:
     short-id: fac2b6838ebd77f9
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 18
-  server: 151.247.44.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 19
-  server: 151.247.44.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 20
+- name: 🇭🇰 中国香港 09
   server: 103.238.227.211
   port: 21004
   udp: true
@@ -204,7 +92,7 @@ proxies:
     short-id: 2f34703f16523c80
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 21
+- name: 🇭🇰 中国香港 10
   server: 103.238.227.211
   port: 21002
   udp: true
@@ -216,7 +104,7 @@ proxies:
     short-id: f0e6a8bb98db3efd
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 22
+- name: 🇭🇰 中国香港 11
   server: 103.238.227.211
   port: 21001
   udp: true
@@ -228,7 +116,20 @@ proxies:
     short-id: b6dfd5c750351c57
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 23
+- name: 🇭🇰 中国香港 12
+  server: 85.155.149.171
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9285b55d-ad50-4908-a1ad-9be28427c462
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0
+    short-id: 131762b75bb6de0e
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 13
   server: 103.238.227.211
   port: 21003
   udp: true
@@ -258,16 +159,6 @@ proxy-groups:
   - 🇭🇰 中国香港 11
   - 🇭🇰 中国香港 12
   - 🇭🇰 中国香港 13
-  - 🇭🇰 中国香港 14
-  - 🇭🇰 中国香港 15
-  - 🇭🇰 中国香港 16
-  - 🇭🇰 中国香港 17
-  - 🇭🇰 中国香港 18
-  - 🇭🇰 中国香港 19
-  - 🇭🇰 中国香港 20
-  - 🇭🇰 中国香港 21
-  - 🇭🇰 中国香港 22
-  - 🇭🇰 中国香港 23
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -286,15 +177,5 @@ proxy-groups:
   - 🇭🇰 中国香港 11
   - 🇭🇰 中国香港 12
   - 🇭🇰 中国香港 13
-  - 🇭🇰 中国香港 14
-  - 🇭🇰 中国香港 15
-  - 🇭🇰 中国香港 16
-  - 🇭🇰 中国香港 17
-  - 🇭🇰 中国香港 18
-  - 🇭🇰 中国香港 19
-  - 🇭🇰 中国香港 20
-  - 🇭🇰 中国香港 21
-  - 🇭🇰 中国香港 22
-  - 🇭🇰 中国香港 23
 rules:
 - MATCH,PROXIES

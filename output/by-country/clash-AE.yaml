@@ -27,19 +27,6 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 03
-  server: 95.174.68.18
-  port: 443
-  udp: true
-  type: vless
-  uuid: 495b36e0-5743-4223-bf64-c910c5d41a45
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs
-    short-id: c074ddac9d44e25d
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,7 +34,6 @@ proxy-groups:
   - AUTO
   - 🇦🇪 阿联酋 01
   - 🇦🇪 阿联酋 02
-  - 🇦🇪 阿联酋 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,6 +41,5 @@ proxy-groups:
   proxies:
   - 🇦🇪 阿联酋 01
   - 🇦🇪 阿联酋 02
-  - 🇦🇪 阿联酋 03
 rules:
 - MATCH,PROXIES

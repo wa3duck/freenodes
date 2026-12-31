@@ -27,7 +27,7 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 03",
-      "server": "168.222.66.7",
+      "server": "168.222.66.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -46,35 +46,13 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 04",
-      "server": "164.5.225.111",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6eceedt.tr2.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
-          "short_id": "35743ad235e9b7aa"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 01",
         "🇹🇷 土耳其 02",
-        "🇹🇷 土耳其 03",
-        "🇹🇷 土耳其 04"
+        "🇹🇷 土耳其 03"
       ]
     },
     {
@@ -83,8 +61,7 @@
       "outbounds": [
         "🇹🇷 土耳其 01",
         "🇹🇷 土耳其 02",
-        "🇹🇷 土耳其 03",
-        "🇹🇷 土耳其 04"
+        "🇹🇷 土耳其 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
