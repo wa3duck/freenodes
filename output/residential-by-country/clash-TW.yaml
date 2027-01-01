@@ -18,20 +18,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇹🇼 中国台湾 02
-  server: b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7dc278be-437f-4688-8a7b-09a487f13a54
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk
-    short-id: afefc2e3
-  servername: www.blender.org
-  client-fingerprint: edge
-- name: 🇹🇼 中国台湾 03
-  server: ercefigyhlynzpzaax.ffssslsonline.buzz
+  server: 1.165.0.22
   port: 443
   udp: true
   type: vless
@@ -50,7 +37,6 @@ proxy-groups:
   - AUTO
   - 🇹🇼 中国台湾 01
   - 🇹🇼 中国台湾 02
-  - 🇹🇼 中国台湾 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -58,6 +44,5 @@ proxy-groups:
   proxies:
   - 🇹🇼 中国台湾 01
   - 🇹🇼 中国台湾 02
-  - 🇹🇼 中国台湾 03
 rules:
 - MATCH,PROXIES

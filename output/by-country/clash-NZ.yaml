@@ -5,12 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇿 新西兰 01
-  server: 151.241.36.9
-  port: 19999
+  server: 177.202.94.2
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+  tls: true
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 1.1.1.1
+  client-fingerprint: chrome
 - name: 🇳🇿 新西兰 02
   server: 151.241.36.18
   port: 19999
@@ -19,7 +24,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇿 新西兰 03
-  server: 62.93.164.113
+  server: 151.241.36.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇿 新西兰 04
+  server: 151.241.36.8
   port: 1270
   udp: true
   type: vmess
@@ -29,7 +41,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇿 新西兰 04
+- name: 🇳🇿 新西兰 05
+  server: 151.241.36.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇿 新西兰 06
   server: 151.241.36.16
   port: 52014
   udp: true
@@ -42,6 +65,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇳🇿 新西兰 07
+  server: 151.241.36.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,6 +85,9 @@ proxy-groups:
   - 🇳🇿 新西兰 02
   - 🇳🇿 新西兰 03
   - 🇳🇿 新西兰 04
+  - 🇳🇿 新西兰 05
+  - 🇳🇿 新西兰 06
+  - 🇳🇿 新西兰 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,5 +97,8 @@ proxy-groups:
   - 🇳🇿 新西兰 02
   - 🇳🇿 新西兰 03
   - 🇳🇿 新西兰 04
+  - 🇳🇿 新西兰 05
+  - 🇳🇿 新西兰 06
+  - 🇳🇿 新西兰 07
 rules:
 - MATCH,PROXIES

@@ -25,8 +25,52 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 02",
+      "server": "103.225.22.54",
+      "server_port": 56780,
+      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 越南 03",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 02",
+      "tag": "🇭🇰 中国香港 04",
+      "server": "42.200.230.114",
+      "server_port": 443,
+      "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fastcdn.hoyoverse.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA",
+          "short_id": "f3d8f175622f37"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 05",
       "server": "154.9.247.40",
       "server_port": 443,
       "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
@@ -47,37 +91,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 03",
-      "server": "b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top",
-      "server_port": 443,
-      "uuid": "7dc278be-437f-4688-8a7b-09a487f13a54",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.blender.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk",
-          "short_id": "afefc2e3"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 04",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 05",
-      "server": "ercefigyhlynzpzaax.ffssslsonline.buzz",
+      "tag": "🇹🇼 中国台湾 06",
+      "server": "1.165.0.22",
       "server_port": 443,
       "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
       "flow": "xtls-rprx-vision",
@@ -96,15 +111,38 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 07",
+      "server": "209.9.201.184",
+      "server_port": 443,
+      "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fastcdn.hoyoverse.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A",
+          "short_id": "e9d638b375f67e5b"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇬🇧 英国 01",
-        "🇹🇼 中国台湾 02",
-        "🇹🇼 中国台湾 03",
-        "🇻🇳 越南 04",
-        "🇹🇼 中国台湾 05"
+        "🇭🇰 中国香港 02",
+        "🇻🇳 越南 03",
+        "🇭🇰 中国香港 04",
+        "🇹🇼 中国台湾 05",
+        "🇹🇼 中国台湾 06",
+        "🇭🇰 中国香港 07"
       ]
     },
     {
@@ -112,10 +150,12 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 01",
-        "🇹🇼 中国台湾 02",
-        "🇹🇼 中国台湾 03",
-        "🇻🇳 越南 04",
-        "🇹🇼 中国台湾 05"
+        "🇭🇰 中国香港 02",
+        "🇻🇳 越南 03",
+        "🇭🇰 中国香港 04",
+        "🇹🇼 中国台湾 05",
+        "🇹🇼 中国台湾 06",
+        "🇭🇰 中国香港 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

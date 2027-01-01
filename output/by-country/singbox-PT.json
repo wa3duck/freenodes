@@ -12,24 +12,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇵🇹 葡萄牙 02",
-      "server": "185.222.203.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇹 葡萄牙 03",
-      "server": "185.222.203.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇵🇹 葡萄牙 04",
+      "tag": "🇵🇹 葡萄牙 02",
       "server": "188.241.16.211",
       "server_port": 443,
       "uuid": "9e5ca10a-8a82-4479-80de-c4f6045ff888",
@@ -39,7 +23,7 @@
         "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
@@ -47,6 +31,22 @@
           "short_id": "737ab3e088bc33c4"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇹 葡萄牙 03",
+      "server": "185.222.203.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇹 葡萄牙 04",
+      "server": "185.222.203.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -83,8 +83,21 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇵🇹 葡萄牙 07",
+      "server": "185.222.203.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇹 葡萄牙 08",
       "server": "185.222.203.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -104,32 +117,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇵🇹 葡萄牙 08",
-      "server": "185.222.203.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇵🇹 葡萄牙 09",
-      "server": "185.222.203.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -141,8 +128,7 @@
         "🇵🇹 葡萄牙 05",
         "🇵🇹 葡萄牙 06",
         "🇵🇹 葡萄牙 07",
-        "🇵🇹 葡萄牙 08",
-        "🇵🇹 葡萄牙 09"
+        "🇵🇹 葡萄牙 08"
       ]
     },
     {
@@ -156,8 +142,7 @@
         "🇵🇹 葡萄牙 05",
         "🇵🇹 葡萄牙 06",
         "🇵🇹 葡萄牙 07",
-        "🇵🇹 葡萄牙 08",
-        "🇵🇹 葡萄牙 09"
+        "🇵🇹 葡萄牙 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
