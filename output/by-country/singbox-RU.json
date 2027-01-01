@@ -12,50 +12,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 02",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇷🇺 俄罗斯 03",
-      "server": "136.176.124.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 04",
-      "server": "84.75.64.108",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "bcd707t.es21.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY",
-          "short_id": "44c5c40fa91e2b97"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 05",
       "server": "136.176.124.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -71,6 +29,48 @@
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 03",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇷🇺 俄罗斯 04",
+      "server": "136.176.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 05",
+      "server": "84.75.64.108",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "bcd707t.es21.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY",
+          "short_id": "44c5c40fa91e2b97"
         }
       }
     },
@@ -97,13 +97,58 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 07",
+      "server": "185.223.57.104",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "9a7c6ct.msk5.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
+          "short_id": "2c88f347d4db6b6c"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 08",
+      "server": "russia-tcp.h1.vpnprime.ru",
+      "server_port": 443,
+      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
+      "tls": {
+        "enabled": true,
+        "server_name": "90ac46t.msk1.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
+          "short_id": "ec25ece1e3a2ca63"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 09",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
       "tls": {
         "enabled": true,
         "server_name": "xinnusvpn.duckdns.org",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
       },
       "transport": {
         "type": "ws",
@@ -115,29 +160,13 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 08",
-      "server": "81.163.22.114",
+      "tag": "🇷🇺 俄罗斯 10",
+      "server": "95.129.236.176",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "oecxdhvdfbmwptoldi.fcloudservices.lat",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 09",
-      "server": "cdn.dobrotogether.fun",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.dobrotogether.fun",
+        "server_name": "cdn.playremote.stream",
         "insecure": false,
         "alpn": [
           "http/1.1"
@@ -151,7 +180,7 @@
         "type": "ws",
         "path": "/session-ws",
         "headers": {
-          "Host": "cdn.dobrotogether.fun"
+          "Host": "cdn.playremote.stream"
         }
       }
     },
@@ -168,7 +197,8 @@
         "🇷🇺 俄罗斯 06",
         "🇷🇺 俄罗斯 07",
         "🇷🇺 俄罗斯 08",
-        "🇷🇺 俄罗斯 09"
+        "🇷🇺 俄罗斯 09",
+        "🇷🇺 俄罗斯 10"
       ]
     },
     {
@@ -183,7 +213,8 @@
         "🇷🇺 俄罗斯 06",
         "🇷🇺 俄罗斯 07",
         "🇷🇺 俄罗斯 08",
-        "🇷🇺 俄罗斯 09"
+        "🇷🇺 俄罗斯 09",
+        "🇷🇺 俄罗斯 10"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

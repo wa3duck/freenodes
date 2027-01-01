@@ -5,6 +5,50 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 印尼 01
+  server: 87.229.48.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 02
+  server: 87.229.48.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 03
+  server: 87.229.48.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 04
+  server: 87.229.48.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 05
   server: 87.229.48.16
   port: 52014
   udp: true
@@ -17,29 +61,22 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇮🇩 印尼 02
-  server: 87.229.48.17
-  port: 1270
+- name: 🇮🇩 印尼 06
+  server: 3.168.50.167
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 41a279e7-7547-452e-9d45-fc9ab2756a12
   tls: true
-  servername: xmfhlpy.com
+  servername: d1jcauqygny66c.cloudfront.net
   skip-cert-verify: false
-- name: 🇮🇩 印尼 03
-  server: 87.229.48.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 04
+  client-fingerprint: chrome
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /upvless
+    headers:
+      Host: d1jcauqygny66c.cloudfront.net
+- name: 🇮🇩 印尼 07
   server: 172.235.244.154
   port: 2443
   udp: true
@@ -47,19 +84,6 @@ proxies:
   password: b652305a-0c63-4527-8cb3-0ea582076124
   sni: ja.freeguard.org
   skip-cert-verify: false
-- name: 🇮🇩 印尼 05
-  server: 103.77.106.197
-  port: 443
-  udp: true
-  type: vless
-  uuid: ca89d559-5459-4bce-8ace-dd46bc72c7e7
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE
-    short-id: d89f9c220834f97d
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -70,6 +94,8 @@ proxy-groups:
   - 🇮🇩 印尼 03
   - 🇮🇩 印尼 04
   - 🇮🇩 印尼 05
+  - 🇮🇩 印尼 06
+  - 🇮🇩 印尼 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -80,5 +106,7 @@ proxy-groups:
   - 🇮🇩 印尼 03
   - 🇮🇩 印尼 04
   - 🇮🇩 印尼 05
+  - 🇮🇩 印尼 06
+  - 🇮🇩 印尼 07
 rules:
 - MATCH,PROXIES

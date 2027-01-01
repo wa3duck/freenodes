@@ -4,25 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇮🇳 印度 01",
-      "server": "217.217.250.170",
-      "server_port": 443,
-      "uuid": "0fcaa241-ef61-41a2-89b8-55e8e668ead8",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro",
-          "short_id": "79ce32eef8138ae8"
-        }
-      }
+      "server": "155.117.141.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -47,8 +34,8 @@
     {
       "type": "vmess",
       "tag": "🇮🇳 印度 03",
-      "server": "155.117.141.8",
-      "server_port": 1270,
+      "server": "155.117.141.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -60,21 +47,21 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 04",
-      "server": "155.117.141.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "server": "217.217.250.170",
+      "server_port": 443,
+      "uuid": "0fcaa241-ef61-41a2-89b8-55e8e668ead8",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro",
+          "short_id": "79ce32eef8138ae8"
         }
       }
     },
@@ -100,9 +87,42 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇮🇳 印度 06",
-      "server": "178.212.35.198",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 07",
+      "server": "103.227.210.196",
+      "server_port": 443,
+      "uuid": "57baed4d-3d0b-450a-b146-593b7de22b72",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs",
+          "short_id": "8a3e55808583dedd"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 08",
+      "server": "in.smrtai.top",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
@@ -110,7 +130,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -129,7 +149,9 @@
         "🇮🇳 印度 03",
         "🇮🇳 印度 04",
         "🇮🇳 印度 05",
-        "🇮🇳 印度 06"
+        "🇮🇳 印度 06",
+        "🇮🇳 印度 07",
+        "🇮🇳 印度 08"
       ]
     },
     {
@@ -141,7 +163,9 @@
         "🇮🇳 印度 03",
         "🇮🇳 印度 04",
         "🇮🇳 印度 05",
-        "🇮🇳 印度 06"
+        "🇮🇳 印度 06",
+        "🇮🇳 印度 07",
+        "🇮🇳 印度 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

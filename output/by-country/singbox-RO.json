@@ -12,21 +12,53 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇷🇴 罗马尼亚 02",
-      "server": "172.111.130.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "172.111.130.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇴 罗马尼亚 03",
+      "server": "149.102.239.195",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇴 罗马尼亚 04",
+      "server": "185.126.237.96",
+      "server_port": 49684,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "p1/Moumr8GkoFTPK3U83iq/RnwV5dWAwSuOTQODP+Oo="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 05",
+      "server": "172.111.130.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 03",
+      "tag": "🇷🇴 罗马尼亚 06",
       "server": "172.111.130.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -46,43 +78,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 04",
-      "server": "85.90.196.146",
-      "server_port": 443,
-      "uuid": "e9c74198-8649-48c3-af41-6b9463d2f8c9",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI",
-          "short_id": "01312a10bde874ca"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇷🇴 罗马尼亚 05",
-      "server": "149.102.239.195",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇷🇴 罗马尼亚 06",
-      "server": "172.111.130.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vmess",
       "tag": "🇷🇴 罗马尼亚 07",
       "server": "172.111.130.8",
@@ -96,17 +91,42 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇷🇴 罗马尼亚 08",
-      "server": "82.117.87.103",
-      "server_port": 443,
+      "server": "172.111.130.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇷🇴 罗马尼亚 09",
+      "server": "172.111.130.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 10",
+      "server": "82.41.119.42",
+      "server_port": 8443,
       "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
       "tls": {
         "enabled": true,
-        "server_name": "de9-ru.node.aleque-cdn.net",
+        "server_name": "cdn-static.aleque-cdn.net",
         "insecure": false,
         "alpn": [
-          "h2",
           "http/1.1"
         ],
         "utls": {
@@ -116,15 +136,62 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/entry/aleque/de9",
+        "path": "/entry/aleque/xzone",
         "headers": {
-          "Host": "de9-ru.node.aleque-cdn.net"
+          "Host": "cdn-static.aleque-cdn.net"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 09",
+      "tag": "🇷🇴 罗马尼亚 11",
+      "server": "82.41.119.31",
+      "server_port": 8443,
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn-static.aleque-cdn.net",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/entry/aleque/xzone",
+        "headers": {
+          "Host": "cdn-static.aleque-cdn.net"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 12",
+      "server": "46.28.67.55",
+      "server_port": 443,
+      "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU",
+          "short_id": "d06d78e974491b6e"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 13",
       "server": "178.236.254.198",
       "server_port": 443,
       "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
@@ -150,16 +217,51 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 10",
-      "server": "172.111.130.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 14",
+      "server": "85.90.196.146",
+      "server_port": 443,
+      "uuid": "e9c74198-8649-48c3-af41-6b9463d2f8c9",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI",
+          "short_id": "01312a10bde874ca"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 15",
+      "server": "178.236.242.242",
+      "server_port": 443,
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
+      "tls": {
+        "enabled": true,
+        "server_name": "nl7-ru.node.aleque-cdn.net",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/entry/aleque/nl7",
+        "headers": {
+          "Host": "nl7-ru.node.aleque-cdn.net"
+        }
       }
     },
     {
@@ -176,7 +278,12 @@
         "🇷🇴 罗马尼亚 07",
         "🇷🇴 罗马尼亚 08",
         "🇷🇴 罗马尼亚 09",
-        "🇷🇴 罗马尼亚 10"
+        "🇷🇴 罗马尼亚 10",
+        "🇷🇴 罗马尼亚 11",
+        "🇷🇴 罗马尼亚 12",
+        "🇷🇴 罗马尼亚 13",
+        "🇷🇴 罗马尼亚 14",
+        "🇷🇴 罗马尼亚 15"
       ]
     },
     {
@@ -192,7 +299,12 @@
         "🇷🇴 罗马尼亚 07",
         "🇷🇴 罗马尼亚 08",
         "🇷🇴 罗马尼亚 09",
-        "🇷🇴 罗马尼亚 10"
+        "🇷🇴 罗马尼亚 10",
+        "🇷🇴 罗马尼亚 11",
+        "🇷🇴 罗马尼亚 12",
+        "🇷🇴 罗马尼亚 13",
+        "🇷🇴 罗马尼亚 14",
+        "🇷🇴 罗马尼亚 15"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
