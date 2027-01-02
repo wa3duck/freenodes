@@ -4,71 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇬🇧 英国 01",
-      "server": "87.82.61.106",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 02",
-      "server": "209.9.201.184",
-      "server_port": 443,
-      "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "fastcdn.hoyoverse.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A",
-          "short_id": "e9d638b375f67e5b"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 03",
-      "server": "1.165.0.22",
-      "server_port": 443,
-      "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "fastcdn.hoyoverse.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg",
-          "short_id": "586d97f1697041"
-        }
-      }
+      "server": "87.82.61.108",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 04",
+      "tag": "🇭🇰 中国香港 02",
       "server": "103.225.22.54",
       "server_port": 56780,
       "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
@@ -82,28 +27,8 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 05",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 06",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 07",
+      "tag": "🇭🇰 中国香港 03",
       "server": "42.200.230.114",
       "server_port": 443,
       "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
@@ -123,17 +48,48 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 04",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 05",
+      "server": "209.9.201.184",
+      "server_port": 443,
+      "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fastcdn.hoyoverse.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A",
+          "short_id": "e9d638b375f67e5b"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇬🇧 英国 01",
         "🇭🇰 中国香港 02",
-        "🇹🇼 中国台湾 03",
-        "🇭🇰 中国香港 04",
-        "🇹🇼 中国台湾 05",
-        "🇻🇳 越南 06",
-        "🇭🇰 中国香港 07"
+        "🇭🇰 中国香港 03",
+        "🇹🇼 中国台湾 04",
+        "🇭🇰 中国香港 05"
       ]
     },
     {
@@ -142,11 +98,9 @@
       "outbounds": [
         "🇬🇧 英国 01",
         "🇭🇰 中国香港 02",
-        "🇹🇼 中国台湾 03",
-        "🇭🇰 中国香港 04",
-        "🇹🇼 中国台湾 05",
-        "🇻🇳 越南 06",
-        "🇭🇰 中国香港 07"
+        "🇭🇰 中国香港 03",
+        "🇹🇼 中国台湾 04",
+        "🇭🇰 中国香港 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

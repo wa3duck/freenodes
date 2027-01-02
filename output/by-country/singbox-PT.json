@@ -12,16 +12,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇵🇹 葡萄牙 02",
-      "server": "185.222.203.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇵🇹 葡萄牙 03",
+      "tag": "🇵🇹 葡萄牙 02",
       "server": "188.241.16.211",
       "server_port": 443,
       "uuid": "9e5ca10a-8a82-4479-80de-c4f6045ff888",
@@ -41,17 +33,9 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇵🇹 葡萄牙 04",
-      "server": "185.222.203.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vmess",
-      "tag": "🇵🇹 葡萄牙 05",
-      "server": "185.222.203.8",
+      "tag": "🇵🇹 葡萄牙 03",
+      "server": "185.231.233.146",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -60,6 +44,22 @@
         "server_name": "xmfhlpy.com",
         "insecure": false
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇹 葡萄牙 04",
+      "server": "185.222.203.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇹 葡萄牙 05",
+      "server": "185.222.203.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -85,19 +85,6 @@
     {
       "type": "vmess",
       "tag": "🇵🇹 葡萄牙 07",
-      "server": "185.222.203.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇵🇹 葡萄牙 08",
       "server": "185.222.203.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -109,9 +96,64 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇵🇹 葡萄牙 08",
+      "server": "185.222.203.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
       "type": "vmess",
       "tag": "🇵🇹 葡萄牙 09",
-      "server": "185.231.233.146",
+      "server": "185.222.203.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇹 葡萄牙 10",
+      "server": "94.183.234.245",
+      "server_port": 443,
+      "uuid": "5de0c218-0138-45d8-94d2-c2c3f37a1a6d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc",
+          "short_id": "7f1e29593aa94ad1"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇹 葡萄牙 11",
+      "server": "185.222.203.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -134,7 +176,9 @@
         "🇵🇹 葡萄牙 06",
         "🇵🇹 葡萄牙 07",
         "🇵🇹 葡萄牙 08",
-        "🇵🇹 葡萄牙 09"
+        "🇵🇹 葡萄牙 09",
+        "🇵🇹 葡萄牙 10",
+        "🇵🇹 葡萄牙 11"
       ]
     },
     {
@@ -149,7 +193,9 @@
         "🇵🇹 葡萄牙 06",
         "🇵🇹 葡萄牙 07",
         "🇵🇹 葡萄牙 08",
-        "🇵🇹 葡萄牙 09"
+        "🇵🇹 葡萄牙 09",
+        "🇵🇹 葡萄牙 10",
+        "🇵🇹 葡萄牙 11"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
