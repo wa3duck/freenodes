@@ -22,21 +22,21 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 03",
-      "server": "46.28.70.173",
-      "server_port": 443,
-      "uuid": "2a32bb23-ba3c-4c61-a6ae-0a13bea2e347",
+      "server": "91.146.124.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.ubuntu.com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY",
-          "short_id": "2c15383bd35ced09"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
@@ -77,21 +77,41 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 06",
-      "server": "91.146.124.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "server": "153.76.190.31",
+      "server_port": 2083,
+      "uuid": "d6eb8a46-e6a4-4891-b22e-dfaa609c6afd",
+      "tls": {
+        "enabled": true,
+        "server_name": "speedtestmark.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless-ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 07",
+      "server": "46.28.70.173",
+      "server_port": 443,
+      "uuid": "2a32bb23-ba3c-4c61-a6ae-0a13bea2e347",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY",
+          "short_id": "2c15383bd35ced09"
         }
       }
     },
@@ -105,7 +125,8 @@
         "🇨🇿 捷克 03",
         "🇨🇿 捷克 04",
         "🇨🇿 捷克 05",
-        "🇨🇿 捷克 06"
+        "🇨🇿 捷克 06",
+        "🇨🇿 捷克 07"
       ]
     },
     {
@@ -117,7 +138,8 @@
         "🇨🇿 捷克 03",
         "🇨🇿 捷克 04",
         "🇨🇿 捷克 05",
-        "🇨🇿 捷克 06"
+        "🇨🇿 捷克 06",
+        "🇨🇿 捷克 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
